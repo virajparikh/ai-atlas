@@ -8,6 +8,7 @@ Inputs (content/papers/):
 
 For arXiv papers, title/authors/date/abstract come from arXiv, never retyped by hand.
 Non-arXiv papers carry their own metadata and abstract stays null.
+Also renders docs/library.html from scripts/library_template.html.
 Run: python3 scripts/build_papers.py
 """
 import json
@@ -97,6 +98,10 @@ def main() -> int:
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    # Library page: template + the home page's base stylesheet, so both pages share one look.
+    base_css = (ROOT / "docs" / "index.html").read_text().split("\n")[1]
+    page = (ROOT / "scripts" / "library_template.html").read_text().replace("/*BASE_CSS*/", base_css)
+    (ROOT / "docs" / "library.html").write_text(page)
     print(f"wrote {OUT.relative_to(ROOT)}: {len(papers)} papers, "
           f"{sum(1 for p in papers if p['abstract'])} with abstracts")
     return 0
