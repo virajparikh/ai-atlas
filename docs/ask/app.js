@@ -11,7 +11,7 @@ const history = [];
 const EXAMPLES = [
   'Why was the transformer such a big deal?',
   'Explain scaling laws to a CFO.',
-  'Which papers made chatbots like ChatGPT possible?',
+  'How did ChatGPT learn to follow instructions?',
   'How did deep learning get started?',
 ];
 

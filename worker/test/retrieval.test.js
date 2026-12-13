@@ -33,3 +33,11 @@ test('paper text is deterministic and labels verbatim vs editorial text', () => 
 test('snippet picks a relevant sentence', () => {
   assert.match(bestSnippet(papers[2], 'compute investors'), /compute/);
 });
+
+test('carries era titles and the policy angle into the model text', () => {
+  const [p] = normalizePapers({ eras: [{ id: 'origins', title: 'The dream of a thinking machine' }], papers: [{ id: 'x', title: 'X', era: 'origins', policy_angle: 'Shapes liability debates.', also_see: ['y'] }] });
+  const t = paperToText(p);
+  assert.match(t, /Era: The dream of a thinking machine \(origins\)/);
+  assert.match(t, /Policy and regulation angle: Shapes liability debates\./);
+  assert.match(t, /Related papers: y/);
+});

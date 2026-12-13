@@ -2,7 +2,7 @@
 // Plain ES module, no dependencies. Reads docs/data/papers.json as published
 // by the Library and turns it into a searchable, citable corpus.
 
-const STOP = new Set(('a an and are as at be by for from has have how in into is it its of on or that the this to was were what when which who why will with does did do can about than then there their these those i we you our your paper papers').split(' '));
+const STOP = new Set(('a an and are as at be by for from has have how in into is it its of on or that the this to was were what when which who why will with does did do can about than then there their these those i we you our your paper papers such big deal like made make possible explain tell me get got started start really important matter matters so much many most more some any one also just should would could').split(' '));
 
 export function tokenize(text) {
   return String(text || '')
@@ -26,6 +26,7 @@ const asList = v => Array.isArray(v) ? v.filter(Boolean).map(String) : (v ? [Str
 
 // Accepts an array, or {papers:[...]}. Tolerates missing fields.
 export function normalizePapers(data) {
+  const eraTitles = new Map((data && Array.isArray(data.eras) ? data.eras : []).map(e => [e.id, e.title]));
   const raw = Array.isArray(data) ? data : (data && Array.isArray(data.papers) ? data.papers : []);
   const seen = new Set();
   const out = [];
@@ -43,12 +44,14 @@ export function normalizePapers(data) {
       venue: p.venue || '',
       url: p.url || p.pdf_url || '',
       era: p.era || p.category || '',
+      era_title: eraTitles.get(p.era) || '',
       tags: asList(p.tags),
       abstract: p.abstract || '',
       summary: p.summary || '',
       key_contributions: asList(p.key_contributions),
       why_it_matters: p.why_it_matters || '',
-      related_ids: asList(p.related_ids),
+      policy_angle: p.policy_angle || '',
+      related_ids: [...new Set([...asList(p.related_ids), ...asList(p.also_see)])],
     });
   }
   return out;
@@ -65,12 +68,13 @@ export function paperToText(p) {
   if (p.authors.length) lines.push(`Authors: ${p.authors.join(', ')}`);
   if (p.year || p.venue) lines.push(`Published: ${[p.date || p.year, p.venue].filter(Boolean).join(' · ')}`);
   if (p.url) lines.push(`Link: ${p.url}`);
-  if (p.era) lines.push(`Era: ${p.era}`);
+  if (p.era) lines.push(`Era: ${p.era_title ? `${p.era_title} (${p.era})` : p.era}`);
   if (p.tags.length) lines.push(`Tags: ${p.tags.join(', ')}`);
   if (p.abstract) lines.push(`Abstract (verbatim): ${p.abstract}`);
   if (p.summary) lines.push(`Atlas summary: ${p.summary}`);
   if (p.key_contributions.length) lines.push(`Key contributions:\n- ${p.key_contributions.join('\n- ')}`);
   if (p.why_it_matters) lines.push(`Why it matters (operator/investor lens): ${p.why_it_matters}`);
+  if (p.policy_angle) lines.push(`Policy and regulation angle: ${p.policy_angle}`);
   if (p.related_ids.length) lines.push(`Related papers: ${p.related_ids.join(', ')}`);
   lines.push('</paper>');
   return lines.join('\n');
@@ -80,14 +84,14 @@ export function paperToText(p) {
 export function buildIndex(papers) {
   const docs = papers.map(p => {
     const weighted = [
-      p.title, p.title, p.title,
+      p.title, p.title, p.title, p.id.replace(/-/g, ' '), p.id.replace(/-/g, ' '),
       p.authors.join(' '), p.tags.join(' '), p.tags.join(' '), p.era, String(p.year || ''),
-      p.abstract, p.summary, p.key_contributions.join(' '), p.why_it_matters,
+      p.era_title, p.abstract, p.summary, p.key_contributions.join(' '), p.why_it_matters, p.policy_angle,
     ].join(' ');
     const toks = tokenize(weighted);
     const tf = new Map();
     for (const t of toks) tf.set(t, (tf.get(t) || 0) + 1);
-    return { paper: p, tf, len: toks.length };
+    return { paper: p, tf, len: toks.length, key: new Set(tokenize(p.id.replace(/-/g, ' ') + ' ' + p.title)) };
   });
   const df = new Map();
   for (const d of docs) for (const t of d.tf.keys()) df.set(t, (df.get(t) || 0) + 1);
@@ -108,6 +112,7 @@ export function search(index, query, k = 8) {
       const idf = Math.log(1 + (index.n - index.df.get(t) + 0.5) / (index.df.get(t) + 0.5));
       s += idf * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / index.avg));
     }
+    if (s > 0) for (const t of q) if (d.key.has(t)) s += 1 / (index.df.get(t) / index.n + 0.1);
     if (yearHits.includes(Number(d.paper.year))) s += 1.5;
     if (s > 0) scored.push({ paper: d.paper, score: s });
   }
