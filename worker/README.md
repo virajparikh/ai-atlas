@@ -1,0 +1,33 @@
+# Ask the papers · backend
+
+The page at `docs/ask/` works on its own in **search mode** (free, no AI): it finds the most relevant papers in `docs/data/papers.json` and shows their summaries.
+
+AI answers need this small Cloudflare Worker, because an AI API key can never sit in a public website. The Worker:
+
+- keeps the Anthropic API key as a Cloudflare secret,
+- reads the published library from the site, so new papers are picked up automatically (within ~10 minutes),
+- sends the whole library to Claude when it is small enough (with prompt caching, so repeat questions are cheap) and otherwise only the best-matching papers,
+- streams back a plain-English answer that cites papers by id,
+- enforces access: `ACCESS_MODE = "private"` needs a passcode; `"public"` is open but throttled to 10 questions a minute per visitor, with an optional daily cap.
+
+Model, effort, access mode and limits are settings in `wrangler.toml`, not code.
+
+## One-time setup (about 15 minutes)
+
+1. Create a free Cloudflare account and an API token with "Edit Cloudflare Workers" permission. Note your account id.
+2. In console.anthropic.com create an API key and **set a monthly spend limit** (the hard cost ceiling).
+3. In GitHub, Settings → Secrets and variables → Actions, add `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `ANTHROPIC_API_KEY`, and `ASK_PASSCODE` (private mode).
+4. Actions → "Deploy Ask-the-papers worker" → Run workflow. The log prints the Worker URL.
+5. Put that URL in `docs/ask/config.js` (`endpoint`). The page switches from search mode to AI answers.
+
+To go public later: set `ACCESS_MODE = "public"`, optionally bind the `USAGE` KV namespace for a daily cap, and redeploy.
+
+## Develop and test
+
+```bash
+cd worker
+npm install
+npm test                         # unit + end-to-end tests with a mocked model; no key needed
+echo 'ANTHROPIC_API_KEY=...' > .dev.vars && echo 'ASK_PASSCODE=dev' >> .dev.vars
+npx wrangler dev                 # local Worker at http://localhost:8787
+```
