@@ -19,3 +19,6 @@ Require source verification for new factual content; independent editorial/techn
 
 ## Existing site
 GitHub Pages serves docs/ from main. Preserve homepage, library, papers build and Ask search fallback. Read content/papers/README.md and worker/README.md for component details. The chatbot provider is independent of canonical content. A model without write access may submit a JSON/Markdown packet privately for authorized import.
+
+## Public discovery index
+When changing public lessons, papers, homepage research, glossary, podcasts or approved article exports, run `node scripts/build_search.mjs` and `node --test tests/search.test.mjs`. Commit the regenerated `docs/data/search.json` in the same PR. Preserve stable source IDs and deep links; test representative natural-language questions. All input must come from published/sanitized public files. Do not index private Notion or raw drafts. Search is free lexical retrieval, not semantic inference. True AI answers are optional and provider-neutral; keep the Worker endpoint blank until deployed, configured and authorized. Never embed API keys in the frontend. Ensure every top navigation retains the accessible Search icon.
