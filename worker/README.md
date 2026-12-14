@@ -31,3 +31,7 @@ npm test                         # unit + end-to-end tests with a mocked model; 
 echo 'ANTHROPIC_API_KEY=...' > .dev.vars && echo 'ASK_PASSCODE=dev' >> .dev.vars
 npx wrangler dev                 # local Worker at http://localhost:8787
 ```
+
+## Alternative providers
+
+The worker uses a common streaming adapter interface. Default Anthropic behavior is preserved. For an authorized compatible endpoint set MODEL_PROVIDER = "openai-compatible", MODEL_BASE_URL to its HTTPS API base (typically ending in /v1), MODEL to a supported model ID, and MODEL_API_KEY as a Cloudflare secret. This adapter uses Chat Completions SSE; provider-specific reasoning and token settings may require further adapters. Google Gemini or hosted open-weight models can use this path only if their chosen service offers a compatible endpoint. Never accept endpoint, key or model choice from browser input. The existing deploy workflow is Anthropic-oriented; alternate credentials must be provisioned separately via an authorized deployment. No service is activated or charged by these source changes. Run mock tests and a controlled live test with a spending limit before enabling the frontend endpoint.
