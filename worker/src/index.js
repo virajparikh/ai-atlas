@@ -25,15 +25,16 @@ const MAX_TURN_CHARS = 4000;
 
 let libraryCache = { at: 0, papers: null, index: null, text: null, url: null };
 
-async function loadLibrary(env) {
+async function loadLibrary(env, atlas = false) {
+  const source = atlas ? (env.ATLAS_INDEX_URL || new URL('search.json', env.LIBRARY_URL).href) : env.LIBRARY_URL;
   const ttl = Number(env.LIBRARY_TTL_SECONDS || 600) * 1000;
-  if (libraryCache.papers && libraryCache.url === env.LIBRARY_URL && Date.now() - libraryCache.at < ttl) return libraryCache;
-  const res = await fetch(env.LIBRARY_URL, { cf: { cacheTtl: 300 } });
+  if (libraryCache.papers && libraryCache.url === source && Date.now() - libraryCache.at < ttl) return libraryCache;
+  const res = await fetch(source, { cf: { cacheTtl: 300 } });
   if (!res.ok) throw new Error(`library fetch failed: ${res.status}`);
   const papers = normalizePapers(await res.json());
   // Stable order (by year, then id) keeps the prompt byte-identical between questions, so it caches.
   papers.sort((a, b) => (a.year || 0) - (b.year || 0) || a.id.localeCompare(b.id));
-  libraryCache = { at: Date.now(), papers, index: buildIndex(papers), text: papers.map(paperToText).join('\n\n'), url: env.LIBRARY_URL };
+  libraryCache = { at: Date.now(), papers, index: buildIndex(papers), text: papers.map(paperToText).join('\n\n'), url: source };
   return libraryCache;
 }
 
@@ -96,9 +97,10 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
 
     if (url.pathname === '/api/status' && request.method === 'GET') {
+      const atlas = url.searchParams.get('scope') === 'atlas';
       let papers = 0;
-      try { papers = (await loadLibrary(env)).papers.length; } catch { /* reported as 0 */ }
-      return json({ ok: true, mode: isPrivate(env) ? 'private' : 'public', model: env.MODEL, papers }, 200, cors);
+      try { papers = (await loadLibrary(env, atlas)).papers.length; } catch { /* reported as 0 */ }
+      return json({ ok: atlas ? papers > 0 : true, mode: isPrivate(env) ? 'private' : 'public', model: env.MODEL, papers, ...(atlas ? {scope:'atlas'} : {}) }, 200, cors);
     }
 
     if (url.pathname !== '/api/ask' || request.method !== 'POST') return json({ error: 'Not found' }, 404, cors);
@@ -116,8 +118,9 @@ export default {
     const limited = await checkLimits(env, request);
     if (limited) return json({ error: limited }, 429, cors);
 
+    const atlas = body.scope === 'atlas';
     let lib;
-    try { lib = await loadLibrary(env); } catch { return json({ error: 'The paper library is unavailable right now.' }, 503, cors); }
+    try { lib = await loadLibrary(env, atlas); } catch { return json({ error: 'The paper library is unavailable right now.' }, 503, cors); }
     if (!lib.papers.length) return json({ error: 'The paper library is empty.' }, 503, cors);
 
     // Small libraries go in whole (and are prompt-cached); large ones fall back to top matches.
@@ -141,7 +144,7 @@ export default {
     (async () => {
       try {
         const final = await streamAnswer(env, {
-          instructions: INSTRUCTIONS,
+          instructions: INSTRUCTIONS + (atlas ? '\nThe library includes public AI Atlas lessons, research briefs, policy commentary, podcasts and papers, not only papers. Cite their IDs. Distinguish dated proposals and editorial claims from established facts; do not infer that a proposal is law. Explain limitations and competing arguments neutrally. Do not imply access to private Notion or the live web.' : ''),
           library: `<library scope="${scope}" papers="${lib.papers.length}">\n${libraryText}\n</library>`,
           messages: [...history, { role: 'user', content: question }],
           maxTokens: Number(env.MAX_TOKENS || 4000),
