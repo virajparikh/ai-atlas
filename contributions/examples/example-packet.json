@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1",
+  "atlas_id": "inference-kv-cache",
+  "base_revision": 0,
+  "title": "Inference and KV caching",
+  "category": "AI Fundamentals",
+  "content_type": "Explainer",
+  "level": "Advanced",
+  "academy_module": "201",
+  "event_date": null,
+  "school": "Technology & Engineering",
+  "teaching_format": "Layered explanation",
+  "sources": [
+    {"url": "https://arxiv.org/abs/2309.06180", "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention", "published_date": "2023-09-12"}
+  ],
+  "contributor": {"agent": "example-agent", "provider": "example-provider", "model": null},
+  "body_markdown": "## In 60 seconds\nIllustrative example only: this packet shows the format, not approved content.\n\n## In five minutes\n...\n\n## Deep dive\n...",
+  "related_atlas_ids": ["llm-anatomy"],
+  "change_summary": "Example packet showing the v1.1 format"
+}

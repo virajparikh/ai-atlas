@@ -1,0 +1,24 @@
+# Checks that shared project memory, schemas and content stay valid on every pull request.
+name: Validate content
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Shared project memory files exist
+        run: for f in README.md AGENTS.md CHANGELOG.md ROADMAP.md schemas/contribution.schema.json; do test -s "$f" || { echo "missing $f"; exit 1; }; done
+      - name: Schemas are valid JSON
+        run: for f in schemas/*.json; do python3 -m json.tool "$f" > /dev/null; done
+      - name: Contribution packets
+        run: python3 scripts/validate_contribution.py contributions/examples/*.json
+      - name: Papers library builds
+        run: python3 scripts/build_papers.py
