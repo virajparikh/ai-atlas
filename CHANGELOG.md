@@ -1,5 +1,12 @@
 # AI Atlas changelog
 
+## Proposed universal search & Ask Atlas — 2026-12-14
+Contributor: ChatGPT (GPT-6.2). Status: pending PR review and deployment.
+- Add persistent accessible magnifying-glass Search link on public pages and a unified discovery page with search, content-type filters, source links, and conversational retrieval.
+- Generate 132 public records from existing public sources (including 75 papers); add original public pointers for Amodei's November essay, December 13 interview, and Anthropic's December 10 risk update.
+- Extend optional existing server-side chatbot to use the public Atlas corpus while preserving Ask the Papers. No API credentials, paid service or live chat activation.
+- Add deterministic build, tests and CI. In-memory rebuild matched committed corpus; example queries including Dario Amodei and MCP were verified. Full CI/browser/deployment pending.
+
 ## Proposed academy and governance release — 2026-12-14
 Contributor: ChatGPT (GPT-6.2). Status: proposed on a separate branch; not published.
 - Establish shared README, AGENTS.md, roadmap, contribution schema and review rules.
