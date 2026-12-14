@@ -7,6 +7,7 @@ compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
+MODEL_PROVIDER = "anthropic"            # or openai-compatible; configure MODEL_BASE_URL and secret MODEL_API_KEY
 ACCESS_MODE = "private"                 # "private" (passcode) or "public"
 MODEL = "claude-opus-5-5"               # model choice is configuration, not code
 EFFORT = "low"                          # low | medium | high
