@@ -11,6 +11,7 @@ Non-arXiv papers carry their own metadata and abstract stays null.
 Also renders docs/library.html from scripts/library_template.html.
 Run: python3 scripts/build_papers.py
 """
+import argparse
 import json
 import re
 import sys
@@ -27,6 +28,11 @@ FIELDS = ["id", "title", "authors", "author_count", "year", "date", "venue", "ur
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--updated", type=date.fromisoformat, help="Set the release date when source papers change")
+    args = parser.parse_args()
+    previous = json.loads(OUT.read_text()) if OUT.exists() else {}
+    updated = args.updated.isoformat() if args.updated else previous.get("updated", date.today().isoformat())
     library = json.loads((SRC / "library.json").read_text())
     eras = json.loads((SRC / "eras.json").read_text())
     arxiv = {e["arxiv_id"]: e for e in json.loads((SRC / "arxiv_metadata.json").read_text())["entries"]}
@@ -90,7 +96,7 @@ def main() -> int:
     papers.sort(key=lambda p: (order[p["era"]], p["year"], p["date"] or f"{p['year']}-12-31", p["id"]))
     out = {
         "schema_version": "1.0",
-        "updated": date.today().isoformat(),
+        "updated": updated,
         "description": "AI Atlas foundational papers library. Abstracts are verbatim from arXiv where available; "
                        "summaries, why_it_matters and policy_angle are AI Atlas editorial explainers.",
         "eras": eras,

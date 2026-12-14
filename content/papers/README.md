@@ -16,3 +16,5 @@ Source data for the AI Atlas Papers Library (`docs/library.html`) and the papers
 4. Run `python3 scripts/build_papers.py`. It validates ids, eras and cross-links, then writes `docs/data/papers.json` and `docs/library.html`.
 
 Link to the original source; do not rehost PDFs.
+
+Use `python3 scripts/build_papers.py --updated YYYY-MM-DD` when updating the curated sources. Plain rebuilds preserve the published release date for reproducible CI checks.
