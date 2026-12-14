@@ -24,3 +24,13 @@ test('research IDs match generated card anchors and original sources are HTTPS',
   assert.ok(p.site_url.endsWith('#'+p.id));assert.ok(p.url.startsWith('https://'));
  }
 });
+
+test('both frontier-pacing essays are indexed with distinct primary URLs and anchors',()=>{
+ const entries=corpus.papers.filter(p=>p.title.includes('We Must Pace the Frontier'));
+ assert.equal(entries.length,2);
+ for(const [part,date,url] of [[1,'2026-09','https://darioamodei.com/post/we-must-pace-the-frontier'],[2,'2026-11','https://darioamodei.com/post/we-must-pace-the-frontier-part-2']]){
+  const entry=entries.find(p=>p.title.endsWith('Part '+part));
+  assert.equal(entry.date,date);assert.equal(entry.url,url);assert.ok(entry.site_url.endsWith('-part-'+part));
+ }
+ assert.ok(search(index,'Dario Amodei We Must Pace the Frontier Part 1',10).some(h=>h.paper.url==='https://darioamodei.com/post/we-must-pace-the-frontier'));
+});
