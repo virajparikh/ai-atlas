@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://virajparikh.github.io/ai-atlas/schemas/contribution.schema.json",
+  "title": "AI Atlas contribution packet",
+  "description": "A provider-neutral proposal for a new entry (base_revision 0) or a revision of an existing one. Mirrors contribution contract v1.0 in the Notion Architecture & Contributor Guide; v1.1 adds the optional fields school and teaching_format. Unknown values are null, never invented.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "atlas_id", "base_revision", "title", "content_type", "sources", "contributor", "body_markdown", "change_summary"],
+  "properties": {
+    "schema_version": {"enum": ["1.0", "1.1"]},
+    "atlas_id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Stable lowercase kebab-case ID; never changes when the title does."},
+    "base_revision": {"type": "integer", "minimum": 0, "description": "0 for a new entry; otherwise the current accepted revision being changed."},
+    "title": {"type": "string", "minLength": 3},
+    "category": {"type": ["string", "null"], "enum": ["AI Fundamentals", "Infrastructure & Compute", "Agentic AI", "Companies & Competition", "Politics & Regulation", "Economics & Commercialization", "Research & Perspectives", "Future of AI", null]},
+    "content_type": {"enum": ["Explainer", "Research Brief", "Podcast", "Paper", "Timeline", "Company Profile", "Policy Tracker", "Glossary", "Synthesis"]},
+    "level": {"type": ["string", "null"], "enum": ["Beginner", "Intermediate", "Advanced", null]},
+    "academy_module": {"type": ["string", "null"], "enum": ["101", "201", "301", "401", "501", "601", null]},
+    "event_date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "school": {"type": ["string", "null"], "description": "v1.1. One of the ten schools of study.", "enum": ["Technology & Engineering", "Economics & Finance", "Government & Public Policy", "Geopolitics & National Security", "Society & Ethics", "Healthcare & Life Sciences", "Education & Human Development", "Energy & Environment", "Business & Organizational Design", "Frontier Intelligence", null]},
+    "teaching_format": {"type": ["string", "null"], "description": "v1.1. The main teaching format of the piece.", "enum": ["Article", "Interactive simulation", "Policy laboratory", "Animated explanation", "Decision-making exercise", "Intellectual debate", "Knowledge map", "Socratic tutor", "Historical analogy", "Scenario laboratory", "Layered explanation", null]},
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "title", "published_date"],
+        "properties": {
+          "url": {"type": "string", "pattern": "^https?://"},
+          "title": {"type": "string", "minLength": 1},
+          "published_date": {"type": ["string", "null"], "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"}
+        }
+      }
+    },
+    "contributor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent", "provider", "model"],
+      "properties": {
+        "agent": {"type": "string", "minLength": 1, "description": "Who or what produced the packet, e.g. a person's name or a tool name."},
+        "provider": {"type": ["string", "null"]},
+        "model": {"type": ["string", "null"], "description": "Exact model identifier if known; otherwise null."}
+      }
+    },
+    "body_markdown": {"type": "string", "minLength": 1},
+    "related_atlas_ids": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}},
+    "change_summary": {"type": "string", "minLength": 3}
+  }
+}
