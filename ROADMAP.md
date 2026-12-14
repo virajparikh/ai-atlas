@@ -19,3 +19,7 @@ A graduate-level course in the technology, political economy and future of intel
 
 ## Editorial cadence
 Daily research and curriculum gap review; Saturday technical masterclass and podcast synthesis; month-end interdisciplinary synthesis; quarter-end economics and scenarios. Notion remains canonical. See AGENTS.md for merge and publication rules.
+
+## Universal discovery (proposed 2026-12-14)
+- Global Search & Ask Atlas: public content index, top-nav magnifier, filters, free source retrieval, optional generative chat. Review PR and CI; verify browser deployment. Add future approved content automatically via deterministic index rebuild in each PR.
+- Genuine semantic/vector retrieval, live provider activation and independent end-to-end browser tests remain future gates. Keep Notion private; no private search or spend without explicit authorization.
