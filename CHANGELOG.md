@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## Proposed frontier-pacing essay series correction — 2026-12-14
+Contributor: ChatGPT (GPT-6.2). Adds the September 2026 first essay, links both installments from Policy and the research cards, rebuilds the public discovery index, and adds regression coverage and a series-completeness editorial rule. Dates retain month precision from the author's site. Pending owner review and deployment.
+
 ## Proposed universal search & Ask Atlas — 2026-12-14
 Contributor: ChatGPT (GPT-6.2). Status: pending PR review and deployment.
 - Add persistent accessible magnifying-glass Search link on public pages and a unified discovery page with search, content-type filters, source links, and conversational retrieval.

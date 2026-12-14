@@ -6,7 +6,7 @@ A living, independent graduate-level course on AI technology, political economy,
 - [Website](https://virajparikh.github.io/ai-atlas/)
 - [Academy](https://virajparikh.github.io/ai-atlas/academy/) (merged into main; verify deployment at the public URL)
 - [Papers Library](https://virajparikh.github.io/ai-atlas/library.html)
-- [Search & Ask Atlas](https://virajparikh.github.io/ai-atlas/search/): proposed universal search and conversational discovery; optional server-side AI answers
+- [Search & Ask Atlas](https://virajparikh.github.io/ai-atlas/search/): universal search and conversational discovery; optional server-side AI answers
 - [Ask the Papers](https://virajparikh.github.io/ai-atlas/ask/): free retrieval mode; AI answers optional and not activated
 - [AGENTS.md](AGENTS.md): required universal human/model contributor instructions
 - [CHANGELOG.md](CHANGELOG.md) and [ROADMAP.md](ROADMAP.md): shared handoff and priorities
@@ -51,4 +51,4 @@ npm test
 Use a local HTTP server rooted at docs/ to test Academy, Library and Ask on desktop and mobile. The public site requires no server API keys. Provider configuration is documented in worker/README.md; do not turn on paid API traffic before owner authorization. Never commit real credentials.
 
 ## Status
-Academy and governance changes were merged in PR #4; live deployment verification is separate. Universal discovery is proposed on a new branch, with free search and optional model-agnostic server chat. Full course content, authorized Notion export, continuous provider evaluation, branch rules, and live chatbot activation remain gated or incomplete. See roadmap and PR checks for exact status.
+Academy and governance changes were merged in PR #4; live deployment verification is separate. Universal discovery was merged in PR #5, with free search and optional model-agnostic server chat. Full course content, authorized Notion export, continuous provider evaluation, branch rules, and live chatbot activation remain gated or incomplete. See roadmap and PR checks for exact status.
