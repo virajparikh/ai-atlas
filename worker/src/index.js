@@ -2,7 +2,7 @@
 // Holds the Anthropic API key server-side, enforces access and spend limits,
 // reads the public library from the site, and streams answers with citations.
 
-import Anthropic from '@anthropic-ai/sdk';
+import { streamAnswer, providerError } from './providers.js';
 import { normalizePapers, buildIndex, search, paperToText } from '../../docs/ask/retrieval.js';
 
 const INSTRUCTIONS = `You are the research librarian for AI Atlas, a living research and education site about AI written for operators and investors.
@@ -133,7 +133,6 @@ export default {
       scope = 'retrieved';
     }
 
-    const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
     const encoder = new TextEncoder();
     const { readable, writable } = new TransformStream();
     const writer = writable.getWriter();
@@ -141,34 +140,19 @@ export default {
 
     (async () => {
       try {
-        const stream = client.beta.messages.stream({
-          model: env.MODEL || 'claude-opus-5-5',
-          max_tokens: Number(env.MAX_TOKENS || 4000),
-          thinking: { type: 'adaptive' },
-          output_config: { effort: env.EFFORT || 'low' },
-          betas: ['server-side-fallback-2026-07-01'],
-          fallbacks: 'default',
-          system: [
-            { type: 'text', text: INSTRUCTIONS },
-            { type: 'text', text: `<library scope="${scope}" papers="${lib.papers.length}">\n${libraryText}\n</library>`, cache_control: { type: 'ephemeral' } },
-          ],
+        const final = await streamAnswer(env, {
+          instructions: INSTRUCTIONS,
+          library: `<library scope="${scope}" papers="${lib.papers.length}">\n${libraryText}\n</library>`,
           messages: [...history, { role: 'user', content: question }],
-        });
-        for await (const event of stream) {
-          if (event.type === 'content_block_delta' && event.delta.type === 'text_delta') await send({ type: 'text', text: event.delta.text });
-        }
-        const final = await stream.finalMessage();
-        if (final.stop_reason === 'refusal') await send({ type: 'error', error: 'The model declined to answer this question.' });
-        else if (final.stop_reason === 'max_tokens') await send({ type: 'notice', text: 'The answer was cut short. Ask a narrower question for more detail.' });
+          maxTokens: Number(env.MAX_TOKENS || 4000),
+        }, text => send({ type: 'text', text }));
+        if (final.stopReason === 'refusal') await send({ type: 'error', error: 'The model declined to answer this question.' });
+        else if (final.stopReason === 'max_tokens') await send({ type: 'notice', text: 'The answer was cut short. Ask a narrower question for more detail.' });
         console.log(JSON.stringify({ event: 'ask', model: final.model, scope, usage: final.usage }));
         await send({ type: 'done', papers: lib.papers.map(p => ({ id: p.id, title: p.title, year: p.year, url: p.url })) });
       } catch (err) {
-        let msg = 'Something went wrong while answering. Please try again.';
-        if (err instanceof Anthropic.RateLimitError) msg = 'The AI service is busy right now. Please try again in a minute.';
-        else if (err instanceof Anthropic.AuthenticationError) msg = 'The assistant is not configured correctly (API key).';
-        else if (err instanceof Anthropic.APIConnectionError) msg = 'Could not reach the AI service. Please try again.';
-        else if (err instanceof Anthropic.APIError && err.status === 402) msg = 'The assistant has reached its spending limit.';
-        console.error(JSON.stringify({ event: 'ask_error', message: String(err?.message || err) }));
+        const msg = providerError(err);
+        console.error(JSON.stringify({ event: 'ask_error', status: err?.status || null }));
         await send({ type: 'error', error: msg });
       } finally {
         await writer.close();
