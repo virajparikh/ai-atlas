@@ -6,6 +6,7 @@ Contributor: ChatGPT (GPT-6.2). Status: proposed on a separate branch; not publi
 - Introduce Academy navigation, interdisciplinary curriculum map, learning exercises, glossary and local progress.
 - Add approved-public-content validation/build scaffold and provider adapter proposal.
 - Preserve existing Pages site and 75-paper library. No private Notion material exported.
+- Add public release history and mock tests for an alternative provider. Make paper rebuild deterministic.
 - Validation status: see PR checks; live deployment and paid AI integration not yet verified.
 
 ## Earlier baseline — 2026-12-12 to 2026-12-14
