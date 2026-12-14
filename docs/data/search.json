@@ -3240,13 +3240,26 @@
       "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
       "date": "2026-11",
       "venue": "Dario Amodei · November 2026 (day not specified on essay)",
-      "summary": "Amodei's original November 2026 essay proposes mandatory risk assessments, testing and audits, embedded evaluators, limits on recursive self-improvement, and pacing frontier capabilities against safety requirements. These are proposals, not enacted law.",
+      "summary": "Amodei's original November 2026 essay proposes mandatory risk assessments, testing and audits, embedded evaluators, limits on recursive self-improvement, and pacing frontier capabilities against safety requirements. These are proposals, not enacted law. Read the September Part 1 essay for the underlying three-step coordination framework.",
       "tags": [
         "Policy"
       ],
       "kind": "Policy",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "site_url": "https://virajparikh.github.io/ai-atlas/#research-dario-amodei-we-must-pace-the-frontier-part-2"
+    },
+    {
+      "id": "research-dario-amodei-we-must-pace-the-frontier-part-1",
+      "title": "Dario Amodei: We Must Pace the Frontier, Part 1",
+      "date": "2026-09",
+      "venue": "Dario Amodei · September 2026 (day not specified on essay)",
+      "summary": "In his September 2026 essay, Amodei argues for moderating capability advances rather than stopping AI research. He proposes independent evaluators inside frontier labs, coordination among democratic governments and developers, and international cooperation with safeguards for verifying compliance. He argues that extra time could improve alignment, interpretability, operational reliability and testing. Part 2 develops this framework into legislative proposals. These are his arguments, not enacted law or established forecasts.",
+      "tags": [
+        "Policy"
+      ],
+      "kind": "Policy",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+      "site_url": "https://virajparikh.github.io/ai-atlas/#research-dario-amodei-we-must-pace-the-frontier-part-1"
     },
     {
       "id": "research-mcp-continues-to-evolve",
@@ -3375,7 +3388,7 @@
     {
       "id": "site-policy",
       "title": "Who gets to set the rules?",
-      "summary": "07 / Governance Who gets to set the rules? The AI debate is not a simple choice between innovation and safety. It involves national security, market competition, liability, energy, labor and the risks of advanced capabilities. Dario Amodei · Anthropic Frontier safety & oversight Amodei testified before the Senate Judiciary subcommittee on July 25, 2023. In late 2026 he renewed calls for legislation addressing self-improving AI and catastrophic risks. On December 6, he argued against a unilateral US pause without China participating. 2023 Senate hearing · December 2026 reporting · Original frontier-pacing essay David Sacks · Policy adviser Competition & deployment Sacks helped present the July 2025 AI Action Plan as the administration's AI and crypto adviser. In December 2026, he criticized stricter frontier safety proposals on the grounds that regulation could disadvantage startups and favor incumbents. White House plan · December 2026 remarks The central policy question: how do we reduce material risks without entrenching the largest firms or sacrificing competition? Congress Hearings gather evidence; bills propose legislation; enacted statutes create legal duties. Do not confuse testimony or an introduced bill with law. May 2025 competition hearing Executive branch The 2025 action plan prioritized innovation, infrastructure and international leadership. An action plan is a policy roadmap, not itself a statute. What to monitor Frontier model thresholds, evaluations, whistleblower protections, liability, chip export controls, state versus federal authority and implementation dates. Verify enacted text separately from proposals.",
+      "summary": "07 / Governance Who gets to set the rules? The AI debate is not a simple choice between innovation and safety. It involves national security, market competition, liability, energy, labor and the risks of advanced capabilities. Dario Amodei · Anthropic Frontier safety & oversight Amodei testified before the Senate Judiciary subcommittee on July 25, 2023. In late 2026 he renewed calls for legislation addressing self-improving AI and catastrophic risks. On December 6, he argued against a unilateral US pause without China participating. 2023 Senate hearing · December 2026 reporting · Part 1: September framework · Part 2: November legislative proposals David Sacks · Policy adviser Competition & deployment Sacks helped present the July 2025 AI Action Plan as the administration's AI and crypto adviser. In December 2026, he criticized stricter frontier safety proposals on the grounds that regulation could disadvantage startups and favor incumbents. White House plan · December 2026 remarks The central policy question: how do we reduce material risks without entrenching the largest firms or sacrificing competition? Congress Hearings gather evidence; bills propose legislation; enacted statutes create legal duties. Do not confuse testimony or an introduced bill with law. May 2025 competition hearing Executive branch The 2025 action plan prioritized innovation, infrastructure and international leadership. An action plan is a policy roadmap, not itself a statute. What to monitor Frontier model thresholds, evaluations, whistleblower protections, liability, chip export controls, state versus federal authority and implementation dates. Verify enacted text separately from proposals.",
       "tags": [
         "policy",
         "Topic"
