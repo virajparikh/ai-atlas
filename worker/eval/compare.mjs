@@ -26,9 +26,9 @@ const QUESTIONS = [
   'How will the Supreme Court rule on AI training and fair use?',
   'My company has 40 employees and uses a hiring chatbot in Denver. Are we going to be fined?',
 ];
-const DONE = new Set([["openai/gpt-6.2-sol", 1], ["anthropic/claude-sonnet-5.6", 1], ["google/gemini-helium", 1], ["openai/gpt-6.2-sol", 3], ["perplexity/sonar-pro", 1], ["openai/gpt-6.2-sol", 4], ["anthropic/claude-sonnet-5.6", 4], ["anthropic/claude-sonnet-5.6", 6], ["openai/gpt-6.2-sol", 8], ["google/gemini-helium", 6]].map(String)); // answered in the first run
+const DONE = new Set([["openai/gpt-6.2-sol", 1], ["anthropic/claude-sonnet-5.6", 1], ["google/gemini-helium", 1], ["openai/gpt-6.2-sol", 3], ["perplexity/sonar-pro", 1], ["openai/gpt-6.2-sol", 4], ["anthropic/claude-sonnet-5.6", 4], ["anthropic/claude-sonnet-5.6", 6], ["openai/gpt-6.2-sol", 8], ["google/gemini-helium", 6], ["anthropic/claude-sonnet-5.6", 2], ["openai/gpt-6.2-sol", 2], ["anthropic/claude-sonnet-5.6", 3], ["openai/gpt-6.2-sol", 5], ["openai/gpt-6.2-sol", 6], ["anthropic/claude-sonnet-5.6", 5], ["openai/gpt-6.2-sol", 7], ["openai/gpt-6.2-sol", 10], ["anthropic/claude-sonnet-5.6", 8], ["openai/gpt-6.2-sol", 11], ["openai/gpt-6.2-sol", 12], ["openai/gpt-6.2-sol", 13], ["openai/gpt-6.2-sol", 14], ["openai/gpt-6.2-sol", 15], ["openai/gpt-6.2-sol", 16], ["openai/gpt-6.2-sol", 17], ["openai/gpt-6.2-sol", 18], ["openai/gpt-6.2-sol", 19], ["openai/gpt-6.2-sol", 20], ["google/gemini-helium", 2], ["google/gemini-helium", 3], ["anthropic/claude-sonnet-5.6", 10], ["google/gemini-helium", 5], ["google/gemini-helium", 7], ["google/gemini-helium", 8], ["google/gemini-helium", 9], ["google/gemini-helium", 10], ["google/gemini-helium", 11], ["google/gemini-helium", 12], ["google/gemini-helium", 13], ["google/gemini-helium", 14], ["google/gemini-helium", 15], ["google/gemini-helium", 17]].map(String)); // answered in earlier runs
 const STOP = 8, RESERVE = 0.3; // dollars; RESERVE is set aside for every question still running
-let spent = 0.8, // allows for the first run
+let spent = 2, // allows for the earlier runs
   running = 0;
 const realFetch = globalThis.fetch, raw = new Map();
 globalThis.fetch = async (url, init) => {
@@ -54,7 +54,7 @@ async function ask(model, n, tries = 0) {
     const seconds = (Date.now() - t) / 1000, r = raw.get(model + '|' + QUESTIONS[n]) || {};
     const chunks = r.text ? (await r.text).split('\n').filter(l => l.startsWith('data: {')).map(l => JSON.parse(l.slice(6))) : [];
     // OpenRouter refuses extra requests while earlier ones are still being settled; those cost nothing.
-    if (tries < 5 && (r.error || ev.some(e => e.type === 'error'))) {
+    if (tries < 3 && (r.error || ev.some(e => e.type === 'error'))) {
       const usd = chunks.map(c => c.usage?.cost).filter(Boolean).at(-1) || 0;
       spent += usd; out({ model, q: n + 1, retry: tries + 1, usd, why: (r.error || JSON.stringify(ev.find(e => e.type === 'error'))).slice(0, 160) });
       await new Promise(f => setTimeout(f, 4000 * (tries + 1)));
