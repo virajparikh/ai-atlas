@@ -8,6 +8,7 @@ A living, independent graduate-level course on AI technology, political economy,
 - [Papers Library](https://virajparikh.github.io/ai-atlas/library.html)
 - [Search & Ask Atlas](https://virajparikh.github.io/ai-atlas/search/): universal search and conversational discovery; optional server-side AI answers
 - [Ask the Papers](https://virajparikh.github.io/ai-atlas/ask/): free retrieval mode; AI answers optional and not activated
+- [AI policy library](https://virajparikh.github.io/ai-atlas/policy/) and [policy questions](https://virajparikh.github.io/ai-atlas/ask/?mode=policy): sourced records of AI laws, proposals and cases with their legal status
 - [AGENTS.md](AGENTS.md): required universal human/model contributor instructions
 - [CHANGELOG.md](CHANGELOG.md) and [ROADMAP.md](ROADMAP.md): shared handoff and priorities
 - [Contribution schema](schemas/contribution.schema.json): provider-neutral JSON and Markdown contract v1.0
@@ -22,6 +23,8 @@ Every contributor starts from current main, reads the instructions, changelog an
 | docs/academy/ | Interdisciplinary learning paths, labs, map, glossary, progress and approved readings |
 | docs/library.html, docs/data/papers.json | Generated research library |
 | content/papers/ | Curated paper metadata and summaries |
+| content/policy/library.json | Source records for the AI policy library |
+| docs/policy/, docs/data/policy.json | Generated policy library page and data |
 | docs/search/ | Universal search and chat UI over the public site index |
 | docs/data/search.json | Deterministically generated public discovery corpus |
 | scripts/build_search.mjs | Build index from public website and approved article exports |
@@ -30,6 +33,7 @@ Every contributor starts from current main, reads the instructions, changelog an
 | content/articles/ | Owner-approved public contribution packets only |
 | scripts/build_articles.py | Validate and export public packets to the site |
 | scripts/build_papers.py | Rebuild paper library |
+| scripts/build_policy.py | Validate and rebuild policy library |
 | .github/workflows/atlas-checks.yml | PR checks |
 
 ## Local validation
@@ -38,6 +42,7 @@ Install Python 3.12 and Node.js 22 or compatible versions. From repo root:
 ```sh
 pip install -r requirements-atlas.txt
 python scripts/build_papers.py
+python scripts/build_policy.py
 python scripts/build_articles.py
 git diff --exit-code -- docs/library.html docs/data/papers.json docs/data/articles.json
 node scripts/build_search.mjs

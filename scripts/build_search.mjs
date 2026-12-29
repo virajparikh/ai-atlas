@@ -8,6 +8,7 @@ export const build = function(files) {
  function add(p){if(ids.has(p.id))throw Error("Duplicate ID: "+p.id);ids.add(p.id);docs.push(p)}
  const papers=JSON.parse(files["data/papers.json"]).papers;
  for(const p of papers)add({...p,kind:"Paper",site_url:base+"library.html#"+p.id});
+ for(const p of JSON.parse(files["data/policy.json"]).papers)add({...p,kind:"Policy",site_url:base+"policy/#"+p.id});
  const homepage=files["index.html"];
  const research=JSON.parse(homepage.match(/<script id="research-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
  for(const r of research){const id="research-"+slug(r.title);add({id,title:r.title,date:r.date,venue:r.source,summary:r.body,tags:[r.category],kind:r.category==="Policy"?"Policy":"Research",url:r.url,site_url:base+"#"+id});}
@@ -29,7 +30,7 @@ export const build = function(files) {
 };
 const root = new URL('../docs/', import.meta.url);
 if (process.argv[1] && import.meta.url === new URL('file://' + process.argv[1]).href) {
- const paths = ["data/papers.json","data/articles.json","index.html","academy/index.html","academy/academy.js","changelog.html"];
+ const paths = ["data/papers.json","data/policy.json","data/articles.json","index.html","academy/index.html","academy/academy.js","changelog.html"];
  const files = Object.fromEntries(paths.map(p=>[p,readFileSync(new URL(p,root),'utf8')]));
  const index=build(files);writeFileSync(new URL('data/search.json',root),JSON.stringify(index,null,2)+'\n');console.log('Indexed '+index.papers.length+' public records');
 }

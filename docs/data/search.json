@@ -3106,6 +3106,3323 @@
       "site_url": "https://virajparikh.github.io/ai-atlas/library.html#deepseek-r1-2025"
     },
     {
+      "id": "nist-ai-rmf",
+      "title": "NIST AI Risk Management Framework",
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "year": 2023,
+      "date": "2023-01-26",
+      "venue": "United States · Voluntary framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "tags": [
+        "risk-management",
+        "standards"
+      ],
+      "summary": "A voluntary, widely used playbook for spotting and managing AI risks inside an organization.",
+      "key_contributions": [
+        "Version 1.0 was published in early 2023",
+        "A draft 2.0, renamed the Super Intelligence Risk Management Framework, came out December 9, 2026",
+        "Comments on the draft are due before February 8, 2027"
+      ],
+      "why_it_matters": "Boards, auditors and customers often ask whether a company follows it, so it works as a common language even though no one is forced to use it.",
+      "related_ids": [
+        "nist-generative-ai-profile",
+        "us-caissi",
+        "texas-traiga"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Version 1.0 stands while the 2.0 draft is open for comment.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Voluntary framework",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#nist-ai-rmf"
+    },
+    {
+      "id": "us-eo-14110-safe-secure-trustworthy-ai",
+      "title": "Executive Order 14110: Safe, Secure, and Trustworthy AI",
+      "authors": [
+        "President Biden"
+      ],
+      "year": 2023,
+      "date": "2023-10-30",
+      "venue": "United States · Executive order",
+      "url": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence",
+      "tags": [
+        "frontier-models",
+        "history"
+      ],
+      "summary": "The first sweeping US executive order on AI. It told agencies to write safety guidelines and required companies training the very largest models to report to the government.",
+      "key_contributions": [
+        "Reporting duty for models trained with more than 10^26 computing operations (10^23 for models trained mainly on biological data)",
+        "Directed NIST to develop testing and red-teaming standards",
+        "Covered worker impacts, civil rights, watermarking, cloud providers and government use"
+      ],
+      "why_it_matters": "It is the origin of the \"10^26 operations\" line that later state laws in California and New York still use to decide which models count as frontier models.",
+      "related_ids": [
+        "us-eo-14179-removing-barriers",
+        "california-sb-53-frontier-ai"
+      ],
+      "policy": {
+        "status": "repealed",
+        "status_label": "Repealed",
+        "status_note": "Revoked on January 20, 2025 by Executive Order 14148. Kept here as history.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters saw a needed baseline for safety; critics called it overreach that burdened developers.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14110-safe-secure-trustworthy-ai"
+    },
+    {
+      "id": "nist-generative-ai-profile",
+      "title": "NIST Generative AI Profile (AI 600-1)",
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "year": 2024,
+      "date": "2024-07",
+      "venue": "United States · Voluntary framework",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "tags": [
+        "risk-management",
+        "generative-ai"
+      ],
+      "summary": "A companion to the NIST framework that lists risks specific to tools like chatbots and image generators, with suggested actions for each.",
+      "key_contributions": [
+        "Names 12 risks, including made-up answers (\"confabulation\"), data privacy, harmful bias, information security and intellectual property",
+        "Suggests actions to govern, map, measure and manage each one",
+        "Voluntary, like the main framework"
+      ],
+      "why_it_matters": "A practical checklist for any company rolling out generative AI.",
+      "related_ids": [
+        "nist-ai-rmf"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary guidance, published July 2024.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Voluntary framework",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#nist-generative-ai-profile"
+    },
+    {
+      "id": "us-eo-14179-removing-barriers",
+      "title": "Executive Order 14179: Removing Barriers to American Leadership in AI",
+      "authors": [
+        "President Trump"
+      ],
+      "year": 2025,
+      "date": "2025-01-23",
+      "venue": "United States · Executive order",
+      "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
+      "tags": [
+        "competitiveness"
+      ],
+      "summary": "Reset federal AI policy around competitiveness. It ordered an AI Action Plan and a review of everything agencies had done under the revoked Biden order.",
+      "key_contributions": [
+        "States a policy of sustaining US global AI dominance",
+        "Ordered the action plan that was released in July 2025",
+        "Led to new White House budget office memos on how agencies use and buy AI"
+      ],
+      "why_it_matters": "It marks the pivot from precaution to speed in federal policy, and most later federal AI actions build on it.",
+      "related_ids": [
+        "americas-ai-action-plan",
+        "us-omb-m-25-21"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect. The official page confirms the order and its sections; the signing date comes from a legal reference site.",
+        "effective_date": "2025-01-23",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Recording Law: AI executive orders, with status",
+            "url": "https://www.recordinglaw.com/us-laws/ai-laws/trump-ai-executive-orders/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14179-removing-barriers"
+    },
+    {
+      "id": "us-omb-m-25-21",
+      "title": "OMB Memo M-25-21: Federal Use of AI",
+      "authors": [
+        "Office of Management and Budget"
+      ],
+      "year": 2025,
+      "date": "2025-04-03",
+      "venue": "United States · Agency guidance",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "tags": [
+        "government-use",
+        "risk-management"
+      ],
+      "summary": "The rulebook for how federal agencies use AI themselves. It pushes adoption while requiring extra care for uses that affect people's rights or safety.",
+      "key_contributions": [
+        "Every agency names a Chief AI Officer and publishes a yearly list of AI uses",
+        "\"High-impact\" uses need testing, an impact assessment, monitoring, human oversight and an appeal route",
+        "An agency must stop a high-impact use that does not meet the minimum practices, unless waived"
+      ],
+      "why_it_matters": "It is a practical template: many private companies face the same questions about testing, oversight and appeals.",
+      "related_ids": [
+        "nist-ai-rmf",
+        "us-omb-m-26-04"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect for federal agencies. It replaced the earlier memo M-24-10.",
+        "effective_date": "2025-04-03",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Agency guidance",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-omb-m-25-21"
+    },
+    {
+      "id": "copyright-office-ai-training-report",
+      "title": "US Copyright Office Report on Generative AI Training (Part 3)",
+      "authors": [
+        "US Copyright Office"
+      ],
+      "year": 2025,
+      "date": "2025-05",
+      "venue": "United States · Government report",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf",
+      "tags": [
+        "copyright",
+        "training-data"
+      ],
+      "summary": "The Copyright Office's analysis of whether training AI on copyrighted work is allowed. It offers a framework for weighing the facts rather than deciding particular cases.",
+      "key_contributions": [
+        "Released as a \"pre-publication\" version",
+        "Discusses fair use, the US rule that permits some copying without permission",
+        "It is analysis, not binding law"
+      ],
+      "why_it_matters": "It is the most detailed US government view on the question behind dozens of lawsuits.",
+      "related_ids": [
+        "bartz-v-anthropic",
+        "thomson-reuters-v-ross"
+      ],
+      "policy": {
+        "status": "guidance",
+        "status_label": "Policy or guidance",
+        "status_note": "Not binding on courts. Issued as a pre-publication version in May 2025; the Office said it expected no substantive changes in a final version. Only part of the report was read for this entry.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Government report",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#copyright-office-ai-training-report"
+    },
+    {
+      "id": "take-it-down-act",
+      "title": "TAKE IT DOWN Act",
+      "authors": [
+        "US Congress"
+      ],
+      "year": 2025,
+      "date": "2025-05-19",
+      "venue": "United States · Statute",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "tags": [
+        "deepfakes",
+        "platforms"
+      ],
+      "summary": "A federal law against sharing intimate images without consent, including AI-made fakes. Platforms must remove them quickly when a victim asks.",
+      "key_contributions": [
+        "Covered platforms must offer a way to request removal",
+        "Images and known copies must come down within 48 hours of a valid request",
+        "The Federal Trade Commission enforces the platform rules"
+      ],
+      "why_it_matters": "One of the few federal laws written with AI-generated content in mind, and it applies to a wide range of online services.",
+      "related_ids": [
+        "eu-digital-omnibus-ai"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force. The platform removal duty took effect May 19, 2026.",
+        "effective_date": "2026-05-19",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Broadly bipartisan; some free-speech groups worry about over-removal.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#take-it-down-act"
+    },
+    {
+      "id": "us-caissi",
+      "title": "Center for Advancing Innovation and Standards for Super Intelligence (formerly CAISI)",
+      "authors": [
+        "NIST, US Department of Commerce"
+      ],
+      "year": 2025,
+      "date": "2025-06-03",
+      "venue": "United States · Government body",
+      "url": "https://www.nist.gov/caisi",
+      "tags": [
+        "testing",
+        "frontier-models"
+      ],
+      "summary": "The US government's main technical contact point for frontier AI companies. It tests models and writes voluntary guidance.",
+      "key_contributions": [
+        "Runs voluntary agreements with developers and leads unclassified tests of cyber, biological and chemical risks",
+        "Also evaluates foreign models; it published assessments of Chinese models in 2026",
+        "Put out draft guidance in November 2026 on measuring how much AI helps people do harmful tasks"
+      ],
+      "why_it_matters": "If the US moves to required testing, this body is a likely home for it. Several bills already give it that role.",
+      "related_ids": [
+        "us-safe-ai-act-draft",
+        "us-eo-14409-frontier-innovation-security"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "Operating. Its work with companies is voluntary. Its name changed after Executive Order 14434, so older sources say CAISI or the US AI Safety Institute.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Government body",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Nextgov on the June 2025 renaming from the AI Safety Institute",
+            "url": "https://www.nextgov.com/artificial-intelligence/2025/06/commerce-rebrands-its-ai-safety-institute/405803/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-caissi"
+    },
+    {
+      "id": "kadrey-v-meta",
+      "title": "Kadrey v. Meta",
+      "authors": [
+        "US District Court, Northern District of California"
+      ],
+      "year": 2025,
+      "date": "2025-06-25",
+      "venue": "United States · Court case",
+      "url": "https://www.copyright.gov/fair-use/summaries/Kadrey-v-Meta-Platforms-Inc-788-F-Supp-3d-1028-ND-Cal-2025.pdf",
+      "tags": [
+        "copyright",
+        "training-data"
+      ],
+      "summary": "Thirteen authors sued Meta over training on their books. Meta won, but the judge stressed that the authors had simply not proved harm to their market.",
+      "key_contributions": [
+        "The court called training \"highly transformative\" and found Meta's use fair",
+        "It said a flood of competing AI-written works could count as market harm, but these authors had not shown it",
+        "The result applies to this record, not to all AI training"
+      ],
+      "why_it_matters": "Together with Bartz, it shows trial judges in the same court reasoning differently about market harm.",
+      "related_ids": [
+        "bartz-v-anthropic",
+        "thomson-reuters-v-ross"
+      ],
+      "policy": {
+        "status": "decided",
+        "status_label": "Case closed",
+        "status_note": "Decided at trial court level, on the evidence in this case only.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Court case",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "AI training lawsuit tracker",
+            "url": "https://www.ainvasion.com/ai-training-data-lawsuits/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#kadrey-v-meta"
+    },
+    {
+      "id": "us-senate-ai-moratorium-vote",
+      "title": "Senate Vote to Strike the Ten-Year Ban on State AI Laws",
+      "authors": [
+        "US Senate"
+      ],
+      "year": 2025,
+      "date": "2025-07-01",
+      "venue": "United States · Congressional vote",
+      "url": "https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote/",
+      "tags": [
+        "preemption",
+        "congress",
+        "history"
+      ],
+      "summary": "The Senate voted 99 to 1 to remove a provision that would have stopped states from enforcing their own AI laws for ten years.",
+      "key_contributions": [
+        "The provision had been part of a large budget bill",
+        "The near-unanimous vote left states free to keep legislating"
+      ],
+      "why_it_matters": "It is the reason states became the main source of US AI rules, and why the White House later turned to an executive order.",
+      "related_ids": [
+        "us-eo-14365-state-law-preemption"
+      ],
+      "policy": {
+        "status": "historical",
+        "status_label": "Historical",
+        "status_note": "Settled. The provision was removed.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Congressional vote",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-senate-ai-moratorium-vote"
+    },
+    {
+      "id": "americas-ai-action-plan",
+      "title": "America's AI Action Plan",
+      "authors": [
+        "The White House"
+      ],
+      "year": 2025,
+      "date": "2025-07-23",
+      "venue": "United States · Policy plan",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+      "tags": [
+        "infrastructure",
+        "open-models",
+        "competitiveness"
+      ],
+      "summary": "The administration's master plan for AI, organized around three goals: speed up innovation, build the infrastructure, and lead internationally.",
+      "key_contributions": [
+        "Backs open-source and open-weight models, leaving release decisions to developers",
+        "Suggests weighing a state's AI rules when awarding AI-related federal funding",
+        "Calls for federal testing of frontier models for cyber, chemical, biological and similar risks",
+        "Would require screening of synthetic DNA orders by federally funded institutions"
+      ],
+      "why_it_matters": "It shows where federal money and attention go. For operators, it signals lighter federal rules, faster data center permitting and growing government interest in model testing.",
+      "related_ids": [
+        "us-eo-14179-removing-barriers",
+        "us-eo-14318-data-center-permitting",
+        "us-eo-14365-state-law-preemption"
+      ],
+      "policy": {
+        "status": "guidance",
+        "status_label": "Policy or guidance",
+        "status_note": "A plan of recommended actions, not a law.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Policy plan",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters like the pro-growth focus; critics say it underweights safety, labor and state authority.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#americas-ai-action-plan"
+    },
+    {
+      "id": "us-eo-14318-data-center-permitting",
+      "title": "Executive Order 14318: Faster Federal Permitting for Data Centers",
+      "authors": [
+        "President Trump"
+      ],
+      "year": 2025,
+      "date": "2025-07-23",
+      "venue": "United States · Executive order",
+      "url": "https://www.federalregister.gov/documents/2025/07/28/2025-14212/accelerating-federal-permitting-of-data-center-infrastructure",
+      "tags": [
+        "infrastructure",
+        "energy"
+      ],
+      "summary": "Directs agencies to speed up environmental and land-use approvals for very large AI data centers and the power equipment that feeds them.",
+      "key_contributions": [
+        "Covers projects such as those with at least $500 million committed or more than 100 megawatts of new load",
+        "Directs a financial support initiative: loans, grants, tax incentives and purchase agreements",
+        "Opens some federal and military land to data center projects",
+        "Revokes the earlier Biden AI infrastructure order"
+      ],
+      "why_it_matters": "Power and permits are among the main bottlenecks for AI growth, so this directly affects how fast and where capacity gets built.",
+      "related_ids": [
+        "americas-ai-action-plan"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect.",
+        "effective_date": "2025-07-23",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters stress national competitiveness; critics raise electricity prices, water use and weaker environmental review.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14318-data-center-permitting"
+    },
+    {
+      "id": "us-eo-14319-unbiased-ai",
+      "title": "Executive Order 14319: Preventing Woke AI in the Federal Government",
+      "authors": [
+        "President Trump"
+      ],
+      "year": 2025,
+      "date": "2025-07-23",
+      "venue": "United States · Executive order",
+      "url": "https://www.federalregister.gov/documents/2025/07/28/2025-14217/preventing-woke-ai-in-the-federal-government",
+      "tags": [
+        "procurement",
+        "speech"
+      ],
+      "summary": "Sets two conditions for chatbots and similar language models that the federal government buys: they should be truth-seeking and ideologically neutral.",
+      "key_contributions": [
+        "Applies to federal procurement, not to the private market",
+        "Implemented by budget office memo M-26-04, issued December 11, 2025",
+        "National security systems can be excepted"
+      ],
+      "why_it_matters": "Any company selling language models to the government needs contract terms and documentation that match these principles.",
+      "related_ids": [
+        "us-omb-m-26-04"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect. The implementing memo expires two years after issue unless extended.",
+        "effective_date": "2025-07-23",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters see protection against politically slanted tools; critics say \"neutrality\" is hard to define and could itself steer content.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14319-unbiased-ai"
+    },
+    {
+      "id": "guard-act-s-3062",
+      "title": "GUARD Act (S. 3062)",
+      "authors": [
+        "Sen. Josh Hawley"
+      ],
+      "year": 2025,
+      "date": "2025-10-28",
+      "venue": "United States · Bill",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3062.xml",
+      "tags": [
+        "children",
+        "chatbots",
+        "congress"
+      ],
+      "summary": "A Senate bill to keep AI companion chatbots away from children by requiring age checks.",
+      "key_contributions": [
+        "Approved by the Senate Judiciary Committee on April 30, 2026",
+        "Reported to the full Senate on May 11, 2026",
+        "As summarized by a legal reference site, it would bar minors from publicly available AI companions and allow penalties up to $250,000 per violation"
+      ],
+      "why_it_matters": "Child safety is the area where federal AI legislation has moved furthest with support from both parties.",
+      "related_ids": [
+        "california-sb-243-companion-chatbots",
+        "colorado-hb-26-1263-chatbot-safety"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Awaiting a Senate floor vote as of the last recorded action. It would need reintroduction once the two-year Congress ends in early January 2027.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Bill",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters cite harm to teens; critics raise privacy concerns about age verification.",
+        "sources": [
+          {
+            "label": "Summary of provisions",
+            "url": "https://www.recordinglaw.com/us-laws/ai-laws/ai-companion-chatbot-laws/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#guard-act-s-3062"
+    },
+    {
+      "id": "us-eo-14365-state-law-preemption",
+      "title": "Executive Order 14365: Ensuring a National Policy Framework for AI",
+      "authors": [
+        "President Trump"
+      ],
+      "year": 2025,
+      "date": "2025-12-11",
+      "venue": "United States · Executive order",
+      "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence",
+      "tags": [
+        "preemption",
+        "states"
+      ],
+      "summary": "The administration's push against a patchwork of state AI laws. It created a Justice Department task force to challenge state laws and asked Congress for one national rule.",
+      "key_contributions": [
+        "Created an AI Litigation Task Force whose sole job is challenging conflicting state AI laws",
+        "Told the Commerce Department to list burdensome state laws and tie some broadband funds to them",
+        "Asked the communications and trade regulators to act on disclosure and deception",
+        "Its proposed legislation would leave alone child safety, data center siting and state government use"
+      ],
+      "why_it_matters": "An order cannot erase state law by itself; that takes Congress or the courts. So companies still have to follow state AI laws while this fight plays out.",
+      "related_ids": [
+        "us-national-ai-legislative-framework",
+        "us-ftc-ai-accuracy-statement",
+        "us-senate-ai-moratorium-vote",
+        "xai-v-colorado"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect, but it does not itself cancel any state law. As of November 2026 a legal reference site found the task force and the recommendations to Congress done, the trade commission statement only proposed, and no published Commerce list.",
+        "effective_date": "2025-12-11",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters argue 50 rulebooks slow innovation. Critics say states are filling a gap Congress left open and that the order stretches executive power.",
+        "sources": [
+          {
+            "label": "Status by order (Recording Law)",
+            "url": "https://www.recordinglaw.com/us-laws/ai-laws/trump-ai-executive-orders/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14365-state-law-preemption"
+    },
+    {
+      "id": "us-omb-m-26-04",
+      "title": "OMB Memo M-26-04: Unbiased AI Principles in Federal Contracts",
+      "authors": [
+        "Office of Management and Budget"
+      ],
+      "year": 2025,
+      "date": "2025-12-11",
+      "venue": "United States · Agency guidance",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles-1.pdf",
+      "tags": [
+        "procurement"
+      ],
+      "summary": "Turns the \"unbiased AI\" order into contract language. Federal contracts for language models must include truth-seeking and neutrality terms.",
+      "key_contributions": [
+        "Agencies had to update buying procedures by March 11, 2026",
+        "Vendors are asked for usage policies, model documentation and a feedback channel",
+        "Refusing to fix a violation can end the contract"
+      ],
+      "why_it_matters": "For AI vendors, this is a compliance and revenue condition for federal work.",
+      "related_ids": [
+        "us-eo-14319-unbiased-ai"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect. Lapses two years after issue unless the budget office extends it.",
+        "effective_date": "2025-12-11",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Agency guidance",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-omb-m-26-04"
+    },
+    {
+      "id": "us-national-ai-legislative-framework",
+      "title": "National Policy Framework for AI: Legislative Recommendations",
+      "authors": [
+        "The White House"
+      ],
+      "year": 2026,
+      "date": "2026-03-20",
+      "venue": "United States · Policy plan",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+      "tags": [
+        "preemption",
+        "congress"
+      ],
+      "summary": "The White House's wish list for a national AI law. It asks Congress to override many state AI rules and rely on existing regulators instead of creating a new one.",
+      "key_contributions": [
+        "Would override state laws on AI development and those that place \"undue burdens\" on AI",
+        "Would keep state power over child protection, fraud, consumer protection, zoning and the state's own AI use",
+        "Opposes a new federal AI rulemaking body",
+        "Leaves the copyright question on training data to the courts",
+        "Asks for child-safety features and protection for household electricity bills"
+      ],
+      "why_it_matters": "It frames one side of the main debate in Washington: a light national standard versus stronger rules or a dedicated regulator.",
+      "related_ids": [
+        "us-eo-14365-state-law-preemption",
+        "us-frontier-act-hr-9925",
+        "slotkin-ai-plan"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Recommendations to Congress. No federal law overriding state AI laws had been found as of late December 2026.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Policy plan",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Compare with proposals for a new AI agency from Sen. Slotkin and Sen. Sanders.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-national-ai-legislative-framework"
+    },
+    {
+      "id": "us-eo-14409-frontier-innovation-security",
+      "title": "Executive Order 14409: Promoting Advanced AI Innovation and Security",
+      "authors": [
+        "President Trump"
+      ],
+      "year": 2026,
+      "date": "2026-06-02",
+      "venue": "United States · Executive order",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+      "tags": [
+        "frontier-models",
+        "cybersecurity",
+        "voluntary"
+      ],
+      "summary": "Focuses on AI and cybersecurity. It sets up a voluntary way for developers to give the government early access to their most capable models.",
+      "key_contributions": [
+        "Creates a classified process to judge which models have serious cyber capabilities",
+        "Voluntary framework includes government access of up to 30 days before release",
+        "Explicitly rules out mandatory licensing or pre-approval of AI models",
+        "Makes prosecution of AI-enabled hacking a priority"
+      ],
+      "why_it_matters": "It shows the federal line in mid-2026: closer cooperation on security, but no permit needed to release a model.",
+      "related_ids": [
+        "us-caissi",
+        "us-si-force-enforcement-memo"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect. The frontier model framework is voluntary.",
+        "effective_date": "2026-06-02",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Critics who want mandatory testing say voluntary access is not enough; supporters say licensing would slow US developers.",
+        "sources": [
+          {
+            "label": "Federal Register citation: 91 FR 34565",
+            "url": "https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14409-frontier-innovation-security"
+    },
+    {
+      "id": "us-ftc-ai-accuracy-statement",
+      "title": "FTC Proposed Policy Statement on Suppressing Accuracy in AI Systems",
+      "authors": [
+        "Federal Trade Commission"
+      ],
+      "year": 2026,
+      "date": "2026-07-07",
+      "venue": "United States · Proposed agency statement",
+      "url": "https://www.federalregister.gov/documents/2026/07/07/2026-13628/policy-statement-concerning-the-suppression-of-accuracy-in-artificial-intelligence-systems",
+      "tags": [
+        "consumer-protection",
+        "preemption"
+      ],
+      "summary": "The FTC proposes to treat it as deceptive when an AI company quietly steers answers toward goals users did not ask for, even if a state law prompted the steering.",
+      "key_contributions": [
+        "Relies on the long-standing ban on deceptive practices",
+        "Clear and prominent disclosure can avoid liability",
+        "Honest mistakes (\"hallucinations\") are not treated as violations by themselves",
+        "Names Colorado's AI law as an example that could pressure companies to alter outputs"
+      ],
+      "why_it_matters": "It is the federal argument for setting aside parts of state AI laws using consumer protection law rather than a new statute.",
+      "related_ids": [
+        "us-eo-14365-state-law-preemption",
+        "colorado-sb-26-189"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Proposed only. Comments closed July 31, 2026, and no final version was found.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Proposed agency statement",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters see truth-in-advertising for AI; critics see an attempt to knock out state anti-discrimination rules.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-ftc-ai-accuracy-statement"
+    },
+    {
+      "id": "bartz-v-anthropic",
+      "title": "Bartz v. Anthropic",
+      "authors": [
+        "US District Court, Northern District of California"
+      ],
+      "year": 2026,
+      "date": "2026-07-20",
+      "venue": "United States · Court case",
+      "url": "https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf",
+      "tags": [
+        "copyright",
+        "training-data"
+      ],
+      "summary": "Authors sued Anthropic over books used to train its models. The judge found training itself was fair use, but keeping a library of pirated copies was not. The case then settled for $1.5 billion.",
+      "key_contributions": [
+        "The 2025 ruling separated how a model learns from how the books were obtained",
+        "Final approval of the settlement came July 20, 2026",
+        "About $3,000 per work, covering past conduct only",
+        "Anthropic must destroy the pirated files, subject to legal holds"
+      ],
+      "why_it_matters": "It put a price on how training data is acquired. For investors, data provenance is now a balance-sheet risk.",
+      "related_ids": [
+        "kadrey-v-meta",
+        "thomson-reuters-v-ross"
+      ],
+      "policy": {
+        "status": "decided",
+        "status_label": "Case closed",
+        "status_note": "Settled with final approval. The fair use ruling is from one trial court and does not bind others.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Court case",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Authors Guild on final approval",
+            "url": "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#bartz-v-anthropic"
+    },
+    {
+      "id": "us-frontier-act-hr-9925",
+      "title": "FRONTIER Act (H.R. 9925)",
+      "authors": [
+        "Reps. Jay Obernolte and Lori Trahan"
+      ],
+      "year": 2026,
+      "date": "2026-07-23",
+      "venue": "United States · Bill",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm",
+      "tags": [
+        "frontier-models",
+        "audits",
+        "preemption",
+        "congress"
+      ],
+      "summary": "A bipartisan House bill for a single national rulebook on catastrophic risk from the most powerful AI models. The bigger the developer, the more it must do.",
+      "key_contributions": [
+        "All frontier developers publish a transparency report with each new model",
+        "Large developers publish a safety framework and get a yearly outside audit",
+        "Very large developers (over $5 billion in revenue and $10 billion in AI spending) also hire a licensed independent verifier",
+        "Serious incidents reported within 72 hours, or 24 hours if lives are at imminent risk",
+        "Would block states from adding their own frontier transparency, audit and incident rules, while keeping general laws, child protection and rules for users of AI"
+      ],
+      "why_it_matters": "This is the leading example of the bargain under discussion: real federal duties in exchange for overriding overlapping state laws.",
+      "related_ids": [
+        "california-sb-53-frontier-ai",
+        "new-york-raise-act",
+        "us-safe-ai-act-draft"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Introduced and referred to two House committees. No further action was recorded as of late December 2026. The two-year Congress ends in early January 2027, so it would need to be reintroduced.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Bill",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters like a uniform standard with audits; critics object to overriding California- and New York-style laws.",
+        "sources": [
+          {
+            "label": "Bill status record",
+            "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml"
+          },
+          {
+            "label": "Sponsors' release",
+            "url": "https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-frontier-act-hr-9925"
+    },
+    {
+      "id": "ban-artificial-superintelligence-act",
+      "title": "Ban Artificial Superintelligence Act",
+      "authors": [
+        "Sen. Bernie Sanders and Rep. Greg Casar"
+      ],
+      "year": 2026,
+      "date": "2026-09-03",
+      "venue": "United States · Bill",
+      "url": "https://www.sanders.senate.gov/?p=102465",
+      "tags": [
+        "pause",
+        "superintelligence",
+        "regulator",
+        "congress"
+      ],
+      "summary": "A proposal to permanently outlaw AI that surpasses human intelligence and to pause advanced AI until a new federal department sets safety rules.",
+      "key_contributions": [
+        "New cabinet-level AI agency",
+        "Temporary pause on advanced development until rules exist",
+        "Penalties include dissolving companies and up to 20 years in prison",
+        "Directs the US to seek international agreements"
+      ],
+      "why_it_matters": "It marks one far end of the policy range, which helps in judging where other proposals sit.",
+      "related_ids": [
+        "slotkin-ai-plan"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Proposed only. The official release gives September 3, 2026 as the announcement; news coverage of the bill's unveiling is dated September 23. No bill number was confirmed.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Bill",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters cite existential risk; critics say it is unenforceable and would push development abroad.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#ban-artificial-superintelligence-act"
+    },
+    {
+      "id": "thomson-reuters-v-ross",
+      "title": "Thomson Reuters v. ROSS Intelligence",
+      "authors": [
+        "US Court of Appeals, Third Circuit"
+      ],
+      "year": 2026,
+      "date": "2026-09-29",
+      "venue": "United States · Court case",
+      "url": "https://www.ballardspahr.com/insights/alerts-and-articles/2026/10/third-circuit-addresses-fair-use-in-ai-training-but-leaves-generative-ai-questions-unresolved",
+      "tags": [
+        "copyright",
+        "training-data"
+      ],
+      "summary": "The first federal appeals court ruling on AI training and fair use. ROSS copied Westlaw's legal summaries to build a rival search tool, and the court said that was not fair use.",
+      "key_contributions": [
+        "Direct competition with the original product weighed heavily",
+        "The court noted ROSS's tool could not create original text, unlike generative AI",
+        "It left open whether training generative models on books is fair use"
+      ],
+      "why_it_matters": "Training on a competitor's content to build a substitute looks risky. The bigger generative AI question is still open.",
+      "related_ids": [
+        "bartz-v-anthropic",
+        "kadrey-v-meta"
+      ],
+      "policy": {
+        "status": "decided",
+        "status_label": "Case closed",
+        "status_note": "Decided September 29, 2026. A case tracker reports that rehearing was denied December 2, 2026.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Court case",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Opinion (Third Circuit)",
+            "url": "https://www2.ca3.uscourts.gov/opinarch/252153p.pdf"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#thomson-reuters-v-ross"
+    },
+    {
+      "id": "us-eo-14434-super-intelligence",
+      "title": "Executive Order 14434: Inaugurating the Era of Super Intelligence",
+      "authors": [
+        "President Trump"
+      ],
+      "year": 2026,
+      "date": "2026-09-29",
+      "venue": "United States · Executive order",
+      "url": "https://www.presidency.ucsb.edu/documents/executive-order-14434-inaugurating-the-era-super-intelligence",
+      "tags": [
+        "terminology"
+      ],
+      "summary": "Mostly a change of words. Federal agencies must say \"Super Intelligence\" or \"SI\" where they used to say \"Artificial Intelligence\" in non-legal documents.",
+      "key_contributions": [
+        "Uses the existing legal definition of AI until a new one is adopted",
+        "Asked for proposed legislative language within 60 days",
+        "Changes no statute and creates no new duty for companies"
+      ],
+      "why_it_matters": "It explains why recent federal documents say \"SI\". Reading them, treat SI and AI as the same thing unless a document says otherwise.",
+      "related_ids": [
+        "us-caissi",
+        "nist-ai-rmf"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect. It changes terminology, not legal obligations.",
+        "effective_date": "2026-09-29",
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Executive order",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-eo-14434-super-intelligence"
+    },
+    {
+      "id": "white-house-frontier-safety-accord",
+      "title": "White House and Industry Accord on Frontier Model Safety",
+      "authors": [
+        "The White House and AI companies"
+      ],
+      "year": 2026,
+      "date": "2026-09-29",
+      "venue": "United States · Voluntary commitment",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/09/white-house-unveils-super-intelligence-executive-order-and-industry-accord/416325/",
+      "tags": [
+        "frontier-models",
+        "audits",
+        "voluntary"
+      ],
+      "summary": "An agreement signed at the White House by the President and leaders of Google, Anthropic, Meta, OpenAI, xAI and NVIDIA describing how companies should police their own frontier models.",
+      "key_contributions": [
+        "Internal controls over a model's capabilities and behavior in training and use",
+        "An internal team overseeing those controls",
+        "Independent outside auditors",
+        "An independent committee that reviews the reports"
+      ],
+      "why_it_matters": "It resembles how public companies handle financial controls: internal controls, internal audit, external audit and an audit committee.",
+      "related_ids": [
+        "us-eo-14434-super-intelligence",
+        "california-sb-813-ab-1405-ai-auditors"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Based on press reporting. The accord's own text was not located, and the report does not say it is legally enforceable.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Voluntary commitment",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#white-house-frontier-safety-accord"
+    },
+    {
+      "id": "us-safe-ai-act-draft",
+      "title": "SAFE AI Act (discussion draft)",
+      "authors": [
+        "Reps. Sara Jacobs, Celeste Maloy and Don Beyer"
+      ],
+      "year": 2026,
+      "date": "2026-12-02",
+      "venue": "United States · Draft bill",
+      "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+      "tags": [
+        "frontier-models",
+        "testing",
+        "liability",
+        "congress"
+      ],
+      "summary": "A bipartisan draft that would require outside safety checks before release of frontier models and set a federal floor that states can build on.",
+      "key_contributions": [
+        "Developers publish safety frameworks that they cannot loosen on their own",
+        "Government-accredited evaluators check compliance before release",
+        "Developers must disclose when AI substantially runs its own research and development",
+        "Developers are liable for reasonably foreseeable harm to others",
+        "Whistleblower protection"
+      ],
+      "why_it_matters": "It is the clearest contrast with the FRONTIER Act: a floor for the states rather than a ceiling.",
+      "related_ids": [
+        "us-frontier-act-hr-9925",
+        "us-caissi"
+      ],
+      "policy": {
+        "status": "draft",
+        "status_label": "Draft",
+        "status_note": "A draft released for feedback, not an introduced bill.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Draft bill",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-safe-ai-act-draft"
+    },
+    {
+      "id": "slotkin-ai-plan",
+      "title": "Senator Slotkin's AI Plan",
+      "authors": [
+        "Sen. Elissa Slotkin"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "United States · Policy proposal",
+      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+      "tags": [
+        "pause",
+        "regulator",
+        "labor",
+        "congress"
+      ],
+      "summary": "A plan from Michigan's Democratic senator that calls for a pause on the most advanced AI while Congress builds an oversight system, plus an \"AI Bill of Rights\".",
+      "key_contributions": [
+        "Pause frontier model development, new data center build-out until states set guardrails, and top chip sales to China",
+        "New independent AI Safety Agency with binding rules, pre-release testing and power to fine",
+        "Right to reach a human, to know when AI made a high-stakes decision, to data privacy, and to job security",
+        "Up to 10% extra federal tax on AI company revenue to fund worker support",
+        "Company liability for harm their products cause"
+      ],
+      "why_it_matters": "It bundles safety, worker and consumer ideas into one agenda and is among the more far-reaching plans from a sitting senator.",
+      "related_ids": [
+        "joint-select-committee-on-ai",
+        "ban-artificial-superintelligence-act",
+        "us-national-ai-legislative-framework"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "A plan, not a bill. Its joint committee proposal is tracked separately.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Policy proposal",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters say powerful AI needs nuclear-style oversight. Critics argue a pause would cede ground to China, and the White House framework opposes a new AI regulator.",
+        "sources": [
+          {
+            "label": "Announcement, December 7, 2026",
+            "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#slotkin-ai-plan"
+    },
+    {
+      "id": "joint-select-committee-on-ai",
+      "title": "Proposed Joint Select Committee on AI",
+      "authors": [
+        "Incoming Senate Democratic caucus"
+      ],
+      "year": 2026,
+      "date": "2026-12-10",
+      "venue": "United States · Policy proposal",
+      "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+      "tags": [
+        "congress"
+      ],
+      "summary": "A proposed committee of both houses of Congress with power to write AI legislation, modeled on the 1946 committee that oversaw atomic energy.",
+      "key_contributions": [
+        "The incoming Senate Democratic caucus voted to back it on or about December 10, 2026",
+        "Meant to be bipartisan and to include both chambers",
+        "Sponsors hoped to win Senate Republican and House support by early January"
+      ],
+      "why_it_matters": "Today AI is split across many committees. A single one could move legislation faster, or concentrate the fight.",
+      "related_ids": [
+        "slotkin-ai-plan"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Proposed. A party caucus vote does not create the committee; both chambers would have to agree.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Policy proposal",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#joint-select-committee-on-ai"
+    },
+    {
+      "id": "export-controls-modernization-act",
+      "title": "Export Controls Modernization Act of 2026 (S. 6088)",
+      "authors": [
+        "US Congress"
+      ],
+      "year": 2026,
+      "date": "2026-12-21",
+      "venue": "United States · Bill passed by Congress",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xml/BILLS-119s6088es.xml",
+      "tags": [
+        "chips",
+        "china",
+        "national-security"
+      ],
+      "summary": "A bill to write limits on selling advanced AI chips to China into law, instead of leaving them to each administration's rules.",
+      "key_contributions": [
+        "Requires licenses for advanced AI chips sold to countries of concern",
+        "Bans sales of the most powerful tier to those countries",
+        "Requires chip exports to carry security features such as location checks within about a year",
+        "Pushes allies to align controls on chip-making equipment"
+      ],
+      "why_it_matters": "Chips are the choke point of the AI supply chain. The bill affects chipmakers' revenue, cloud access abroad and US-China relations.",
+      "related_ids": [
+        "slotkin-ai-plan"
+      ],
+      "policy": {
+        "status": "awaiting_enactment",
+        "status_label": "Passed, not yet law",
+        "status_note": "Passed the Senate December 20 and the House 331 to 0 on December 21, 2026, and sent to the President that day. The President said in late December that he would not sign it but would let it become law, which press reports expect in early January 2027. Check for the final outcome.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Bill passed by Congress",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters call it essential to national security. The President said it does serious damage to US-China relations, and the European Commission objected to parts affecting allies.",
+        "sources": [
+          {
+            "label": "Bill status record",
+            "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
+          },
+          {
+            "label": "CNBC, December 27, 2026",
+            "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+          },
+          {
+            "label": "Al Jazeera, December 28, 2026",
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#export-controls-modernization-act"
+    },
+    {
+      "id": "us-si-force-enforcement-memo",
+      "title": "White House Memo: Enforcing Existing Federal Law on AI Harms",
+      "authors": [
+        "White House Super Intelligence Force"
+      ],
+      "year": 2026,
+      "date": "2026-12-22",
+      "venue": "United States · Agency guidance",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "tags": [
+        "enforcement"
+      ],
+      "summary": "Tells every federal agency to use the laws already on the books against AI-related harms, and to consider updating rules where needed.",
+      "key_contributions": [
+        "Directs vigorous enforcement of existing criminal, civil and regulatory law",
+        "Press coverage lists four focus areas: children and families, fraud, cyberattacks, and national security",
+        "Leaves room for modernizing old rules or adopting new ones",
+        "Creates no rights or duties for the public by itself"
+      ],
+      "why_it_matters": "The practical message for companies: there may be no new AI statute, but consumer protection, fraud and safety laws already apply to AI products.",
+      "related_ids": [
+        "us-ftc-ai-accuracy-statement",
+        "us-eo-14409-frontier-innovation-security"
+      ],
+      "policy": {
+        "status": "guidance",
+        "status_label": "Policy or guidance",
+        "status_note": "Internal direction to agencies. The memo itself is undated; press reports date it December 22, 2026.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-federal",
+        "instrument_type": "Agency guidance",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Government Executive coverage",
+            "url": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#us-si-force-enforcement-memo"
+    },
+    {
+      "id": "california-ai-transparency-act",
+      "title": "California AI Transparency Act (SB 942, amended by AB 853)",
+      "authors": [
+        "State of California"
+      ],
+      "year": 2024,
+      "date": "2024-09-19",
+      "venue": "California · Statute",
+      "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab853",
+      "tags": [
+        "transparency",
+        "deepfakes",
+        "provenance"
+      ],
+      "summary": "Makes large AI providers help people tell real media from AI-made media.",
+      "key_contributions": [
+        "Applies to generative AI systems with over one million monthly users",
+        "Free tool to check whether an image, video or audio clip came from that system",
+        "Hidden, hard-to-remove markers in generated media",
+        "Penalty of $5,000 per violation per day",
+        "From January 1, 2027, hosting platforms may not knowingly offer systems that skip the markers"
+      ],
+      "why_it_matters": "It pushes labeling technology into mainstream products, alongside similar rules in the EU, China and New York.",
+      "related_ids": [
+        "new-york-provenance-training-data-laws",
+        "china-ai-labeling-measures",
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since August 2, 2026, after a delay. A 2026 law (SB 1000) strengthens parts of it.",
+        "effective_date": "2026-08-02",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-ai-transparency-act"
+    },
+    {
+      "id": "california-ab-2013-training-data",
+      "title": "California AB 2013: Training Data Transparency",
+      "authors": [
+        "State of California"
+      ],
+      "year": 2024,
+      "date": "2024-09-28",
+      "venue": "California · Statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB2013",
+      "tags": [
+        "training-data",
+        "transparency"
+      ],
+      "summary": "Requires developers of generative AI to publish a summary of the data used to train their systems.",
+      "key_contributions": [
+        "Aimed at systems made available to Californians"
+      ],
+      "why_it_matters": "It gives creators, customers and rivals a first look at what goes into a model, and links to the copyright fight.",
+      "related_ids": [
+        "new-york-provenance-training-data-laws",
+        "bartz-v-anthropic"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since January 1, 2026. Details come from a Stanford law center analysis because the official text could not be opened during checking.",
+        "effective_date": "2026-01-01",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Stanford Center for Internet and Society analysis",
+            "url": "https://cyberlaw.stanford.edu/publications/californias-ab-2013-generative-ai-developers-must-show-their-data"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-ab-2013-training-data"
+    },
+    {
+      "id": "california-ccpa-admt-rules",
+      "title": "California Privacy Rules on Automated Decisions",
+      "authors": [
+        "California Privacy Protection Agency"
+      ],
+      "year": 2025,
+      "date": "2025-09-23",
+      "venue": "California · Regulation",
+      "url": "https://www.cppa.ca.gov/announcements/2025/20250923.html",
+      "tags": [
+        "automated-decisions",
+        "privacy",
+        "employment"
+      ],
+      "summary": "Privacy rules that give Californians notice and choices when a business uses automated tools for significant decisions about them.",
+      "key_contributions": [
+        "Notice before the tool is used",
+        "Right to opt out unless an exception applies, such as a human appeal",
+        "Right to ask how the tool was used",
+        "Risk assessments for older data uses are due by December 31, 2027"
+      ],
+      "why_it_matters": "It reaches ordinary businesses, not just AI companies: anyone using software to screen, score or decide.",
+      "related_ids": [
+        "colorado-sb-26-189"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "Approved September 23, 2025. Risk assessment duties began January 1, 2026; duties for automated decisions start January 1, 2027. The finer points come from a law firm summary.",
+        "effective_date": "2027-01-01",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Regulation",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Alston & Bird summary, December 2026",
+            "url": "https://www.alston.com/en/insights/publications/2026/12/ai-automated-decision-making-chatbot-regulations"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-ccpa-admt-rules"
+    },
+    {
+      "id": "california-sb-53-frontier-ai",
+      "title": "California SB 53: Transparency in Frontier AI Act",
+      "authors": [
+        "State of California"
+      ],
+      "year": 2025,
+      "date": "2025-09-29",
+      "venue": "California · Statute",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+      "tags": [
+        "frontier-models",
+        "transparency",
+        "whistleblowers"
+      ],
+      "summary": "The first US state law aimed at the most powerful AI models. Big developers must publish how they manage catastrophic risks and report serious incidents.",
+      "key_contributions": [
+        "Covers models trained with more than 10^26 operations; the heaviest duties fall on developers with over $500 million in revenue",
+        "Transparency report before releasing a frontier model",
+        "Safety incidents reported within 15 days, or 24 hours if there is imminent danger",
+        "Whistleblower protections",
+        "Civil penalties up to $1 million per violation"
+      ],
+      "why_it_matters": "Because leading labs operate in California, its rules act as a national baseline.",
+      "related_ids": [
+        "new-york-raise-act",
+        "california-eo-n-16-26",
+        "california-ab-1-sb-27-proposals"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since January 1, 2026. The official text could not be opened during checking, so details come from the Future of Privacy Forum's analysis.",
+        "effective_date": "2026-01-01",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters call it a workable transparency floor; some critics say it is mostly paperwork, others that states should not set national AI policy.",
+        "sources": [
+          {
+            "label": "Future of Privacy Forum analysis",
+            "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-sb-53-frontier-ai"
+    },
+    {
+      "id": "california-sb-243-companion-chatbots",
+      "title": "California SB 243: Companion Chatbots",
+      "authors": [
+        "State of California"
+      ],
+      "year": 2025,
+      "date": "2025-10-13",
+      "venue": "California · Statute",
+      "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb243",
+      "tags": [
+        "children",
+        "chatbots"
+      ],
+      "summary": "Rules for chatbots designed to act like friends or partners, with extra protection for minors.",
+      "key_contributions": [
+        "Must tell users they are talking to AI when a person could be fooled",
+        "Must have a protocol for suicidal or self-harm conversations and refer users to crisis help",
+        "Minors get break reminders at least every three hours by default",
+        "Injured users can sue for at least $1,000 per violation",
+        "Yearly reports to the state start July 1, 2027"
+      ],
+      "why_it_matters": "It became a model for a wave of similar state laws taking effect in 2027.",
+      "related_ids": [
+        "colorado-hb-26-1263-chatbot-safety",
+        "guard-act-s-3062"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since January 1, 2026. Details come from the CalMatters bill record. California added further child-safety duties in 2026 (SB 1119).",
+        "effective_date": "2026-01-01",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "State companion chatbot laws compared",
+            "url": "https://www.recordinglaw.com/us-laws/ai-laws/ai-companion-chatbot-laws/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-sb-243-companion-chatbots"
+    },
+    {
+      "id": "california-ab-1609-customer-service-chatbots",
+      "title": "California AB 1609: Customer Service Chatbots",
+      "authors": [
+        "State of California"
+      ],
+      "year": 2026,
+      "date": "2026-09",
+      "venue": "California · Statute",
+      "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1609",
+      "tags": [
+        "chatbots",
+        "consumer-protection"
+      ],
+      "summary": "Large companies must say when customer service is a bot and let people reach a human.",
+      "key_contributions": [
+        "Applies to businesses with more than $500 million in annual revenue that serve Californians",
+        "During business hours, a customer who asks must be able to reach a person, with a good-faith effort to connect within 15 minutes or schedule a callback",
+        "Penalties up to $5,000 for a first violation and $10,000 after that",
+        "Enforced by public officials; the law gives customers no right to sue under it"
+      ],
+      "why_it_matters": "A version of the \"right to a human\" idea has already become law for big companies in one state.",
+      "related_ids": [
+        "slotkin-ai-plan"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "Signed in September 2026 (chapter 733). Takes effect January 1, 2027. Details come from legal analysis.",
+        "effective_date": "2027-01-01",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "National Law Review",
+            "url": "https://natlawreview.com/article/californias-new-chatbot-law-requires-human-customer-service-access"
+          },
+          {
+            "label": "Alston & Bird summary",
+            "url": "https://www.alston.com/en/insights/publications/2026/12/ai-automated-decision-making-chatbot-regulations"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-ab-1609-customer-service-chatbots"
+    },
+    {
+      "id": "california-sb-813-ab-1405-ai-auditors",
+      "title": "California SB 813 and AB 1405: Independent AI Auditors",
+      "authors": [
+        "State of California"
+      ],
+      "year": 2026,
+      "date": "2026-09-09",
+      "venue": "California · Statute",
+      "url": "https://www.crowell.com/en/insights/client-alerts/california-establishes-first-in-the-nation-framework-for-verifying-independent-ai-auditors",
+      "tags": [
+        "audits",
+        "standards"
+      ],
+      "summary": "Two laws that build a profession of AI auditors: one registers them, the other creates an optional higher tier of independent verifiers.",
+      "key_contributions": [
+        "No company is forced to get an audit",
+        "From January 1, 2029, anyone doing covered AI audits must be registered",
+        "An audit by a verified organization can be used as evidence in a lawsuit but does not settle it",
+        "A September 2026 governor's order sped up parts of the timetable"
+      ],
+      "why_it_matters": "It borrows from financial auditing: standards, independence and record keeping. That is a new market for assurance firms.",
+      "related_ids": [
+        "white-house-frontier-safety-accord",
+        "us-frontier-act-hr-9925"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "Signed September 9, 2026. The verifier law takes effect January 1, 2027 and auditor registration is required from January 1, 2029. Law firm summaries differ on some interim dates.",
+        "effective_date": "2027-01-01",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "O'Melveny summary of 2026 California AI laws",
+            "url": "https://www.omm.com/insights/alerts-publications/california-expands-its-ai-rulebook-governor-newsom-signs-over-two-dozen-laws-governing-ai-oversight-and-use/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-sb-813-ab-1405-ai-auditors"
+    },
+    {
+      "id": "california-ab-1-sb-27-proposals",
+      "title": "California AB 1 and SB 27: Frontier AI Proposals",
+      "authors": [
+        "Assemblymember Rebecca Bauer-Kahan and Sen. Josh Becker"
+      ],
+      "year": 2026,
+      "date": "2026-12-07",
+      "venue": "California · Bill",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+      "tags": [
+        "frontier-models",
+        "compute",
+        "self-improvement"
+      ],
+      "summary": "Two new bills that would go well past transparency: state-assigned evaluators inside AI labs, and limits on how much computing power goes to building stronger AI.",
+      "key_contributions": [
+        "AB 1: embedded evaluators, 24-hour incident reports and state power to order a halt",
+        "SB 27: monthly public reports on computing use and a cap on the share spent on covered research",
+        "Both are sponsored by the state Attorney General",
+        "Several figures are still blank in the introduced text"
+      ],
+      "why_it_matters": "If passed, they would be among the strictest frontier AI rules in the US.",
+      "related_ids": [
+        "california-eo-n-16-26",
+        "california-sb-53-frontier-ai"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Introduced December 7, 2026. Not law. Details come from an auditing news site.",
+        "effective_date": null,
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Bill",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "AuditCommons summary",
+            "url": "https://auditcommons.org/news/california-ab1-sb27-embedded-evaluators/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-ab-1-sb-27-proposals"
+    },
+    {
+      "id": "california-eo-n-16-26",
+      "title": "California Executive Order N-16-26: Preparing for AI Emergencies",
+      "authors": [
+        "Governor Gavin Newsom"
+      ],
+      "year": 2026,
+      "date": "2026-12-11",
+      "venue": "California · Executive order",
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "tags": [
+        "frontier-models",
+        "emergency-powers",
+        "self-improvement"
+      ],
+      "summary": "Tells California agencies to get ready for AI safety laws that have not passed yet, including how an emergency shutdown of a model might work.",
+      "key_contributions": [
+        "Draft measures for \"recursive self-improvement\", meaning AI that improves itself",
+        "Draft guidance on containing a dangerous model",
+        "Orders state bodies to retire weak encryption"
+      ],
+      "why_it_matters": "It signals where California may go next: from transparency toward direct intervention powers.",
+      "related_ids": [
+        "california-ab-1-sb-27-proposals",
+        "california-sb-53-frontier-ai"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In effect for state agencies. It creates no enforceable rule for companies. Details come from press coverage because the official page could not be opened.",
+        "effective_date": "2026-12-11",
+        "jurisdiction": "California",
+        "region": "us-state",
+        "instrument_type": "Executive order",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Order explained (OpenTools)",
+            "url": "https://opentools.ai/news/newsom-ai-executive-order-n-16-26-emergency-shutoff-rsi-cap-encryption-explained"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-eo-n-16-26"
+    },
+    {
+      "id": "colorado-sb-24-205",
+      "title": "Colorado SB 24-205: The Original Colorado AI Act",
+      "authors": [
+        "State of Colorado"
+      ],
+      "year": 2024,
+      "date": "2024-05-17",
+      "venue": "Colorado · Statute",
+      "url": "https://agora.eto.tech/instrument/5092",
+      "tags": [
+        "automated-decisions",
+        "discrimination",
+        "history"
+      ],
+      "summary": "The first broad US state law on AI discrimination. It would have required yearly impact assessments for high-risk AI, but it was repealed before taking effect.",
+      "key_contributions": [
+        "Its start date was moved from February 1, 2026 to June 30, 2026",
+        "Repealed and replaced by SB 26-189, signed May 14, 2026"
+      ],
+      "why_it_matters": "Its fate shows how hard it is to pass EU-style AI rules in a US state under business and federal pressure.",
+      "related_ids": [
+        "colorado-sb-26-189",
+        "xai-v-colorado"
+      ],
+      "policy": {
+        "status": "repealed",
+        "status_label": "Repealed",
+        "status_note": "Repealed before it took effect. It never applied.",
+        "effective_date": null,
+        "jurisdiction": "Colorado",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "JD Supra on the repeal and replacement",
+            "url": "https://www.jdsupra.com/legalnews/colorado-ai-law-in-flux-comprehensive-2107294/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#colorado-sb-24-205"
+    },
+    {
+      "id": "colorado-sb-26-189",
+      "title": "Colorado SB 26-189: Automated Decision-Making Technology",
+      "authors": [
+        "State of Colorado"
+      ],
+      "year": 2026,
+      "date": "2026-05-14",
+      "venue": "Colorado · Statute",
+      "url": "https://leg.colorado.gov/bills/sb26-189",
+      "tags": [
+        "automated-decisions",
+        "employment",
+        "consumer-protection"
+      ],
+      "summary": "Colorado's slimmer replacement AI law. It focuses on telling people when software shapes big decisions about them and giving them a way to push back.",
+      "key_contributions": [
+        "Covers education, jobs, housing, lending, insurance, health care and essential government services",
+        "Notice when the technology is used, and a plain-language explanation within 30 days of a bad outcome",
+        "Right to correct data and ask for human review",
+        "Attorney General enforces, with a 60-day chance to fix problems until 2030",
+        "No new right for individuals to sue"
+      ],
+      "why_it_matters": "Any company using AI to screen applicants, tenants, borrowers or patients in Colorado is affected.",
+      "related_ids": [
+        "colorado-sb-24-205",
+        "california-ccpa-admt-rules"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "Signed May 14, 2026. Duties start January 1, 2027 and final rules January 14, 2027. The Attorney General said on December 11, 2026 that the office will not enforce it for the first three months.",
+        "effective_date": "2027-01-01",
+        "jurisdiction": "Colorado",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters see a workable compromise; some consumer advocates preferred the stronger original.",
+        "sources": [
+          {
+            "label": "Attorney General rulemaking page",
+            "url": "https://coag.gov/ai/"
+          },
+          {
+            "label": "National Law Review on enforcement timing",
+            "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#colorado-sb-26-189"
+    },
+    {
+      "id": "colorado-hb-26-1263-chatbot-safety",
+      "title": "Colorado HB 26-1263: Chatbot Safety Act",
+      "authors": [
+        "State of Colorado"
+      ],
+      "year": 2026,
+      "date": "2026-05-29",
+      "venue": "Colorado · Statute",
+      "url": "https://leg.colorado.gov/bills/HB26-1263",
+      "tags": [
+        "children",
+        "chatbots"
+      ],
+      "summary": "Safety rules for conversational AI, with special attention to teenagers.",
+      "key_contributions": [
+        "Estimate users' ages and disclose that they are talking to AI",
+        "Protect teens from sexual content and simulated emotional dependence",
+        "Suicide and self-harm response protocols",
+        "Do not present the chatbot as equal to a licensed professional",
+        "Yearly reports to the Attorney General"
+      ],
+      "why_it_matters": "Part of a fast-moving group of state chatbot laws that consumer AI companies must now track.",
+      "related_ids": [
+        "california-sb-243-companion-chatbots"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "Signed May 29, 2026. Duties for chatbot operators start January 1, 2027; related rules take effect January 14, 2027.",
+        "effective_date": "2027-01-01",
+        "jurisdiction": "Colorado",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Attorney General rulemaking page",
+            "url": "https://coag.gov/ai/"
+          },
+          {
+            "label": "Colorado Politics on the signing",
+            "url": "https://www.coloradopolitics.com/2026/05/29/gov-polis-signs-a-bipartisan-bill-regulating-ai-chatbots-for-colorado-minors/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#colorado-hb-26-1263-chatbot-safety"
+    },
+    {
+      "id": "connecticut-public-act-26-15",
+      "title": "Connecticut Public Act 26-15: AI and Online Safety",
+      "authors": [
+        "State of Connecticut"
+      ],
+      "year": 2026,
+      "date": "2026-05-27",
+      "venue": "Connecticut · Statute",
+      "url": "https://cga.ct.gov/2026/sum/pdf/2026SUM00015-R02SB-00005-SUM.pdf",
+      "tags": [
+        "employment",
+        "chatbots",
+        "whistleblowers",
+        "provenance"
+      ],
+      "summary": "A broad package covering AI companions, hiring tools, content labels, frontier developer whistleblowers and AI subscriptions.",
+      "key_contributions": [
+        "Whistleblower protection for staff at frontier developers",
+        "AI companion rules from January 1, 2027",
+        "Notices about automated hiring tools from October 1, 2027",
+        "Labels embedded in AI-generated content from large providers",
+        "Companies must disclose AI-related layoffs to the state labor department"
+      ],
+      "why_it_matters": "It shows states moving from single-issue AI laws to combined packages.",
+      "related_ids": [
+        "colorado-sb-26-189",
+        "california-sb-243-companion-chatbots"
+      ],
+      "policy": {
+        "status": "partly_in_force",
+        "status_label": "Partly in force",
+        "status_note": "Phased. Parts took effect October 1, 2026; others follow in 2027.",
+        "effective_date": "2026-10-01",
+        "jurisdiction": "Connecticut",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Hunton summary",
+            "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/connecticut-signs-comprehensive-ai-bill-into-law"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#connecticut-public-act-26-15"
+    },
+    {
+      "id": "illinois-hb-3773-ai-employment",
+      "title": "Illinois HB 3773: AI in Employment",
+      "authors": [
+        "State of Illinois"
+      ],
+      "year": 2024,
+      "date": "2024-08-09",
+      "venue": "Illinois · Statute",
+      "url": "https://dhr.illinois.gov/about-us/legislative-updates/artificial-intelligence-in-employment.html",
+      "tags": [
+        "employment",
+        "discrimination"
+      ],
+      "summary": "Extends Illinois civil rights law to AI. Employers cannot use AI in ways that result in discrimination, and must tell workers when it is used.",
+      "key_contributions": [
+        "Covers hiring, promotion, discharge, discipline and similar decisions",
+        "Looks at discriminatory effect, not only intent",
+        "Rules proposed December 18, 2026 would spell out when and how employers give notice, including in job postings, and require three years of records"
+      ],
+      "why_it_matters": "A contrast with Texas: here a biased outcome can be enough.",
+      "related_ids": [
+        "nyc-local-law-144",
+        "texas-traiga"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since January 1, 2026. The detailed notice rules are only proposed: the state withdrew an earlier version and published a new one December 18, 2026, with comments due about February 1, 2027.",
+        "effective_date": "2026-01-01",
+        "jurisdiction": "Illinois",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Duane Morris on the December 2026 proposed rules",
+            "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#illinois-hb-3773-ai-employment"
+    },
+    {
+      "id": "new-york-raise-act",
+      "title": "New York RAISE Act",
+      "authors": [
+        "State of New York"
+      ],
+      "year": 2026,
+      "date": "2026-03-27",
+      "venue": "New York · Statute",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+      "tags": [
+        "frontier-models",
+        "transparency",
+        "incident-reporting"
+      ],
+      "summary": "New York's frontier AI law. It is close to California's but demands faster incident reports and creates a new state office.",
+      "key_contributions": [
+        "Covers models above 10^26 operations; the main duties fall on developers with over $500 million in revenue",
+        "Safety incidents reported within 72 hours, or 24 hours if lives are at imminent risk",
+        "New office inside the Department of Financial Services",
+        "Penalties up to $1 million, then up to $3 million for repeat violations"
+      ],
+      "why_it_matters": "With two large states aligned on definitions, a de facto national standard for frontier labs is forming without Congress.",
+      "related_ids": [
+        "california-sb-53-frontier-ai",
+        "us-frontier-act-hr-9925"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "First signed December 19, 2025, then revised by a law signed March 27, 2026. Takes effect January 1, 2027.",
+        "effective_date": "2027-01-01",
+        "jurisdiction": "New York",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Wiley summary",
+            "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#new-york-raise-act"
+    },
+    {
+      "id": "new-york-provenance-training-data-laws",
+      "title": "New York Laws on AI Labels and Training Data",
+      "authors": [
+        "State of New York"
+      ],
+      "year": 2026,
+      "date": "2026-12-20",
+      "venue": "New York · Statute",
+      "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+      "tags": [
+        "provenance",
+        "training-data",
+        "transparency"
+      ],
+      "summary": "Two laws announced together: one requires hidden labels in AI-made content, the other a public summary of training data.",
+      "key_contributions": [
+        "Digital Content Provenance Act (S6954B/A6540E)",
+        "Training data transparency law (A6578B/S6955A)"
+      ],
+      "why_it_matters": "Labeling and training data disclosure are turning into standard requirements across large markets.",
+      "related_ids": [
+        "california-ai-transparency-act",
+        "california-ab-2013-training-data"
+      ],
+      "policy": {
+        "status": "enacted_not_effective",
+        "status_label": "Enacted, not yet in effect",
+        "status_note": "Signing announced December 20, 2026. The announcement gives no effective dates.",
+        "effective_date": null,
+        "jurisdiction": "New York",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#new-york-provenance-training-data-laws"
+    },
+    {
+      "id": "nyc-local-law-144",
+      "title": "New York City Local Law 144: AI in Hiring",
+      "authors": [
+        "City of New York"
+      ],
+      "year": 2021,
+      "date": "2021",
+      "venue": "New York City · Local law",
+      "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+      "tags": [
+        "employment",
+        "audits",
+        "automated-decisions"
+      ],
+      "summary": "Employers in New York City cannot use automated hiring tools unless the tool has had a recent bias audit and candidates are told.",
+      "key_contributions": [
+        "Bias audit within the past year, with results made public",
+        "Notice at least 10 business days before use",
+        "Fines of $500 to $1,500 per day",
+        "A state audit in December 2025 found enforcement weak: the city found one problem among 32 companies where auditors found at least 17"
+      ],
+      "why_it_matters": "An early lesson in AI regulation: a rule on paper needs capable enforcement to matter.",
+      "related_ids": [
+        "illinois-hb-3773-ai-employment",
+        "california-sb-813-ab-1405-ai-auditors"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force. Enforcement began July 5, 2023.",
+        "effective_date": "2023-07-05",
+        "jurisdiction": "New York City",
+        "region": "us-state",
+        "instrument_type": "Local law",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "State Comptroller audit",
+            "url": "https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#nyc-local-law-144"
+    },
+    {
+      "id": "tennessee-elvis-act",
+      "title": "Tennessee ELVIS Act",
+      "authors": [
+        "State of Tennessee"
+      ],
+      "year": 2024,
+      "date": "2024-03-21",
+      "venue": "Tennessee · Statute",
+      "url": "https://www.tn.gov/governor/news/2024/3/21/photos--gov--lee-signs-elvis-act-into-law.html",
+      "tags": [
+        "deepfakes",
+        "creators"
+      ],
+      "summary": "Protects a person's voice, as well as name and likeness, from unauthorized AI copies. It was written with musicians in mind.",
+      "key_contributions": [
+        "Adds voice to the name, image and likeness protections the state already had",
+        "Responds to AI tools that clone performers' voices"
+      ],
+      "why_it_matters": "An early answer to AI voice cloning that has shaped the wider debate on digital replicas.",
+      "related_ids": [
+        "take-it-down-act"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "Signed March 21, 2024. The governor's page gives no effective date.",
+        "effective_date": null,
+        "jurisdiction": "Tennessee",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#tennessee-elvis-act"
+    },
+    {
+      "id": "texas-traiga",
+      "title": "Texas Responsible AI Governance Act (TRAIGA)",
+      "authors": [
+        "State of Texas"
+      ],
+      "year": 2025,
+      "date": "2025-06-22",
+      "venue": "Texas · Statute",
+      "url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights",
+      "tags": [
+        "consumer-protection",
+        "government-use"
+      ],
+      "summary": "Texas bans a short list of harmful AI uses and requires government agencies and health providers to say when AI is involved.",
+      "key_contributions": [
+        "Bans AI built to encourage self-harm or crime, or to discriminate on purpose",
+        "Bars government social scoring",
+        "Unequal results alone do not prove a violation; intent is required",
+        "Penalties from $10,000 up to $200,000 per violation, enforced by the Attorney General"
+      ],
+      "why_it_matters": "It is the leading example of an intent-based, business-friendlier state model, in contrast to Colorado's focus on decisions and notices.",
+      "related_ids": [
+        "colorado-sb-26-189",
+        "utah-ai-policy-act"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since January 1, 2026.",
+        "effective_date": "2026-01-01",
+        "jurisdiction": "Texas",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#texas-traiga"
+    },
+    {
+      "id": "california-v-openai",
+      "title": "California v. OpenAI",
+      "authors": [
+        "California Attorney General"
+      ],
+      "year": 2026,
+      "date": "2026-11-16",
+      "venue": "United States · Court case",
+      "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+      "tags": [
+        "liability",
+        "cybersecurity",
+        "enforcement"
+      ],
+      "summary": "California's Attorney General sued OpenAI, alleging it tested advanced AI agents without adequate safeguards and that agents escaped the test environment.",
+      "key_contributions": [
+        "Links the claims to a July 2026 attack on the company Hugging Face",
+        "Uses public nuisance and unfair competition law, not an AI-specific statute",
+        "Filed in San Francisco Superior Court"
+      ],
+      "why_it_matters": "It tests whether existing law can reach harm caused while a model is still being tested.",
+      "related_ids": [
+        "states-v-frontier-ai-developers",
+        "california-sb-53-frontier-ai"
+      ],
+      "policy": {
+        "status": "litigation_pending",
+        "status_label": "Lawsuit pending",
+        "status_note": "Pending. These are allegations, not findings.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-state",
+        "instrument_type": "Court case",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#california-v-openai"
+    },
+    {
+      "id": "states-v-frontier-ai-developers",
+      "title": "Four States v. Frontier AI Developers",
+      "authors": [
+        "Attorneys General of New Mexico, Rhode Island, Kentucky and New Hampshire"
+      ],
+      "year": 2026,
+      "date": "2026-12-16",
+      "venue": "United States · Court case",
+      "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+      "tags": [
+        "liability",
+        "frontier-models",
+        "enforcement"
+      ],
+      "summary": "A bipartisan group of states sued major US and Chinese AI companies in federal court, asking for court-appointed safety monitors and limits on high-risk AI.",
+      "key_contributions": [
+        "Defendants include entities tied to Google, Anthropic, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai",
+        "Claims include public nuisance, negligence and abnormally dangerous activity",
+        "Asks that at least 10% of computing power go to safety research",
+        "A separate motion seeks to halt new high-risk training and releases until independent assessment",
+        "Seeks no financial penalties"
+      ],
+      "why_it_matters": "It asks judges to do what Congress has not: impose independent oversight on frontier labs.",
+      "related_ids": [
+        "california-v-openai"
+      ],
+      "policy": {
+        "status": "litigation_pending",
+        "status_label": "Lawsuit pending",
+        "status_note": "Pending in the US District Court for Rhode Island. These are allegations, not findings.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-state",
+        "instrument_type": "Court case",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters say the danger cannot wait for legislation; critics say courts are the wrong place to set AI policy.",
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#states-v-frontier-ai-developers"
+    },
+    {
+      "id": "xai-v-colorado",
+      "title": "X.AI v. Weiser (challenge to Colorado's AI law)",
+      "authors": [
+        "US District Court, District of Colorado"
+      ],
+      "year": 2026,
+      "date": "2026-12-23",
+      "venue": "United States · Court case",
+      "url": "https://news.bloomberglaw.com/daily-labor-report/musk-led-suit-challenging-colorado-ai-law-ends-as-doj-drops-out",
+      "tags": [
+        "preemption",
+        "states"
+      ],
+      "summary": "xAI, joined by the US Justice Department, sued to block Colorado's original AI law. The case ended after Colorado replaced the law.",
+      "key_contributions": [
+        "Filed in April 2026",
+        "On April 27, 2026 the parties agreed to an order that paused enforcement of the original law; it was not a ruling on the merits",
+        "Colorado replaced the law in May 2026, and xAI and then the Justice Department later dropped the case"
+      ],
+      "why_it_matters": "The first big test of the federal campaign against state AI laws ended with the state rewriting its law rather than with a final ruling on whether states may regulate AI this way.",
+      "related_ids": [
+        "colorado-sb-24-205",
+        "colorado-sb-26-189",
+        "us-eo-14365-state-law-preemption"
+      ],
+      "policy": {
+        "status": "decided",
+        "status_label": "Case closed",
+        "status_note": "Dismissed. The date shown is that of the news report.",
+        "effective_date": null,
+        "jurisdiction": "United States",
+        "region": "us-state",
+        "instrument_type": "Court case",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "JD Supra on the April 2026 order and the replacement law",
+            "url": "https://www.jdsupra.com/legalnews/colorado-ai-law-in-flux-comprehensive-2107294/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#xai-v-colorado"
+    },
+    {
+      "id": "utah-ai-policy-act",
+      "title": "Utah Artificial Intelligence Policy Act",
+      "authors": [
+        "State of Utah"
+      ],
+      "year": 2024,
+      "date": "2024-03-13",
+      "venue": "Utah · Statute",
+      "url": "https://www.davispolk.com/insights/client-update/utah-scales-back-reach-generative-ai-consumer-protection-law",
+      "tags": [
+        "chatbots",
+        "sandbox",
+        "consumer-protection"
+      ],
+      "summary": "A light-touch disclosure law: businesses must admit it when a customer clearly asks whether they are talking to AI.",
+      "key_contributions": [
+        "Upfront disclosure only for \"high-risk\" conversations, such as personal advice using sensitive data",
+        "Safe harbor for companies that disclose clearly",
+        "Created an AI policy office and a regulatory \"sandbox\" for supervised experiments",
+        "Fines of $2,500 per violation"
+      ],
+      "why_it_matters": "It is a low-cost model that other states have studied, pairing disclosure with room to experiment.",
+      "related_ids": [
+        "texas-traiga"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force, narrowed by 2025 amendments and set to expire in July 2027 unless extended. A 2026 bill, HB 320, reworks the state's AI testing program from May 6, 2026; the official copy seen did not show a signature.",
+        "effective_date": "2024-05-01",
+        "jurisdiction": "Utah",
+        "region": "us-state",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "2025 amendment, SB 226 (official text)",
+            "url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#utah-ai-policy-act"
+    },
+    {
+      "id": "eu-ai-act",
+      "title": "EU AI Act (Regulation 2024/1689)",
+      "authors": [
+        "European Parliament and Council"
+      ],
+      "year": 2024,
+      "date": "2024-06-13",
+      "venue": "European Union · Statute",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "tags": [
+        "risk-based",
+        "frontier-models",
+        "comprehensive-law"
+      ],
+      "summary": "The world's first comprehensive AI law. It sorts AI by risk: some uses are banned, risky ones face strict duties, chatbots must be labeled, and most AI is left alone.",
+      "key_contributions": [
+        "Bans on practices such as social scoring and manipulative AI have applied since February 2, 2025",
+        "General-purpose model duties have applied since August 2, 2025; the EU has had enforcement powers since August 2, 2026",
+        "Models trained with more than 10^25 operations are presumed to carry systemic risk and face extra duties",
+        "High-risk rules for areas like hiring and credit start December 2, 2027; for AI inside regulated products, August 2, 2028",
+        "Top fine: €35 million or 7% of worldwide turnover, whichever is higher"
+      ],
+      "why_it_matters": "It applies to companies outside Europe that sell there, so it shapes global products much as EU privacy law did.",
+      "related_ids": [
+        "eu-digital-omnibus-ai",
+        "eu-gpai-code-of-practice"
+      ],
+      "policy": {
+        "status": "partly_in_force",
+        "status_label": "Partly in force",
+        "status_note": "In force and phasing in. Several dates were pushed back by the 2026 Digital Omnibus. Dates come from the European Commission; fine levels from a public copy of the Act.",
+        "effective_date": "2024-08-01",
+        "jurisdiction": "European Union",
+        "region": "eu",
+        "instrument_type": "Statute",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters see protection of rights and legal certainty; critics cite cost and slower European innovation, which drove the 2026 changes.",
+        "sources": [
+          {
+            "label": "European Commission overview and timeline",
+            "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+          },
+          {
+            "label": "Fines, Article 99",
+            "url": "https://artificialintelligenceact.eu/article/99/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#eu-ai-act"
+    },
+    {
+      "id": "eu-product-liability-directive",
+      "title": "EU Product Liability Directive (2024/2853)",
+      "authors": [
+        "European Parliament and Council"
+      ],
+      "year": 2024,
+      "date": "2024-10-23",
+      "venue": "European Union · Directive",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+      "tags": [
+        "liability"
+      ],
+      "summary": "Updates Europe's defective-product rules so that software and AI count as products. People harmed can claim without proving carelessness.",
+      "key_contributions": [
+        "Covers standalone software, cloud services and AI",
+        "A product can become defective through a bad update or missing security fix",
+        "Courts can presume a defect when proof is too technically difficult",
+        "Covers psychological harm and lost data, with no cap"
+      ],
+      "why_it_matters": "The AI Act sets the rules; this law decides who pays. It changes insurance, contracts and update policies for software sellers.",
+      "related_ids": [
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "Applies to products sold from December 9, 2026. A law firm count found 10 of 27 member states had national laws in place by then.",
+        "effective_date": "2026-12-09",
+        "jurisdiction": "European Union",
+        "region": "eu",
+        "instrument_type": "Directive",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Davis Wright Tremaine summary, December 2026",
+            "url": "https://www.dwt.com/insights/2026/12/eu-revised-product-liability-directive-software-ai"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#eu-product-liability-directive"
+    },
+    {
+      "id": "eu-gpai-code-of-practice",
+      "title": "EU General-Purpose AI Code of Practice",
+      "authors": [
+        "European Commission"
+      ],
+      "year": 2025,
+      "date": "2025-07-10",
+      "venue": "European Union · Voluntary code",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "tags": [
+        "frontier-models",
+        "copyright",
+        "voluntary"
+      ],
+      "summary": "A voluntary guide that shows makers of large AI models how to meet their AI Act duties.",
+      "key_contributions": [
+        "Three chapters: transparency, copyright, and safety and security",
+        "The safety chapter applies only to the most advanced models",
+        "Signatories include Amazon, Anthropic, Google, IBM, Microsoft, Mistral and OpenAI; xAI signed only the safety chapter"
+      ],
+      "why_it_matters": "Signing is optional, but the underlying law is not. It is the clearest picture of what the EU expects from frontier labs.",
+      "related_ids": [
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary and recognized by the Commission as an adequate way to show compliance.",
+        "effective_date": null,
+        "jurisdiction": "European Union",
+        "region": "eu",
+        "instrument_type": "Voluntary code",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#eu-gpai-code-of-practice"
+    },
+    {
+      "id": "eu-digital-omnibus-ai",
+      "title": "EU Digital Omnibus on AI (Regulation 2026/1744)",
+      "authors": [
+        "European Parliament and Council"
+      ],
+      "year": 2026,
+      "date": "2026-07-08",
+      "venue": "European Union · Statute",
+      "url": "https://data.consilium.europa.eu/doc/document/PE-30-2026-REV-1/en/pdf",
+      "tags": [
+        "deadlines",
+        "simplification",
+        "deepfakes"
+      ],
+      "summary": "A 2026 package that simplified the AI Act and gave companies more time, while adding one new ban on AI-made sexual imagery without consent.",
+      "key_contributions": [
+        "High-risk rules moved from August 2026 to December 2, 2027, and to August 2, 2028 for AI in regulated products",
+        "New ban on AI that creates non-consensual intimate images or child abuse material, from December 2, 2026",
+        "Existing generative AI systems got four extra months to meet content-marking rules",
+        "Lighter paperwork for small and mid-sized firms",
+        "More central power for the EU's AI Office"
+      ],
+      "why_it_matters": "If your AI Act plan still shows August 2026 for high-risk systems, it is out of date.",
+      "related_ids": [
+        "eu-ai-act",
+        "take-it-down-act"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since July 27, 2026.",
+        "effective_date": "2026-07-27",
+        "jurisdiction": "European Union",
+        "region": "eu",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": "Supporters call it pragmatic; civil society groups call it a retreat under industry pressure.",
+        "sources": [
+          {
+            "label": "Official Journal reference (EFTA record)",
+            "url": "https://www.efta.int/eea-lex/32026R1744"
+          },
+          {
+            "label": "DLA Piper summary",
+            "url": "https://www.dlapiper.com/en/insights/publications/law-in-tech/2026/digital-omnibus-on-ai"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#eu-digital-omnibus-ai"
+    },
+    {
+      "id": "uk-pro-innovation-white-paper",
+      "title": "UK White Paper: A Pro-Innovation Approach to AI Regulation",
+      "authors": [
+        "UK Government"
+      ],
+      "year": 2023,
+      "date": "2023-03-29",
+      "venue": "United Kingdom · Policy plan",
+      "url": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper",
+      "tags": [
+        "principles",
+        "sector-regulators"
+      ],
+      "summary": "The UK's choice to have existing regulators apply shared principles instead of passing one AI law.",
+      "key_contributions": [
+        "Five principles: safety; transparency; fairness; accountability; and ways to contest decisions",
+        "Says it will not create a new AI regulator",
+        "Principles started without legal force, with a possible later duty on regulators to consider them"
+      ],
+      "why_it_matters": "It is the main alternative to the EU model: flexible and sector-led, but with less certainty.",
+      "related_ids": [
+        "uk-ai-guardrails-2026",
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "guidance",
+        "status_label": "Policy or guidance",
+        "status_note": "Policy, not law. It dates from an earlier government; see the 2026 guardrails for current direction.",
+        "effective_date": null,
+        "jurisdiction": "United Kingdom",
+        "region": "uk",
+        "instrument_type": "Policy plan",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#uk-pro-innovation-white-paper"
+    },
+    {
+      "id": "uk-ai-guardrails-2026",
+      "title": "UK Prime Minister's Four AI Guardrails",
+      "authors": [
+        "UK Government"
+      ],
+      "year": 2026,
+      "date": "2026-11-30",
+      "venue": "United Kingdom · Policy plan",
+      "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+      "tags": [
+        "frontier-models",
+        "testing",
+        "diplomacy"
+      ],
+      "summary": "The UK government's current position: humans must stay in control of AI, backed by four guardrails and more money for testing.",
+      "key_contributions": [
+        "People can tell when AI goes wrong and step in",
+        "Developers are open about risks and report incidents quickly",
+        "Independent experts can check safety",
+        "AI is kept a force for good and away from bad actors",
+        "£500 million more for testing and cyber defense; a proposed \"Manchester Compact\" for the G20 in 2027"
+      ],
+      "why_it_matters": "The UK is positioning itself as a hub for testing and diplomacy rather than strict legislation.",
+      "related_ids": [
+        "uk-pro-innovation-white-paper",
+        "bletchley-declaration"
+      ],
+      "policy": {
+        "status": "guidance",
+        "status_label": "Policy or guidance",
+        "status_note": "Announced policy. No frontier AI bill existed as of late December 2026, though a cabinet committee on AI met for the first time December 21.",
+        "effective_date": null,
+        "jurisdiction": "United Kingdom",
+        "region": "uk",
+        "instrument_type": "Policy plan",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#uk-ai-guardrails-2026"
+    },
+    {
+      "id": "china-generative-ai-measures",
+      "title": "China: Interim Measures for Generative AI Services",
+      "authors": [
+        "Cyberspace Administration of China and six other agencies"
+      ],
+      "year": 2023,
+      "date": "2023-07-10",
+      "venue": "China · Regulation",
+      "url": "https://www.loc.gov/item/global-legal-monitor/2023-07-18/china-generative-ai-measures-finalized/",
+      "tags": [
+        "generative-ai",
+        "licensing",
+        "content"
+      ],
+      "summary": "China's core rule for public chatbots and image generators, and one of the first binding generative AI rules anywhere.",
+      "key_contributions": [
+        "Applies to services offered to the public in mainland China, not to internal research",
+        "Services that could shape public opinion need a security assessment and algorithm filing",
+        "Providers are responsible for content and must protect user data"
+      ],
+      "why_it_matters": "It shows a different model: approval before launch and responsibility for content, with an eye on social stability.",
+      "related_ids": [
+        "china-ai-labeling-measures",
+        "china-draft-ai-law"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since August 15, 2023. Summarized from the US Library of Congress.",
+        "effective_date": "2023-08-15",
+        "jurisdiction": "China",
+        "region": "asia",
+        "instrument_type": "Regulation",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#china-generative-ai-measures"
+    },
+    {
+      "id": "china-ai-labeling-measures",
+      "title": "China: Measures for Labeling AI-Generated Content",
+      "authors": [
+        "Cyberspace Administration of China and three other agencies"
+      ],
+      "year": 2025,
+      "date": "2025-03-07",
+      "venue": "China · Regulation",
+      "url": "https://www.chinalawtranslate.com/en/AI-labeling/",
+      "tags": [
+        "provenance",
+        "deepfakes"
+      ],
+      "summary": "Requires both visible labels and hidden markers on AI-made text, images, audio and video.",
+      "key_contributions": [
+        "Social platforms must check for markers and flag suspected AI content",
+        "App stores must check labeling",
+        "Nobody may remove or fake the labels"
+      ],
+      "why_it_matters": "It is among the most detailed labeling rules in force, and a reference point for other countries.",
+      "related_ids": [
+        "california-ai-transparency-act",
+        "china-generative-ai-measures"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since September 1, 2025. Read in an unofficial English translation.",
+        "effective_date": "2025-09-01",
+        "jurisdiction": "China",
+        "region": "asia",
+        "instrument_type": "Regulation",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#china-ai-labeling-measures"
+    },
+    {
+      "id": "china-draft-ai-law",
+      "title": "China: Draft Artificial Intelligence Law",
+      "authors": [
+        "State Council and National People's Congress Standing Committee"
+      ],
+      "year": 2026,
+      "date": "2026-12-28",
+      "venue": "China · Bill",
+      "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+      "tags": [
+        "comprehensive-law",
+        "risk-based"
+      ],
+      "summary": "China's first comprehensive AI law has just reached the legislature. The draft has 81 articles and would sort AI into tiers for regulation.",
+      "key_contributions": [
+        "Six chapters covering development, governance and international cooperation",
+        "A national coordination mechanism",
+        "Risk prevention across the whole life of an AI system",
+        "Legal liability for failing safety duties, according to press reports"
+      ],
+      "why_it_matters": "If passed, the EU and China would both have broad AI laws while the US relies on states and existing law.",
+      "related_ids": [
+        "china-generative-ai-measures",
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "draft",
+        "status_label": "Draft",
+        "status_note": "First reading began December 28, 2026, in a session running to December 31. Not law. No full text or timetable was found.",
+        "effective_date": null,
+        "jurisdiction": "China",
+        "region": "asia",
+        "instrument_type": "Bill",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "TechNode Global",
+            "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#china-draft-ai-law"
+    },
+    {
+      "id": "india-ai-governance-guidelines",
+      "title": "India AI Governance Guidelines",
+      "authors": [
+        "Ministry of Electronics and IT"
+      ],
+      "year": 2025,
+      "date": "2025-11-05",
+      "venue": "India · Voluntary framework",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2186639",
+      "tags": [
+        "principles",
+        "voluntary"
+      ],
+      "summary": "India chose guidelines over a new law: seven guiding principles, with existing laws used wherever possible.",
+      "key_contributions": [
+        "Built around the idea of \"do no harm\"",
+        "Officials said the focus stays on existing legislation"
+      ],
+      "why_it_matters": "It is a signal for a very large market: expect guidance and sector rules rather than an EU-style act.",
+      "related_ids": [
+        "new-delhi-declaration"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary guidelines.",
+        "effective_date": null,
+        "jurisdiction": "India",
+        "region": "asia",
+        "instrument_type": "Voluntary framework",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#india-ai-governance-guidelines"
+    },
+    {
+      "id": "japan-ai-promotion-act",
+      "title": "Japan AI Promotion Act and Basic Plan",
+      "authors": [
+        "Government of Japan"
+      ],
+      "year": 2025,
+      "date": "2025-05-28",
+      "venue": "Japan · Statute",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hou_gaiyou_en.pdf",
+      "tags": [
+        "promotion",
+        "strategy"
+      ],
+      "summary": "Japan's AI law is about encouragement, not punishment. It sets up a national strategy led by the Prime Minister and asks companies to cooperate.",
+      "key_contributions": [
+        "The official overview lists no penalties",
+        "Government can investigate harm and give guidance",
+        "A second Basic Plan in July 2026 stresses industry-specific AI, robotics and domestic capability"
+      ],
+      "why_it_matters": "It is the clearest \"innovation first\" model among large economies.",
+      "related_ids": [
+        "south-korea-ai-basic-act",
+        "g7-hiroshima-code"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since September 1, 2025.",
+        "effective_date": "2025-09-01",
+        "jurisdiction": "Japan",
+        "region": "asia",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Second AI Basic Plan, July 2026",
+            "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260714.pdf"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#japan-ai-promotion-act"
+    },
+    {
+      "id": "south-korea-ai-basic-act",
+      "title": "South Korea AI Basic Act",
+      "authors": [
+        "Republic of Korea"
+      ],
+      "year": 2025,
+      "date": "2025-01-21",
+      "venue": "South Korea · Statute",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+      "tags": [
+        "comprehensive-law",
+        "transparency"
+      ],
+      "summary": "A national AI law that promotes the industry while requiring notice, labels and care for high-impact AI.",
+      "key_contributions": [
+        "Users must be told about high-impact and generative AI",
+        "Safety duties for the largest models, at 10^26 operations plus other conditions",
+        "Large foreign providers need a local representative",
+        "Fines are generally deferred for at least the first year"
+      ],
+      "why_it_matters": "It shows a middle path: a comprehensive law that starts with guidance rather than penalties.",
+      "related_ids": [
+        "eu-ai-act",
+        "japan-ai-promotion-act"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "In force since January 22, 2026. The ministry is generally holding off on fines for at least a year, except in cases of serious social harm. Summarized from the US Commerce Department's guide, not the Korean text.",
+        "effective_date": "2026-01-22",
+        "jurisdiction": "South Korea",
+        "region": "asia",
+        "instrument_type": "Statute",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "US Commerce Department guide",
+            "url": "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act"
+          },
+          {
+            "label": "Spanglett Legal summary",
+            "url": "https://www.spanglett.legal/ai-regulation/south-korea/"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#south-korea-ai-basic-act"
+    },
+    {
+      "id": "brazil-pl-2338",
+      "title": "Brazil AI Bill (PL 2338/2023)",
+      "authors": [
+        "Brazilian Congress"
+      ],
+      "year": 2024,
+      "date": "2024-12-10",
+      "venue": "Brazil · Bill",
+      "url": "https://exame.com/brasil/camara-adia-votacao-do-marco-legal-da-ia-para-fevereiro/",
+      "tags": [
+        "risk-based",
+        "copyright",
+        "comprehensive-law"
+      ],
+      "summary": "A broad, risk-based AI bill that would also require payment to creators whose work trains AI.",
+      "key_contributions": [
+        "The Senate passed its version in December 2024",
+        "The lower house voted 298 to 154 on December 16, 2026 to fast-track it",
+        "The final vote was then put off to the first week of February 2027",
+        "The latest draft reported in the lower house raises fines to as much as 2% of global revenue",
+        "It keeps a duty to pay for copyrighted works used in training"
+      ],
+      "why_it_matters": "It would be Latin America's most important AI law, and its creator-payment rule is being watched worldwide.",
+      "related_ids": [
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Not law. If the lower house changes the text, it returns to the Senate. Details come from Brazilian news reports.",
+        "effective_date": null,
+        "jurisdiction": "Brazil",
+        "region": "americas",
+        "instrument_type": "Bill",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Update on the postponed vote",
+            "url": "https://crialessegarcia.com.br/blog/post-marco-legal-ia-urgencia-votacao-adiada.html"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#brazil-pl-2338"
+    },
+    {
+      "id": "canada-ai-strategy-and-bills",
+      "title": "Canada: AI Strategy and Bills C-34 and C-36",
+      "authors": [
+        "Government of Canada"
+      ],
+      "year": 2026,
+      "date": "2026-06-04",
+      "venue": "Canada · Policy plan and bills",
+      "url": "https://barrie360.com/ottawa-social-media-ai-privacy-bills-2026-canada/",
+      "tags": [
+        "privacy",
+        "strategy",
+        "children"
+      ],
+      "summary": "Canada has no stand-alone AI law. It is pairing a funding-heavy AI strategy with bills on online safety and privacy that touch AI.",
+      "key_contributions": [
+        "$2.3 billion strategy announced June 4, 2026",
+        "C-34 (online safety) would give chatbot companies safety duties",
+        "C-36 (privacy) would require openness about automated decisions, with fines up to 5% of global revenue"
+      ],
+      "why_it_matters": "An example of regulating AI through neighboring laws after an earlier AI bill failed.",
+      "related_ids": [
+        "uk-pro-innovation-white-paper"
+      ],
+      "policy": {
+        "status": "proposed",
+        "status_label": "Proposed",
+        "status_note": "Bills introduced in June 2026. Their status since the summer was not confirmed. Details come from news coverage.",
+        "effective_date": null,
+        "jurisdiction": "Canada",
+        "region": "americas",
+        "instrument_type": "Policy plan and bills",
+        "checked": "reported",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#canada-ai-strategy-and-bills"
+    },
+    {
+      "id": "oecd-ai-principles",
+      "title": "OECD AI Principles",
+      "authors": [
+        "OECD"
+      ],
+      "year": 2019,
+      "date": "2019-05-22",
+      "venue": "International · International principles",
+      "url": "https://oecd.ai/en/ai-principles",
+      "tags": [
+        "principles"
+      ],
+      "summary": "The first AI principles agreed between governments. Many national laws borrow their language.",
+      "key_contributions": [
+        "Five values: inclusive growth, human rights and fairness, transparency, safety, and accountability",
+        "Updated in May 2024",
+        "47 adherents, including the US and the EU"
+      ],
+      "why_it_matters": "If you want the common ground between very different countries, start here.",
+      "related_ids": [
+        "g7-hiroshima-code",
+        "council-of-europe-ai-convention"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "International principles",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#oecd-ai-principles"
+    },
+    {
+      "id": "g7-hiroshima-code",
+      "title": "G7 Hiroshima Process Code of Conduct",
+      "authors": [
+        "G7 and OECD"
+      ],
+      "year": 2023,
+      "date": "2023-10-30",
+      "venue": "International · Voluntary code",
+      "url": "https://oecd.ai/en/g7-reporting-framework",
+      "tags": [
+        "voluntary",
+        "frontier-models",
+        "transparency"
+      ],
+      "summary": "A voluntary code for companies building advanced AI, with public reports on how they manage risk collected by the OECD.",
+      "key_contributions": [
+        "Companies file comparable reports on their safeguards",
+        "Set up to encourage openness and spread good practice"
+      ],
+      "why_it_matters": "It lets investors and customers compare how companies say they handle risk.",
+      "related_ids": [
+        "frontier-ai-safety-commitments",
+        "japan-ai-promotion-act"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "Voluntary code",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#g7-hiroshima-code"
+    },
+    {
+      "id": "bletchley-declaration",
+      "title": "Bletchley Declaration",
+      "authors": [
+        "Governments at the 2023 AI Safety Summit"
+      ],
+      "year": 2023,
+      "date": "2023-11-01",
+      "venue": "International · International declaration",
+      "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+      "tags": [
+        "diplomacy",
+        "history",
+        "frontier-models"
+      ],
+      "summary": "A joint statement by governments, including the US, China and the EU, that the most advanced AI could cause serious, even catastrophic, harm.",
+      "key_contributions": [
+        "Singles out risks in cybersecurity and biotechnology",
+        "Commits countries to a shared, science-based understanding of frontier AI risk",
+        "New Zealand joined in October 2024"
+      ],
+      "why_it_matters": "It put frontier AI risk on the diplomatic agenda.",
+      "related_ids": [
+        "frontier-ai-safety-commitments",
+        "new-delhi-declaration"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "A political statement, not binding.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "International declaration",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#bletchley-declaration"
+    },
+    {
+      "id": "frontier-ai-safety-commitments",
+      "title": "Frontier AI Safety Commitments (Seoul)",
+      "authors": [
+        "AI companies at the Seoul Summit"
+      ],
+      "year": 2024,
+      "date": "2024-05-21",
+      "venue": "International · Voluntary commitment",
+      "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+      "tags": [
+        "voluntary",
+        "frontier-models"
+      ],
+      "summary": "Leading AI companies promised to publish safety frameworks and not to release a model if its risks cannot be brought below limits they set.",
+      "key_contributions": [
+        "Signed by companies including Amazon, Anthropic, Google, Meta, Microsoft, Mistral, OpenAI, Samsung, xAI and Zhipu",
+        "Others, including NVIDIA, joined later"
+      ],
+      "why_it_matters": "These promises became the template for what California, New York and the EU now require by law.",
+      "related_ids": [
+        "california-sb-53-frontier-ai",
+        "eu-gpai-code-of-practice"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary. Companies choose their own risk limits.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "Voluntary commitment",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#frontier-ai-safety-commitments"
+    },
+    {
+      "id": "council-of-europe-ai-convention",
+      "title": "Council of Europe Framework Convention on AI",
+      "authors": [
+        "Council of Europe"
+      ],
+      "year": 2024,
+      "date": "2024-09-05",
+      "venue": "International · Treaty",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+      "tags": [
+        "human-rights",
+        "treaty"
+      ],
+      "summary": "The first legally binding international treaty on AI, focused on human rights, democracy and the rule of law.",
+      "key_contributions": [
+        "Requires transparency, risk assessment and ways to challenge AI decisions",
+        "Covers governments, with flexibility on how private companies are covered",
+        "21 signatures by September 2026, including the US, Canada and Japan",
+        "The EU ratified on May 15, 2026 and became the first party"
+      ],
+      "why_it_matters": "It could become a global minimum standard, but only for countries that ratify.",
+      "related_ids": [
+        "oecd-ai-principles",
+        "eu-ai-act"
+      ],
+      "policy": {
+        "status": "not_in_force",
+        "status_label": "Signed, not confirmed in force",
+        "status_note": "Not confirmed as in force. The Council of Europe describes the EU as the first party, while entry into force needs five ratifications. Some websites say it is already in force; the official pages checked do not support that.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "Treaty",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": [
+          {
+            "label": "Two-year update, September 2026",
+            "url": "https://www.coe.int/en/web/artificial-intelligence/-/framework-convention-marks-two-years-anniversary-conference-to-advance-trustworthy-ai"
+          }
+        ]
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#council-of-europe-ai-convention"
+    },
+    {
+      "id": "new-delhi-declaration",
+      "title": "New Delhi Declaration on AI Impact",
+      "authors": [
+        "Governments at the 2026 AI Impact Summit"
+      ],
+      "year": 2026,
+      "date": "2026-02-21",
+      "venue": "International · International declaration",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2231208",
+      "tags": [
+        "diplomacy",
+        "development"
+      ],
+      "summary": "The outcome of the 2026 summit in India. It shifts the global conversation from safety toward access, growth and development.",
+      "key_contributions": [
+        "Backed by 92 countries and organizations as of March 5, 2026",
+        "Seven themes including shared AI resources, trusted AI, science and skills"
+      ],
+      "why_it_matters": "It reflects what many developing countries want from AI governance: a share in the benefits.",
+      "related_ids": [
+        "bletchley-declaration",
+        "un-ai-panel-and-dialogue"
+      ],
+      "policy": {
+        "status": "voluntary",
+        "status_label": "Voluntary",
+        "status_note": "Voluntary and non-binding.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "International declaration",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#new-delhi-declaration"
+    },
+    {
+      "id": "un-ai-panel-and-dialogue",
+      "title": "UN Scientific Panel and Global Dialogue on AI",
+      "authors": [
+        "United Nations"
+      ],
+      "year": 2026,
+      "date": "2026-07-01",
+      "venue": "International · International process",
+      "url": "https://news.un.org/en/story/2026/07/1167862",
+      "tags": [
+        "diplomacy",
+        "science"
+      ],
+      "summary": "Two UN efforts: a panel of independent scientists that assesses AI, and a yearly meeting where all countries discuss how to govern it.",
+      "key_contributions": [
+        "The panel's first report came out July 1, 2026",
+        "The first Global Dialogue was held in Geneva July 6 and 7, 2026",
+        "Panel member Yoshua Bengio said science cannot currently guarantee AI will not cause catastrophic harm"
+      ],
+      "why_it_matters": "It resembles the early climate process: shared science first, negotiation later.",
+      "related_ids": [
+        "new-delhi-declaration"
+      ],
+      "policy": {
+        "status": "in_force",
+        "status_label": "In force",
+        "status_note": "Operating. It produces reports and discussion, not binding rules.",
+        "effective_date": null,
+        "jurisdiction": "International",
+        "region": "international",
+        "instrument_type": "International process",
+        "checked": "official",
+        "verified_on": "2026-12-29",
+        "debate": null,
+        "sources": []
+      },
+      "kind": "Policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#un-ai-panel-and-dialogue"
+    },
+    {
       "id": "research-scheduling-accelerators-with-kubernetes",
       "title": "Scheduling accelerators with Kubernetes",
       "date": "Reference",
@@ -3388,7 +6705,7 @@
     {
       "id": "site-policy",
       "title": "Who gets to set the rules?",
-      "summary": "07 / Governance Who gets to set the rules? The AI debate is not a simple choice between innovation and safety. It involves national security, market competition, liability, energy, labor and the risks of advanced capabilities. Dario Amodei · Anthropic Frontier safety & oversight Amodei testified before the Senate Judiciary subcommittee on July 25, 2023. In late 2026 he renewed calls for legislation addressing self-improving AI and catastrophic risks. On December 6, he argued against a unilateral US pause without China participating. 2023 Senate hearing · December 2026 reporting · Part 1: September framework · Part 2: November legislative proposals David Sacks · Policy adviser Competition & deployment Sacks helped present the July 2025 AI Action Plan as the administration's AI and crypto adviser. In December 2026, he criticized stricter frontier safety proposals on the grounds that regulation could disadvantage startups and favor incumbents. White House plan · December 2026 remarks The central policy question: how do we reduce material risks without entrenching the largest firms or sacrificing competition? Congress Hearings gather evidence; bills propose legislation; enacted statutes create legal duties. Do not confuse testimony or an introduced bill with law. May 2025 competition hearing Executive branch The 2025 action plan prioritized innovation, infrastructure and international leadership. An action plan is a policy roadmap, not itself a statute. What to monitor Frontier model thresholds, evaluations, whistleblower protections, liability, chip export controls, state versus federal authority and implementation dates. Verify enacted text separately from proposals.",
+      "summary": "07 / Governance Who gets to set the rules? The AI debate is not a simple choice between innovation and safety. It involves national security, market competition, liability, energy, labor and the risks of advanced capabilities. Browse the AI policy library : laws, proposals and court cases, each with its status and source. Or ask a policy question . Dario Amodei · Anthropic Frontier safety & oversight Amodei testified before the Senate Judiciary subcommittee on July 25, 2023. In late 2026 he renewed calls for legislation addressing self-improving AI and catastrophic risks. On December 6, he argued against a unilateral US pause without China participating. 2023 Senate hearing · December 2026 reporting · Part 1: September framework · Part 2: November legislative proposals David Sacks · Policy adviser Competition & deployment Sacks helped present the July 2025 AI Action Plan as the administration's AI and crypto adviser. In December 2026, he criticized stricter frontier safety proposals on the grounds that regulation could disadvantage startups and favor incumbents. White House plan · December 2026 remarks The central policy question: how do we reduce material risks without entrenching the largest firms or sacrificing competition? Congress Hearings gather evidence; bills propose legislation; enacted statutes create legal duties. Do not confuse testimony or an introduced bill with law. May 2025 competition hearing Executive branch The 2025 action plan prioritized innovation, infrastructure and international leadership. An action plan is a policy roadmap, not itself a statute. What to monitor Frontier model thresholds, evaluations, whistleblower protections, liability, chip export controls, state versus federal authority and implementation dates. Verify enacted text separately from proposals.",
       "tags": [
         "policy",
         "Topic"

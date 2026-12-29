@@ -12,6 +12,12 @@ AI answers need this small Cloudflare Worker, because an AI API key can never si
 
 Model, effort, access mode and limits are settings in `wrangler.toml`, not code.
 
+## Policy mode
+
+`ask/?mode=policy` sends `scope: "policy"`. The Worker then reads `policy.json` (next to `papers.json`), uses policy-specific instructions and adds today's date. It has the same passcode, rate limit and daily cap as paper mode.
+
+With the Anthropic provider it can also search the live web, up to `WEB_SEARCH_MAX_USES` times per question. Anthropic charges for each search ($10 per 1,000 when checked on 2026-12-29) plus the tokens the results use. Set `POLICY_WEB_SEARCH = "off"` to disable it. Web search must also be allowed in the Anthropic Console. Web sources are shown separately from library citations.
+
 ## One-time setup (about 15 minutes)
 
 1. Create a free Cloudflare account and an API token with "Edit Cloudflare Workers" permission. Note your account id.

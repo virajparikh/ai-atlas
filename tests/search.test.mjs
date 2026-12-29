@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {build} from '../scripts/build_search.mjs';
 import {normalizePapers,buildIndex,search} from '../docs/ask/retrieval.js';
 const root=new URL('../docs/',import.meta.url);
-const paths=["data/papers.json","data/articles.json","index.html","academy/index.html","academy/academy.js","changelog.html"];
+const paths=["data/papers.json","data/policy.json","data/articles.json","index.html","academy/index.html","academy/academy.js","changelog.html"];
 const corpus=build(Object.fromEntries(paths.map(p=>[p,readFileSync(new URL(p,root),'utf8')])));
 const index=buildIndex(normalizePapers(corpus));
 test('public index deterministically rebuilds and all IDs are unique',()=>{

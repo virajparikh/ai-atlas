@@ -13,8 +13,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements-atlas.txt
-      - run: python scripts/build_papers.py && python scripts/build_articles.py
-      - run: git diff --exit-code -- docs/library.html docs/data/papers.json docs/data/articles.json
+      - run: python scripts/build_papers.py && python scripts/build_policy.py && python scripts/build_articles.py
+      - run: git diff --exit-code -- docs/library.html docs/data/papers.json docs/data/policy.json docs/policy/index.html docs/data/articles.json
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

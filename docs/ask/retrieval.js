@@ -52,6 +52,7 @@ export function normalizePapers(data) {
       why_it_matters: p.why_it_matters || '',
       policy_angle: p.policy_angle || '',
       related_ids: [...new Set([...asList(p.related_ids), ...asList(p.also_see)])],
+      ...(p.policy && typeof p.policy === 'object' ? { policy: p.policy } : {}),
     });
   }
   return out;
@@ -64,6 +65,7 @@ export function shortAuthors(p) {
 
 // The text the model reads for one paper. Deterministic, so prompt caching works.
 export function paperToText(p) {
+  if (p.policy) return policyToText(p);
   const lines = [`<paper id="${p.id}">`, `Title: ${p.title}`];
   if (p.authors.length) lines.push(`Authors: ${p.authors.join(', ')}`);
   if (p.year || p.venue) lines.push(`Published: ${[p.date || p.year, p.venue].filter(Boolean).join(' · ')}`);
@@ -80,6 +82,37 @@ export function paperToText(p) {
   return lines.join('\n');
 }
 
+// A policy record leads with its legal status, so proposals are never mistaken for law.
+function policyToText(p) {
+  const v = p.policy;
+  const lines = [`<policy id="${p.id}">`, `Title: ${p.title}`,
+    `Jurisdiction and type: ${v.jurisdiction} · ${v.instrument_type}`,
+    `Status as of ${v.verified_on}: ${v.status_label}. ${v.status_note}`,
+    `Date: ${p.date || p.year}`];
+  if (v.effective_date) lines.push(`Effective date: ${v.effective_date}`);
+  if (p.authors.length) lines.push(`Issued by: ${p.authors.join(', ')}`);
+  lines.push(`Main source: ${p.url}`,
+    `Verification: ${v.checked === 'official' ? 'checked against an official source' : 'based on legal analysis or news reports, not the official text'}`);
+  if (p.tags.length) lines.push(`Tags: ${p.tags.join(', ')}`);
+  lines.push(`Atlas summary: ${p.summary}`);
+  if (p.key_contributions.length) lines.push(`Key points:\n- ${p.key_contributions.join('\n- ')}`);
+  if (p.why_it_matters) lines.push(`Why it matters: ${p.why_it_matters}`);
+  if (v.debate) lines.push(`The debate: ${v.debate}`);
+  if (p.related_ids.length) lines.push(`Related: ${p.related_ids.join(', ')}`);
+  lines.push('</policy>');
+  return lines.join('\n');
+}
+
+// Status to show a reader today. A law checked before its start date reads as in effect once that date passes.
+export function policyStatus(p, today = new Date().toISOString().slice(0, 10)) {
+  const v = p.policy;
+  if (!v) return '';
+  if (v.status === 'enacted_not_effective' && /^\d{4}-\d{2}-\d{2}$/.test(v.effective_date || '')) {
+    return v.effective_date <= today ? `Scheduled start ${v.effective_date} has passed` : `Enacted, takes effect ${v.effective_date}`;
+  }
+  return v.status_label;
+}
+
 // BM25 index over title (boosted), authors, tags, abstract and Atlas commentary.
 export function buildIndex(papers) {
   const docs = papers.map(p => {
@@ -87,6 +120,7 @@ export function buildIndex(papers) {
       p.title, p.title, p.title, p.id.replace(/-/g, ' '), p.id.replace(/-/g, ' '),
       p.authors.join(' '), p.tags.join(' '), p.tags.join(' '), p.era, String(p.year || ''),
       p.era_title, p.abstract, p.summary, p.key_contributions.join(' '), p.why_it_matters, p.policy_angle,
+      ...(p.policy ? [p.policy.jurisdiction, p.policy.jurisdiction, p.policy.instrument_type, p.policy.status_label, p.policy.status_note, p.policy.debate || '', p.venue] : []),
     ].join(' ');
     const toks = tokenize(weighted);
     const tf = new Map();
