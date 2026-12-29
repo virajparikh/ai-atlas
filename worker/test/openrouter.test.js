@@ -105,3 +105,16 @@ test('a cut-off answer says so', async () => {
   reply = sse(chunk({ content: 'Part' }), chunk({ content: '' }, { finish_reason: 'length' }));
   assert.ok((await ask({ question: 'n' })).events.some(e => e.type === 'notice'));
 });
+
+test('a link to a library page is a library citation, not a web source', async () => {
+  const entry = JSON.parse(policyJson).papers.find(p => p.id === 'nyc-local-law-144');
+  reply = sse(chunk({ content: `Audit it [NYC](${entry.url}).` }), usage(0));
+  const { events, answer } = await ask({ question: 'n', scope: 'policy' });
+  assert.equal(answer, 'Audit it [nyc-local-law-144].');
+  assert.ok(!events.some(e => e.type === 'web_source' || e.type === 'notice'));
+});
+
+test('requests held back while others settle are reported as busy, not as a spending limit', async () => {
+  reply = () => new Response(JSON.stringify({ error: { message: 'This request would exceed your available credits given your current in-flight requests.', metadata: { reason: 'in_flight_budget_exhausted' } } }), { status: 402 });
+  assert.match((await ask({ question: 'n' })).events.find(e => e.type === 'error').error, /busy/);
+});

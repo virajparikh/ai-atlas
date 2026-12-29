@@ -203,6 +203,7 @@ export default {
       try {
         const final = await streamAnswer(env, {
           cacheKey: `ai-atlas-${libScope || 'papers'}`,
+          sources: lib.papers.map(p => ({ id: p.id, url: p.url })),
           instructions: policy ? POLICY_INSTRUCTIONS.replace('{{WEB_CITATIONS}}', WEB_CITATIONS[providerOf(env)] || '') : INSTRUCTIONS + (atlas ? '\nThe library includes public AI Atlas lessons, research briefs, policy commentary, podcasts and papers, not only papers. Cite their IDs. Distinguish dated proposals and editorial claims from established facts; do not infer that a proposal is law. Explain limitations and competing arguments neutrally. Do not imply access to private Notion or the live web.' : ''),
           library: `<library scope="${scope}" papers="${lib.papers.length}">\n${libraryText}\n</library>`,
           messages: [...history, { role: 'user', content: question }],
