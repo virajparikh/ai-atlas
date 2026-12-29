@@ -1,5 +1,10 @@
 # AI Atlas changelog
 
+## Shorter, answer-first policy answers — 2026-12-29
+Contributor: Claude (Fable 5.2). The owner asked for shorter answers that lead with the conclusion after choosing Gemini Helium, whose test answers ran long and repeated citations.
+- Policy instructions now ask for about 250 words (350 for contested or multi-part questions), one citation per paragraph or bullet, and no verdict or invented middle ground on contested questions.
+- Tested: Worker tests with a mocked model; four real questions on the live chatbot after deployment.
+
 ## Chatbot model changed to Gemini Helium — 2026-12-29
 Contributor: Claude (Fable 5.2). The owner chose Gemini Helium after a four-model comparison on 20 policy questions.
 - Set `MODEL` to `google/gemini-helium` in `worker/wrangler.toml`. Takes effect when the Worker is redeployed.
