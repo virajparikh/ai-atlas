@@ -2,6 +2,19 @@
 
 `library.json` holds the records behind `docs/policy/` and the policy mode of the Ask page.
 
+## What earns an entry
+
+This is a curated library, not a legal database. Add an item only if it does one of these:
+
+- sets or changes a rule, such as an enacted law, a final regulation or a precedent-setting ruling, or
+- is a serious proposal that shapes the debate.
+
+Leave out routine filings and minor bills. Update an existing record when its status changes instead of adding a new one.
+
+## Editorial flow
+
+Draft additions and status changes in Notion first. The owner approves them there, in one batch a month. Only approved items go into `library.json`, through a pull request. Private notes stay in Notion. Publishing from Notion is not automated yet.
+
 ## Adding or updating a record
 
 1. Find the official text first (legislature, regulator, court, treaty body). Use law firm or news summaries only when the official page cannot be read, and say so.
