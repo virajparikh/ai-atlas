@@ -2,7 +2,7 @@
 # Run it from the Actions tab (Run workflow). It needs three repository secrets:
 #   CLOUDFLARE_API_TOKEN  - Cloudflare token with "Edit Cloudflare Workers" permission
 #   CLOUDFLARE_ACCOUNT_ID - shown on the Cloudflare dashboard
-#   ANTHROPIC_API_KEY     - from console.anthropic.com (set a monthly spend limit there)
+#   OPENROUTER_API_KEY    - from openrouter.ai/settings/keys (give the key a monthly credit limit)
 # and, while the assistant is private, ASK_PASSCODE.
 name: Deploy Ask-the-papers worker
 on:
@@ -24,6 +24,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check that the required secrets are set
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASK_PASSCODE: ${{ secrets.ASK_PASSCODE }}
+        run: |
+          missing=""
+          for name in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do [ -n "${!name}" ] || missing="$missing $name"; done
+          if grep -q '^MODEL_PROVIDER = "openrouter"' wrangler.toml && [ -z "$OPENROUTER_API_KEY" ]; then missing="$missing OPENROUTER_API_KEY"; fi
+          if grep -q '^ACCESS_MODE = "private"' wrangler.toml && [ -z "$ASK_PASSCODE" ]; then missing="$missing ASK_PASSCODE"; fi
+          if [ -n "$missing" ]; then echo "::error::Add these repository secrets first:$missing"; exit 1; fi
       - run: npm ci || npm install
       - run: npm test
       - name: Deploy
@@ -35,8 +47,10 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ASK_PASSCODE: ${{ secrets.ASK_PASSCODE }}
         run: |
-          printf '%s' "$ANTHROPIC_API_KEY" | npx wrangler secret put ANTHROPIC_API_KEY
-          if [ -n "$ASK_PASSCODE" ]; then printf '%s' "$ASK_PASSCODE" | npx wrangler secret put ASK_PASSCODE; fi
+          for name in OPENROUTER_API_KEY ANTHROPIC_API_KEY ASK_PASSCODE; do
+            if [ -n "${!name}" ]; then printf '%s' "${!name}" | npx wrangler secret put "$name"; fi
+          done

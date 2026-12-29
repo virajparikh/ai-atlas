@@ -1,5 +1,13 @@
 # AI Atlas changelog
 
+## Proposed switch to OpenRouter — 2026-12-29
+Contributor: Claude (Opus 5.6). Status: pending owner review. The owner asked for OpenRouter instead of Anthropic. AI answers remain switched off.
+- Make OpenRouter the Worker's default provider (`worker/src/openrouter.js`); the Anthropic and OpenAI-compatible adapters still work.
+- Support live web search for policy questions through OpenRouter, limited to three searches per question. Number the web links the model gives, and warn when a link can be shown not to come from the search.
+- Default to `anthropic/claude-sonnet-5.6`; changing model is one line in `worker/wrangler.toml`.
+- Deploy workflow uses `OPENROUTER_API_KEY` and stops with a clear message when a required secret is missing.
+- Tested: Worker and search tests with a mocked model, and a dry-run Worker build. Not tested: any live OpenRouter call, because no key exists yet.
+
 ## Proposed AI policy library and policy mode — 2026-12-29
 Contributor: Claude (Opus 5.6). Status: pending owner review; independent editorial review recommended because this is policy content. AI answers remain switched off.
 - Add a policy library of 74 laws, proposals, court cases and international agreements (`content/policy/library.json`), each with status, dates, issuer, sources, competing positions where relevant and the date it was checked. Each record says whether it was checked against an official source or rests on legal analysis or news reports.
