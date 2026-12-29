@@ -42,9 +42,14 @@ function addMsg(role) {
   return body;
 }
 
-// Safe Markdown-lite renderer: paragraphs, bullets, **bold**, and [paper-id] citations.
+// Some models cite several entries in one bracket, like [id-one, id-two]. Split them so each one links.
+const CITE_ID = '[a-z0-9][a-z0-9-]*';
+const splitCites = t => t.replace(new RegExp(`\\[(${CITE_ID}(?:\\s*[,;]\\s*${CITE_ID})+)\\]`, 'g'), (_, ids) => ids.split(/\s*[,;]\s*/).map(id => `[${id}]`).join(' '));
+
+// Safe Markdown-lite renderer: paragraphs, bullets, **bold**, *italics* and [paper-id] citations.
 function renderAnswer(target, text) {
   target.replaceChildren();
+  text = splitCites(text);
   const blocks = text.split(/\n{2,}/);
   for (const block of blocks) {
     const lines = block.split('\n').filter(l => l.trim());
@@ -71,11 +76,12 @@ function webLink(source, cls) {
 }
 
 function inline(parent, text) {
-  const re = /\*\*([^*]+)\*\*|\[([a-z0-9][a-z0-9-]*)\]/g;
+  const re = /\*\*([^*]+)\*\*|\[([a-z0-9][a-z0-9-]*)\]|\*([^*\s](?:[^*]*[^*\s])?)\*/g;
   let last = 0, m;
   while ((m = re.exec(text))) {
     parent.append(document.createTextNode(text.slice(last, m.index)));
     if (m[1]) parent.append(el('strong', null, m[1]));
+    else if (m[3]) parent.append(el('em', null, m[3]));
     else {
       const p = byId.get(m[2]);
       if (webSources.has(m[2])) parent.append(webLink(webSources.get(m[2]), 'cite web'));
@@ -139,7 +145,7 @@ async function askAI(target, question) {
     }
   }
   if (!answer) throw new Error('No answer came back. Please try again.');
-  const cited = [...new Set([...answer.matchAll(/\[([a-z0-9][a-z0-9-]*)\]/g)].map(m => m[1]))].filter(id => byId.has(id));
+  const cited = [...new Set([...splitCites(answer).matchAll(/\[([a-z0-9][a-z0-9-]*)\]/g)].map(m => m[1]))].filter(id => byId.has(id));
   if (cited.length) {
     const s = el('div', 'sources', 'Sources: ');
     cited.forEach((id, n) => { const p = byId.get(id); if (n) s.append(document.createTextNode(' · ')); const a = el('a', null, `${p.title}${p.year ? ' (' + p.year + ')' : ''}`); a.href = p.url || '#'; a.target = '_blank'; a.rel = 'noopener noreferrer'; s.append(a); });

@@ -1,5 +1,11 @@
 # AI Atlas changelog
 
+## Proposed Ask page display fixes — 2026-12-29
+Contributor: Claude (Fable 5.2). Status: pending owner review. Found in a live test of Gemini Helium's answers.
+- Link each entry when a model cites several in one bracket, such as `[id-one, id-two]`.
+- Show `*italics*` as italics instead of raw asterisks.
+- Tested: the Ask page in a browser against a simulated Worker; search tests.
+
 ## Shorter, answer-first policy answers — 2026-12-29
 Contributor: Claude (Fable 5.2). The owner asked for shorter answers that lead with the conclusion after choosing Gemini Helium, whose test answers ran long and repeated citations.
 - Policy instructions now ask for about 250 words (350 for contested or multi-part questions), one citation per paragraph or bullet, and no verdict or invented middle ground on contested questions.
