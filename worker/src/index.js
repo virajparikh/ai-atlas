@@ -109,12 +109,16 @@ function safeEqual(a, b) {
 
 function isPrivate(env) { return String(env.ACCESS_MODE || 'private') !== 'public'; }
 
-async function checkLimits(env, request) {
+async function checkRate(env, request) {
   const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
   if (env.RATE_LIMITER) {
     const { success } = await env.RATE_LIMITER.limit({ key: ip });
     if (!success) return 'You are asking quickly. Please wait a minute and try again.';
   }
+  return null;
+}
+
+async function checkDailyCap(env) {
   if (env.USAGE && env.DAILY_QUESTION_CAP) {
     const key = `day:${new Date().toISOString().slice(0, 10)}`;
     const used = Number(await env.USAGE.get(key)) || 0;
@@ -154,6 +158,10 @@ export default {
 
     if (url.pathname !== '/api/ask' || request.method !== 'POST') return json({ error: 'Not found' }, 404, cors);
 
+    // Runs before the passcode check so that guessing passcodes is slowed down too.
+    const tooFast = await checkRate(env, request);
+    if (tooFast) return json({ error: tooFast }, 429, cors);
+
     if (isPrivate(env) && !safeEqual(request.headers.get('X-Atlas-Passcode'), env.ASK_PASSCODE)) {
       return json({ error: 'This assistant is private. Enter the passcode to use it.' }, 401, cors);
     }
@@ -164,7 +172,7 @@ export default {
     if (!question) return json({ error: 'Please type a question.' }, 400, cors);
     if (question.length > MAX_QUESTION) return json({ error: `Questions are limited to ${MAX_QUESTION} characters.` }, 400, cors);
 
-    const limited = await checkLimits(env, request);
+    const limited = await checkDailyCap(env);
     if (limited) return json({ error: limited }, 429, cors);
 
     const libScope = SCOPES.has(body.scope) ? body.scope : null;

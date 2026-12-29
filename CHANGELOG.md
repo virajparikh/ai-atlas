@@ -1,5 +1,10 @@
 # AI Atlas changelog
 
+## Proposed passcode-guessing limit — 2026-12-29
+Contributor: Claude (Opus 5.6). Status: pending owner review; takes effect after the Worker is redeployed.
+- Apply the Worker's limit of 10 requests a minute per visitor before the passcode check, so wrong guesses are slowed down too.
+- Tested: Worker tests with a mocked model.
+
 ## Private AI answers connected — 2026-12-29
 Contributor: Claude (Opus 5.6). The owner added the Cloudflare and OpenRouter secrets and asked for the assistant to be connected.
 - Point the Ask and Search pages at the deployed Worker. AI answers need the owner's passcode; everyone else still gets library search.
