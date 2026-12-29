@@ -1,5 +1,11 @@
 # AI Atlas changelog
 
+## Chatbot model changed to Gemini Helium — 2026-12-29
+Contributor: Claude (Fable 5.2). The owner chose Gemini Helium after a four-model comparison on 20 policy questions.
+- Set `MODEL` to `google/gemini-helium` in `worker/wrangler.toml`. Takes effect when the Worker is redeployed.
+- Comparison scores out of 120: Claude Sonnet 5.6 119, Gemini Helium 118, GPT-6.2 Sol 115, Perplexity Sonar Pro 110. Scored by Claude models, so treat small gaps as ties. Gemini Helium cost about 2.3 cents an answer against 10 cents for the previous default.
+- Tested: Worker tests with a mocked model.
+
 ## Proposed citation and error-message fixes — 2026-12-29
 Contributor: Claude (Opus 5.6). Status: pending owner review; takes effect after the Worker is redeployed. Found while comparing four models on 20 policy questions.
 - Show a link to a page the library already holds as a library citation. It was labeled as live web search and could trigger a false warning.

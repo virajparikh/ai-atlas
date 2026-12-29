@@ -44,8 +44,8 @@ npx wrangler dev                 # local Worker at http://localhost:8787
 
 | Model | Price |
 |---|---|
-| `anthropic/claude-sonnet-5.6` (default) | $2 / $10 |
-| `google/gemini-helium` | $1.50 / $7.50 |
+| `anthropic/claude-sonnet-5.6` | $2 / $10 |
+| `google/gemini-helium` (default) | $1.50 / $7.50 |
 | `google/gemini-4-neon` | $3 / $15 |
 | `anthropic/claude-opus-5.6` | $4 / $20 |
 | `openai/gpt-6.3-astra` | $8 / $40 |

@@ -9,7 +9,7 @@ compatibility_flags = ["nodejs_compat"]
 [vars]
 MODEL_PROVIDER = "openrouter"           # or "anthropic" (secret ANTHROPIC_API_KEY) or "openai-compatible" (see README)
 ACCESS_MODE = "private"                 # "private" (passcode) or "public"
-MODEL = "anthropic/claude-sonnet-5.6"   # any model id from openrouter.ai/models, e.g. "google/gemini-4-neon"
+MODEL = "google/gemini-helium"   # any model id from openrouter.ai/models, e.g. "anthropic/claude-sonnet-5.6"
 EFFORT = "low"                          # low | medium | high
 MAX_TOKENS = "4000"
 POLICY_MAX_TOKENS = "8000"              # policy answers may include live search
