@@ -1,5 +1,11 @@
 # AI Atlas changelog
 
+## Proposed citation and error-message fixes — 2026-12-29
+Contributor: Claude (Opus 5.6). Status: pending owner review; takes effect after the Worker is redeployed. Found while comparing four models on 20 policy questions.
+- Show a link to a page the library already holds as a library citation. It was labeled as live web search and could trigger a false warning.
+- Say "busy" rather than "spending limit" when OpenRouter is only waiting for earlier requests to settle.
+- Tested: Worker tests with a mocked model.
+
 ## Proposed passcode-guessing limit — 2026-12-29
 Contributor: Claude (Opus 5.6). Status: pending owner review; takes effect after the Worker is redeployed.
 - Apply the Worker's limit of 10 requests a minute per visitor before the passcode check, so wrong guesses are slowed down too.

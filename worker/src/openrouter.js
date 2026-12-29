@@ -6,13 +6,18 @@ function httpError(status, detail) {
   const err = new Error('Model provider request failed');
   // A key that hits its spending limit can return 403 as well as 402.
   const limit = detail?.metadata?.limit_source || /limit exceeded/i.test(detail?.message || '');
-  err.status = status === 403 && limit ? 402 : status;
+  // OpenRouter also uses 402 when earlier requests are still being settled; that clears by itself.
+  const settling = detail?.metadata?.reason === 'in_flight_budget_exhausted' || /in-flight requests/i.test(detail?.message || '');
+  err.status = settling ? 429 : status === 403 && limit ? 402 : status;
   return err;
 }
 
+const bareUrl = u => u.replace(/[#?].*$/, '').replace(/\/$/, '').replace(/^https?:\/\/(www\.)?/i, '');
+
 // Turns [text](https://…) written by the model into numbered [web-N] citations, even when a
 // link is split across stream chunks. Everything else passes straight through.
-export function linkCollector(emit, emitEvent) {
+// A link to a page the library already holds becomes a library citation instead.
+export function linkCollector(emit, emitEvent, libraryIds = new Map()) {
   const sources = new Map();
   let buffer = '';
   const full = /^\[([^\]\n]{1,300})\]\((https?:\/\/[^\s()]*(?:\([^\s()]*\)[^\s()]*)*)\)/;
@@ -33,7 +38,7 @@ export function linkCollector(emit, emitEvent) {
       if (i < 0) { out += buffer; buffer = ''; break; }
       out += buffer.slice(0, i); buffer = buffer.slice(i);
       const m = full.exec(buffer);
-      if (m) { out += `[web-${await add(m[2], m[1])}]`; buffer = buffer.slice(m[0].length); continue; }
+      if (m) { const id = libraryIds.get(bareUrl(m[2])); out += id ? `[${id}]` : `[web-${await add(m[2], m[1])}]`; buffer = buffer.slice(m[0].length); continue; }
       if (!last && partial.test(buffer)) break; // wait for the rest of a possible link
       out += '['; buffer = buffer.slice(1);
     }
@@ -42,7 +47,7 @@ export function linkCollector(emit, emitEvent) {
   return { push, end: () => push('', true), add, sources };
 }
 
-export async function streamOpenRouter(env, { instructions, library, messages, maxTokens, context, webSearchUses = 0, cacheKey }, emit, emitEvent) {
+export async function streamOpenRouter(env, { instructions, library, messages, maxTokens, context, webSearchUses = 0, cacheKey, sources = [] }, emit, emitEvent) {
   if (!env.OPENROUTER_API_KEY || !env.MODEL) throw httpError(401);
   const system = [{ type: 'text', text: instructions }, { type: 'text', text: library, cache_control: { type: 'ephemeral' } }];
   if (context) system.push({ type: 'text', text: context });
@@ -64,7 +69,7 @@ export async function streamOpenRouter(env, { instructions, library, messages, m
   if (!response.ok) throw httpError(response.status, (await response.json().catch(() => null))?.error);
   if (!response.body) throw new Error('Model provider returned no stream');
 
-  const links = webSearchUses > 0 ? linkCollector(emit, emitEvent) : null;
+  const links = webSearchUses > 0 ? linkCollector(emit, emitEvent, new Map(sources.filter(s => s.url).map(s => [bareUrl(s.url), s.id]))) : null;
   const found = new Map(); // pages the search reported, when the provider includes them in the stream
   let stopReason = null, usage = null, model = env.MODEL, buffer = '';
   async function line(raw) {
@@ -98,9 +103,8 @@ export async function streamOpenRouter(env, { instructions, library, messages, m
     await links.end();
     const searches = usage?.server_tool_use_details?.web_search_requests;
     const linked = [...links.sources.keys()];
-    const bare = u => u.replace(/[#?].*$/, '').replace(/\/$/, '');
-    const known = new Set([...found.keys()].map(bare));
-    const unmatched = found.size ? linked.some(u => !known.has(bare(u))) : linked.length > 0 && searches === 0;
+    const known = new Set([...found.keys()].map(bareUrl));
+    const unmatched = found.size ? linked.some(u => !known.has(bareUrl(u))) : linked.length > 0 && searches === 0;
     if (unmatched) await emitEvent({ type: 'notice', text: 'Some web links in this answer did not come from the live search results. Check them before relying on them.' });
     // The model searched but linked nothing: still show the reader what it was given.
     if (!linked.length) for (const [url, title] of [...found].slice(0, 5)) await links.add(url, title);
