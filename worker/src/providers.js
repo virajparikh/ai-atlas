@@ -2,11 +2,14 @@
 // emitEvent carries live-search events: {type:'searching'} and {type:'web_source', n, url, title}.
 // Model/provider selected only by server configuration, never by browser input.
 import Anthropic from '@anthropic-ai/sdk';
+import { streamOpenRouter } from './openrouter.js';
 
 const MAX_CONTINUATIONS = 4; // long server-side searches can pause and need resuming
 
-export async function streamAnswer(env, {instructions, library, messages, maxTokens, context, webSearchUses = 0}, emit, emitEvent = async () => {}) {
-  const provider = env.MODEL_PROVIDER || 'anthropic';
+export async function streamAnswer(env, request, emit, emitEvent = async () => {}) {
+  const {instructions, library, messages, maxTokens, context, webSearchUses = 0} = request;
+  const provider = env.MODEL_PROVIDER || 'openrouter';
+  if (provider === 'openrouter') return streamOpenRouter(env, request, emit, emitEvent);
   if (provider === 'anthropic') {
     const client = new Anthropic({apiKey: env.ANTHROPIC_API_KEY});
     const system = [{type:'text',text:instructions},{type:'text',text:library,cache_control:{type:'ephemeral'}}];

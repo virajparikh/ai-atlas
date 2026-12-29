@@ -6,7 +6,7 @@ import worker from '../src/index.js';
 const library = readFileSync(new URL('./fixtures/papers.json', import.meta.url), 'utf8');
 const ORIGIN = 'https://virajparikh.github.io';
 const baseEnv = {
-  ACCESS_MODE: 'private', ASK_PASSCODE: 'letmein', ANTHROPIC_API_KEY: 'test-key', MODEL: 'claude-opus-5-5', EFFORT: 'low',
+  ACCESS_MODE: 'private', ASK_PASSCODE: 'letmein', MODEL_PROVIDER: 'anthropic', ANTHROPIC_API_KEY: 'test-key', MODEL: 'claude-opus-5-5', EFFORT: 'low',
   LIBRARY_URL: 'https://example.test/papers.json', ALLOWED_ORIGINS: ORIGIN, CORPUS_CHAR_LIMIT: '350000',
 };
 

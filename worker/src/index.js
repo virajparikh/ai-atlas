@@ -1,5 +1,5 @@
 // AI Atlas · "Ask the papers" backend (Cloudflare Worker).
-// Holds the Anthropic API key server-side, enforces access and spend limits,
+// Holds the model provider's API key server-side, enforces access and spend limits,
 // reads the public library from the site, and streams answers with citations.
 
 import { streamAnswer, providerError } from './providers.js';
@@ -25,7 +25,7 @@ You answer using the AI Atlas policy library, given below inside <library>. Each
 
 Sources and citations:
 - Ground factual claims in the library and cite entries inline with their id in square brackets, like [eu-ai-act]. Cite only ids that appear in the library.
-- If you have a web search tool, use it when the question is about recent events, when an entry's status may have changed since it was checked (pending bills, lawsuits, start dates that have just passed), or when the library does not cover the topic. Prefer official government, court and regulator pages. Introduce those facts with "From live web search:" so the reader can tell them from the checked library. Web citations are added for you; never write [web-1] style markers yourself.
+- If you have a web search tool, use it when the question is about recent events, when an entry's status may have changed since it was checked (pending bills, lawsuits, start dates that have just passed), or when the library does not cover the topic. Prefer official government, court and regulator pages. Introduce those facts with "From live web search:" so the reader can tell them from the checked library. {{WEB_CITATIONS}} Never write [web-1] style markers yourself.
 - If the web and the library disagree, say so, give both dates and say which looks more current.
 - If neither covers the question, say so plainly. Never invent laws, bill numbers, dates, penalties or quotes.
 - Say so when an entry is based on legal analysis or news reports rather than the official text and the detail matters.
@@ -58,9 +58,15 @@ function libraryUrl(env, scope) {
   return env.LIBRARY_URL;
 }
 
-// Live web search runs on Anthropic's servers, so it is only available with that provider.
+// How each provider that offers live web search wants its results cited.
+const WEB_CITATIONS = {
+  openrouter: 'After each fact from the web, link the page it came from as [site name](full URL), using only URLs returned by the search.',
+  anthropic: 'Web citations are added for you.',
+};
+const providerOf = env => env.MODEL_PROVIDER || 'openrouter';
+
 function webSearchUses(env) {
-  if ((env.MODEL_PROVIDER || 'anthropic') !== 'anthropic' || String(env.POLICY_WEB_SEARCH || 'on') !== 'on') return 0;
+  if (!WEB_CITATIONS[providerOf(env)] || String(env.POLICY_WEB_SEARCH || 'on') !== 'on') return 0;
   const n = Number(env.WEB_SEARCH_MAX_USES || 3);
   return Number.isInteger(n) && n > 0 ? Math.min(n, 10) : 0;
 }
@@ -188,7 +194,8 @@ export default {
     (async () => {
       try {
         const final = await streamAnswer(env, {
-          instructions: policy ? POLICY_INSTRUCTIONS : INSTRUCTIONS + (atlas ? '\nThe library includes public AI Atlas lessons, research briefs, policy commentary, podcasts and papers, not only papers. Cite their IDs. Distinguish dated proposals and editorial claims from established facts; do not infer that a proposal is law. Explain limitations and competing arguments neutrally. Do not imply access to private Notion or the live web.' : ''),
+          cacheKey: `ai-atlas-${libScope || 'papers'}`,
+          instructions: policy ? POLICY_INSTRUCTIONS.replace('{{WEB_CITATIONS}}', WEB_CITATIONS[providerOf(env)] || '') : INSTRUCTIONS + (atlas ? '\nThe library includes public AI Atlas lessons, research briefs, policy commentary, podcasts and papers, not only papers. Cite their IDs. Distinguish dated proposals and editorial claims from established facts; do not infer that a proposal is law. Explain limitations and competing arguments neutrally. Do not imply access to private Notion or the live web.' : ''),
           library: `<library scope="${scope}" papers="${lib.papers.length}">\n${libraryText}\n</library>`,
           messages: [...history, { role: 'user', content: question }],
           maxTokens: Number((policy && env.POLICY_MAX_TOKENS) || env.MAX_TOKENS || 4000),

@@ -1,5 +1,5 @@
 # Cloudflare Worker for "Ask the papers". Secrets (never committed):
-#   ANTHROPIC_API_KEY  - from console.anthropic.com
+#   OPENROUTER_API_KEY - from openrouter.ai/settings/keys (give the key a monthly credit limit)
 #   ASK_PASSCODE       - only needed while ACCESS_MODE = "private"
 name = "ai-atlas-ask"
 main = "src/index.js"
@@ -7,13 +7,14 @@ compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
-MODEL_PROVIDER = "anthropic"            # or openai-compatible; configure MODEL_BASE_URL and secret MODEL_API_KEY
+MODEL_PROVIDER = "openrouter"           # or "anthropic" (secret ANTHROPIC_API_KEY) or "openai-compatible" (see README)
 ACCESS_MODE = "private"                 # "private" (passcode) or "public"
-MODEL = "claude-opus-5-5"               # model choice is configuration, not code
+MODEL = "anthropic/claude-sonnet-5.6"   # any model id from openrouter.ai/models, e.g. "google/gemini-4-neon"
 EFFORT = "low"                          # low | medium | high
 MAX_TOKENS = "4000"
 POLICY_MAX_TOKENS = "8000"              # policy answers may include live search
-POLICY_WEB_SEARCH = "on"                # "on" or "off"; Anthropic provider only, billed per search
+POLICY_WEB_SEARCH = "on"                # "on" or "off"; billed per search
+WEB_SEARCH_ENGINE = "exa"               # OpenRouter search engine; exa works with every model and honors the cap below
 WEB_SEARCH_MAX_USES = "3"               # most searches allowed for one policy question
 LIBRARY_URL = "https://virajparikh.github.io/ai-atlas/data/papers.json"
 # policy.json and search.json are read from the same folder.

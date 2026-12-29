@@ -8,7 +8,7 @@ const papersJson = readFileSync(new URL('./fixtures/papers.json', import.meta.ur
 const policyJson = readFileSync(new URL('../../docs/data/policy.json', import.meta.url), 'utf8');
 const policies = normalizePapers(JSON.parse(policyJson));
 const env = {
-  ACCESS_MODE: 'private', ASK_PASSCODE: 'letmein', ANTHROPIC_API_KEY: 'test-key', MODEL: 'claude-opus-5-5',
+  ACCESS_MODE: 'private', ASK_PASSCODE: 'letmein', MODEL_PROVIDER: 'anthropic', ANTHROPIC_API_KEY: 'test-key', MODEL: 'claude-opus-5-5',
   LIBRARY_URL: 'https://policy.test/data/papers.json', ALLOWED_ORIGINS: 'https://virajparikh.github.io', POLICY_MAX_TOKENS: '8000',
 };
 
