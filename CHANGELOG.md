@@ -1,5 +1,10 @@
 # AI Atlas changelog
 
+## Private AI answers connected — 2026-12-29
+Contributor: Claude (Opus 5.6). The owner added the Cloudflare and OpenRouter secrets and asked for the assistant to be connected.
+- Point the Ask and Search pages at the deployed Worker. AI answers need the owner's passcode; everyone else still gets library search.
+- Tested: the Worker's status reports private mode, 74 policy entries and web search on; page behavior with and without a passcode was checked against a simulated Worker. Not tested yet: real model answers.
+
 ## Proposed switch to OpenRouter — 2026-12-29
 Contributor: Claude (Opus 5.6). Status: pending owner review. The owner asked for OpenRouter instead of Anthropic. AI answers remain switched off.
 - Make OpenRouter the Worker's default provider (`worker/src/openrouter.js`); the Anthropic and OpenAI-compatible adapters still work.

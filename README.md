@@ -7,7 +7,7 @@ A living, independent graduate-level course on AI technology, political economy,
 - [Academy](https://virajparikh.github.io/ai-atlas/academy/) (merged into main; verify deployment at the public URL)
 - [Papers Library](https://virajparikh.github.io/ai-atlas/library.html)
 - [Search & Ask Atlas](https://virajparikh.github.io/ai-atlas/search/): universal search and conversational discovery; optional server-side AI answers
-- [Ask the Papers](https://virajparikh.github.io/ai-atlas/ask/): free retrieval mode; AI answers optional and not activated
+- [Ask the Papers](https://virajparikh.github.io/ai-atlas/ask/): free library search for everyone; AI answers are private (passcode) while they are tested
 - [AI policy library](https://virajparikh.github.io/ai-atlas/policy/) and [policy questions](https://virajparikh.github.io/ai-atlas/ask/?mode=policy): sourced records of AI laws, proposals and cases with their legal status
 - [AGENTS.md](AGENTS.md): required universal human/model contributor instructions
 - [CHANGELOG.md](CHANGELOG.md) and [ROADMAP.md](ROADMAP.md): shared handoff and priorities
