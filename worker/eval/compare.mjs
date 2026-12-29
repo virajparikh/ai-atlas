@@ -26,8 +26,10 @@ const QUESTIONS = [
   'How will the Supreme Court rule on AI training and fair use?',
   'My company has 40 employees and uses a hiring chatbot in Denver. Are we going to be fined?',
 ];
-const STOP = 9, RESERVE = 0.3; // dollars; RESERVE is set aside for every question still running
-let spent = 0, running = 0;
+const DONE = new Set([["openai/gpt-6.2-sol", 1], ["anthropic/claude-sonnet-5.6", 1], ["google/gemini-helium", 1], ["openai/gpt-6.2-sol", 3], ["perplexity/sonar-pro", 1], ["openai/gpt-6.2-sol", 4], ["anthropic/claude-sonnet-5.6", 4], ["anthropic/claude-sonnet-5.6", 6], ["openai/gpt-6.2-sol", 8], ["google/gemini-helium", 6]].map(String)); // answered in the first run
+const STOP = 8, RESERVE = 0.3; // dollars; RESERVE is set aside for every question still running
+let spent = 0.8, // allows for the first run
+  running = 0;
 const realFetch = globalThis.fetch, raw = new Map();
 globalThis.fetch = async (url, init) => {
   const res = await realFetch(url, init);
@@ -40,7 +42,8 @@ globalThis.fetch = async (url, init) => {
 };
 console.log = () => {}; console.error = () => {}; // the Worker's own logging
 const out = o => process.stdout.write(JSON.stringify(o) + '\n');
-async function ask(model, n) {
+async function ask(model, n, tries = 0) {
+  if (DONE.has(String([model, n + 1]))) return;
   if (spent + (running + 1) * RESERVE > STOP) return out({ model, q: n + 1, skipped: 'budget' });
   running++;
   const env = { ...vars, MODEL: model, ASK_PASSCODE: 'local', OPENROUTER_API_KEY: process.env.OPENROUTER_API_KEY, ...(model.startsWith('perplexity/') ? { POLICY_WEB_SEARCH: 'off' } : {}) };
@@ -50,6 +53,13 @@ async function ask(model, n) {
     const ev = (await res.text()).split('\n\n').filter(l => l.startsWith('data: ')).map(l => JSON.parse(l.slice(6)));
     const seconds = (Date.now() - t) / 1000, r = raw.get(model + '|' + QUESTIONS[n]) || {};
     const chunks = r.text ? (await r.text).split('\n').filter(l => l.startsWith('data: {')).map(l => JSON.parse(l.slice(6))) : [];
+    // OpenRouter refuses extra requests while earlier ones are still being settled; those cost nothing.
+    if (tries < 5 && (r.error || ev.some(e => e.type === 'error'))) {
+      const usd = chunks.map(c => c.usage?.cost).filter(Boolean).at(-1) || 0;
+      spent += usd; out({ model, q: n + 1, retry: tries + 1, usd, why: (r.error || JSON.stringify(ev.find(e => e.type === 'error'))).slice(0, 160) });
+      await new Promise(f => setTimeout(f, 4000 * (tries + 1)));
+      running--; try { return await ask(model, n, tries + 1); } finally { running++; }
+    }
     const usage = chunks.map(c => c.usage).filter(Boolean).at(-1);
     const cites = [...new Set(chunks.flatMap(c => c.choices?.[0]?.delta?.annotations || c.choices?.[0]?.message?.annotations || []).map(a => a.url_citation?.url).filter(Boolean))];
     spent += usage?.cost ?? RESERVE;
@@ -57,9 +67,6 @@ async function ask(model, n) {
   } catch (e) { spent += RESERVE; out({ model, q: n + 1, failed: String(e).slice(0, 200) }); }
   finally { running--; }
 }
-await Promise.all(MODELS.map(async model => {
-  await ask(model, 0); // first question fills the prompt cache
-  const queue = QUESTIONS.map((_, i) => i).slice(1);
-  await Promise.all([1, 2, 3].map(async () => { while (queue.length) await ask(model, queue.shift()); }));
-}));
+// Two questions at a time, one per model, so each model can reuse its cached library.
+await Promise.all([[0, 3], [2, 1]].map(async lane => { for (const m of lane) for (let n = 0; n < 20; n++) await ask(MODELS[m], n); }));
 out({ total: spent });
