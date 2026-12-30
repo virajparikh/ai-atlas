@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## Articles section renamed Briefings — 2026-12-29
+Contributor: Claude (Opus 5.6). The owner asked for the Research page heading to read "Briefings". Labels on article pages, "What's new" and the A–Z index match, and the Contents page now lists the section. Addresses are unchanged.
+
 ## Six plain-English articles — 2026-12-30
 Contributor: Claude (Opus 5.6). The owner chose the topics from the Notion drafts, read a preview and approved publication.
 - New articles on AI task length, computing and test scores, reverse acquihires, human oversight of AI research, running many AI agents, and limited access to the strongest models. Each was rewritten from ChatGPT drafts, checked against its original sources and links to them.

@@ -23,6 +23,7 @@
     ]},
     {"title": "Research", "href": "research/", "note": "The original work behind the explanations.", "items": [
       {"title": "Papers library", "href": "library.html", "note": "The landmark papers, told as a story in chapters", "children": "chapters"},
+      {"title": "Briefings", "href": "research/#articles", "note": "Short reads on new research, policy and company decisions"},
       {"title": "Research desk", "href": "research/#desk", "note": "Recent developments and engineering references"}
     ]}
   ],
