@@ -1,5 +1,12 @@
 # AI Atlas changelog
 
+## Resources page and papers library banner — 2026-12-30
+Contributor: Claude (Opus 5.6). The owner asked for "Research" in the menu to become "Resources", for its material to be better organized and explained, for the papers heading to read "The research that built modern AI.", and for the chapters to line up with the story stages and show their years.
+- The Resources page opens with four kinds of material, each defined in a line: the papers library and policy library (original documents), and Briefings and Outside reading (recent developments). "Research desk / Signals worth following" is now Outside reading. Addresses are unchanged.
+- In the papers library, chapters 1 to 3 sit under Origin story, 4 and 5 under Where we are, and 6 under Where it's going, with years beside each name. Each chapter's stage is set in `content/papers/eras.json`.
+- Every briefing now highlights Resources in the menu, to match its trail.
+- Tested: search and link tests, and desktop and phone browser checks.
+
 ## Home page buttons — 2026-12-30
 Contributor: Claude (Opus 5.6). At the owner's request, the two home page buttons now read "Learn" and "Explore".
 

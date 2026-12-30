@@ -5,6 +5,7 @@
  "eras": [
   {
    "id": "origins",
+   "stage": "Origin story",
    "order": 1,
    "title": "The dream of a thinking machine",
    "years": "1943–1969",
@@ -12,6 +13,7 @@
   },
   {
    "id": "learning",
+   "stage": "Origin story",
    "order": 2,
    "title": "Teaching machines to learn",
    "years": "1970–2005",
@@ -19,6 +21,7 @@
   },
   {
    "id": "deep-learning",
+   "stage": "Origin story",
    "order": 3,
    "title": "The deep learning breakthrough",
    "years": "2006–2016",
@@ -26,6 +29,7 @@
   },
   {
    "id": "transformers",
+   "stage": "Where we are",
    "order": 4,
    "title": "Transformers and the scaling bet",
    "years": "2017–2020",
@@ -33,6 +37,7 @@
   },
   {
    "id": "generative",
+   "stage": "Where we are",
    "order": 5,
    "title": "Generative AI goes mainstream",
    "years": "2021–2023",
@@ -40,6 +45,7 @@
   },
   {
    "id": "agents",
+   "stage": "Where it's going",
    "order": 6,
    "title": "Reasoning and agents",
    "years": "2022–today",

@@ -3,7 +3,7 @@
 A living, independent graduate-level course on AI technology, political economy, governance and society for an educated, curious public. No affiliation with Harvard or any university. Models are interchangeable contributors; knowledge and the website belong to the project.
 
 ## Start here
-- [Website](https://virajparikh.github.io/ai-atlas/): organized around two themes, [Learn AI](https://virajparikh.github.io/ai-atlas/learn/) and [AI Policy](https://virajparikh.github.io/ai-atlas/policy/), with the evidence under [Research](https://virajparikh.github.io/ai-atlas/research/)
+- [Website](https://virajparikh.github.io/ai-atlas/): organized around two themes, [Learn AI](https://virajparikh.github.io/ai-atlas/learn/) and [AI Policy](https://virajparikh.github.io/ai-atlas/policy/), with original documents and recent developments under [Resources](https://virajparikh.github.io/ai-atlas/research/)
 - [Contents and A–Z index](https://virajparikh.github.io/ai-atlas/contents/): everything on the site in one place
 - [Academy](https://virajparikh.github.io/ai-atlas/academy/) (merged into main; verify deployment at the public URL)
 - [Papers Library](https://virajparikh.github.io/ai-atlas/library.html)
@@ -21,7 +21,7 @@ Every contributor starts from current main, reads the instructions, changelog an
 | --- | --- |
 | docs/index.html | Home page: two themes, Ask Atlas box, what's new |
 | docs/learn/ | Learn AI: history, language models, compute, agents, economics, podcasts, scenarios |
-| docs/research/, docs/data/research.json | Research desk page and its entries |
+| docs/research/, docs/data/research.json | Resources page, and its Outside reading entries |
 | docs/about/ | What the project is and its editorial roadmap |
 | docs/contents/, content/contents/ | Generated contents page and A–Z index, and its curated headings |
 | docs/site.css, docs/nav.css, scripts/site_parts.py | Shared look, and the one menu and footer used by every page |

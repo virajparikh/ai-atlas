@@ -35,7 +35,7 @@ test('every page has the same three-item menu, the Ask Atlas icon and a link to 
   for (const p of PAGES) {
     const nav = read(p).match(/<nav class="site-nav"[\s\S]*?<\/nav>/g);
     assert.equal(nav?.length, 1, p);
-    assert.deepEqual([...nav[0].match(/<div class="links">([\s\S]*?)<\/div>/)[1].matchAll(/>([^<]+)<\/a>/g)].map(m => m[1]), ['Learn AI', 'AI Policy', 'Research'], p);
+    assert.deepEqual([...nav[0].match(/<div class="links">([\s\S]*?)<\/div>/)[1].matchAll(/>([^<]+)<\/a>/g)].map(m => m[1]), ['Learn AI', 'AI Policy', 'Resources'], p);
     assert.match(nav[0], /aria-label="Ask Atlas, the AI assistant"/, p);
     assert.match(read(p), /contents\/">Contents and A–Z index</, p);
   }

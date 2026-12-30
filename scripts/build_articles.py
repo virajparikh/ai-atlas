@@ -80,8 +80,8 @@ def page(p, titles):
     when = nice(p["event_date"]) if p["event_date"] else ""
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c29">'
             f'<meta name="description" content="{e(lead(p))}"><title>{e(p["title"])} — AI Atlas</title>\n'
-            f'<link rel="stylesheet" href="../../site.css"><link rel="stylesheet" href="../../nav.css"></head><body>{nav("../../", "policy" if theme(p) == "Policy" else "research")}\n'
-            f'<main class="read"><article><p class="trail"><a href="../../research/#articles">Briefings</a></p><h1>{e(p["title"])}</h1><p class="date">{" · ".join(filter(None, [theme(p), when, p["level"]]))}</p>\n'
+            f'<link rel="stylesheet" href="../../site.css"><link rel="stylesheet" href="../../nav.css"></head><body>{nav("../../", "research")}\n'
+            f'<main class="read"><article><p class="trail"><a href="../../research/">Resources</a> / <a href="../../research/#articles">Briefings</a></p><h1>{e(p["title"])}</h1><p class="date">{" · ".join(filter(None, [theme(p), when, p["level"]]))}</p>\n'
             f'{render(p["body_markdown"])}\n</article>\n<section><h2>Sources</h2><ul>{sources}</ul></section>'
             + (f'<section><h2>Related on AI Atlas</h2><ul>{related}</ul></section>' if related else "")
             + '<p class="made">Drafted and checked against the sources with AI, and approved by the editor before publication.</p>'

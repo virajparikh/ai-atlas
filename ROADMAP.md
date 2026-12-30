@@ -27,4 +27,4 @@ Daily research and curriculum gap review; Saturday technical masterclass and pod
 
 ## Site structure (December 2026)
 - Done: menu of three themes, four-part home page, contents page and A–Z index.
-- Next: more dated Education items on the research desk, so that "What's new" is as current on learning as it is on policy.
+- Next: more dated Education items under Outside reading, so that "What's new" is as current on learning as it is on policy.

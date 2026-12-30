@@ -1,5 +1,5 @@
 """The menu, footer and small shared pieces that every page uses. Change them here, then run scripts/build_all.sh."""
-MENU = [("learn", "learn/", "Learn AI"), ("policy", "policy/", "AI Policy"), ("research", "research/", "Research")]
+MENU = [("learn", "learn/", "Learn AI"), ("policy", "policy/", "AI Policy"), ("research", "research/", "Resources")]
 SPARKLE = ('<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 4l1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8z"/>'
            '<path d="M18.5 2.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z"/><path d="M18 14.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>')
 

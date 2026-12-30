@@ -12,6 +12,7 @@ Also renders docs/library.html from scripts/library_template.html.
 Run: python3 scripts/build_papers.py
 """
 import argparse
+import html
 import json
 import re
 import sys
@@ -29,6 +30,21 @@ FIELDS = ["id", "title", "authors", "author_count", "year", "date", "venue", "ur
           "key_contributions", "why_it_matters", "policy_angle", "related_ids", "also_see"]
 
 
+# The story the library tells. Each chapter names its stage in eras.json.
+STAGES = {"Origin story": "From the first artificial neuron to the deep learning breakthrough.",
+          "Where we are": "Transformers, scaling, and assistants trained with human feedback.",
+          "Where it's going": "Models that reason, use tools and act on their own."}
+
+
+def stages_html(eras):
+    out = []
+    for stage, text in STAGES.items():
+        chapters = "".join(f'<li><a href="#chapter-{x["id"]}"><span class="num">{x["order"]}</span><span>{html.escape(x["title"])}'
+                           f'<small>{html.escape(x["years"])}</small></span></a></li>' for x in eras if x["stage"] == stage)
+        out.append(f'<div><h2>{html.escape(stage)}</h2><p>{html.escape(text)}</p><ol>{chapters}</ol></div>')
+    return "".join(out)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--updated", type=date.fromisoformat, help="Set the release date when source papers change")
@@ -40,6 +56,7 @@ def main() -> int:
     arxiv = {e["arxiv_id"]: e for e in json.loads((SRC / "arxiv_metadata.json").read_text())["entries"]}
     era_ids = {e["id"] for e in eras}
     errors, papers, seen = [], [], set()
+    errors += [f"chapter {e['id']}: unknown stage" for e in eras if e.get("stage") not in STAGES]
 
     for item in library:
         p = dict(item)
@@ -108,7 +125,7 @@ def main() -> int:
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
     # Library page: template plus the menu and footer every page shares.
     page = (ROOT / "scripts" / "library_template.html").read_text()
-    page = page.replace("{{NAV}}", nav("", "research")).replace("{{FOOTER}}", footer(""))
+    page = page.replace("{{NAV}}", nav("", "research")).replace("{{FOOTER}}", footer("")).replace("{{STAGES}}", stages_html(eras))
     (ROOT / "docs" / "library.html").write_text(page)
     print(f"wrote {OUT.relative_to(ROOT)}: {len(papers)} papers, "
           f"{sum(1 for p in papers if p['abstract'])} with abstracts")

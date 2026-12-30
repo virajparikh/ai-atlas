@@ -3,8 +3,8 @@
 
 - the menu and footer on every page (from site_parts.py)
 - "What's new" on the home page: the newest dated items from the articles, the research desk and the policy library
-- the list of articles on the Research page
-- the library counts on the home and Research pages
+- the list of briefings on the Resources page
+- the library counts on the home and Resources pages
 Run after build_papers.py, build_policy.py and build_articles.py.
 """
 import html
@@ -77,8 +77,10 @@ def main():
             text = fill(text, "news", "\n" + "\n".join(map(news_card, latest(policy, research, articles))) + "\n")
             text = fill(text, "policycount", f"Look up {len(policy)} laws, proposals and cases")
         if name == "research/index.html":
-            text = fill(text, "papers", f"{len(papers['papers'])} landmark papers in {len(papers['eras'])} chapters, "
-                        "each explained in plain English with a note on why it matters.")
+            text = fill(text, "papers", f"{len(papers['papers'])} papers in {len(papers['eras'])} chapters")
+            text = fill(text, "policies", f"{len(policy)} entries")
+            text = fill(text, "briefings", f"{len(articles)} articles")
+            text = fill(text, "outside", f"{len(research)} links")
             text = fill(text, "articles", "\n" + "\n".join(map(article_card, articles)) + "\n")
         path.write_text(text)
     print(f"filled {len(PAGES)} pages")
