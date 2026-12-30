@@ -36,7 +36,42 @@ function addMsg(role) {
 const CITE_ID = '[a-z0-9][a-z0-9-]*';
 const splitCites = t => t.replace(new RegExp(`\\[(${CITE_ID}(?:\\s*[,;]\\s*${CITE_ID})+)\\]`, 'g'), (_, ids) => ids.split(/\s*[,;]\s*/).map(id => `[${id}]`).join(' '));
 
-// Safe Markdown-lite renderer: paragraphs, bullets, **bold**, *italics* and [record-id] citations.
+// Answers are rendered by Streamdown (Vercel's streaming Markdown component), loaded only when AI answers are on.
+// If it cannot load, the small built-in renderer below is used, so the chat never depends on it.
+let streamdown = null;
+async function loadStreamdown() {
+  try {
+    const css = el('link'); css.rel = 'stylesheet'; css.href = new URL('./streamdown/answer.css', import.meta.url).href;
+    document.head.append(css);
+    streamdown = await import('./streamdown/answer.js');
+  } catch { streamdown = null; }
+}
+
+const mdText = t => t.replace(/[\\\[\]*_`<>]/g, '\\$&');
+const mdUrl = u => safeUrl(u).replace(/[()<>\s"\\]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase().padStart(2, '0'));
+const mdTitle = t => String(t || '').replace(/["\\\n]/g, ' ');
+const citeLabel = p => `${p.title.length > 38 ? p.title.slice(0, 36) + '…' : p.title}${p.year ? ' (' + p.year + ')' : ''}`;
+function webLabel(source) { try { return `Web: ${new URL(source.url).hostname.replace(/^www\./, '')}`; } catch { return `Web: ${source.title}`; } }
+
+// Turn [record-id] citations into Markdown links before Streamdown sees the text. The link title carries the kind.
+function citeMarkdown(text) {
+  return splitCites(text).replace(new RegExp(`\\[(${CITE_ID})\\](?!\\()`, 'g'), (whole, id) => {
+    if (webSources.has(id)) { const w = webSources.get(id); return `[${mdText(webLabel(w))}](${mdUrl(w.url)} "web|${mdTitle(w.title)}")`; }
+    const p = byId.get(id);
+    return p ? `[${mdText(citeLabel(p))}](${mdUrl(entryUrl(p))} "cite|${mdTitle(p.title)}")` : whole;
+  });
+}
+
+// One answer on the page: Streamdown when it loaded, the built-in renderer otherwise.
+function answerView(box) {
+  const view = streamdown ? streamdown.mountAnswer(box) : null;
+  return {
+    update(text, streaming) { if (view) view.update(citeMarkdown(text), streaming); else renderAnswer(box, text); },
+    close() { if (view) view.unmount(); },
+  };
+}
+
+// Fallback Markdown-lite renderer: paragraphs, bullets, **bold**, *italics* and [record-id] citations.
 function renderAnswer(target, text) {
   target.replaceChildren();
   text = splitCites(text);
@@ -57,8 +92,7 @@ function renderAnswer(target, text) {
 }
 
 function webLink(source, cls) {
-  let host = source.title; try { host = new URL(source.url).hostname.replace(/^www\./, ''); } catch { /* keep title */ }
-  const a = link(source.url, `Web: ${host}`, cls);
+  const a = link(source.url, webLabel(source), cls);
   a.title = source.title;
   return a;
 }
@@ -74,7 +108,7 @@ function inline(parent, text) {
       const p = byId.get(m[2]);
       if (webSources.has(m[2])) parent.append(webLink(webSources.get(m[2]), 'cite web'));
       else if (p) {
-        const a = link(entryUrl(p), `${p.title.length > 38 ? p.title.slice(0, 36) + '…' : p.title}${p.year ? ' (' + p.year + ')' : ''}`, 'cite');
+        const a = link(entryUrl(p), citeLabel(p), 'cite');
         a.title = p.title;
         parent.append(a);
       } else parent.append(document.createTextNode(m[0]));
@@ -121,8 +155,14 @@ async function askAI(target, question) {
   const pass = localStorage.getItem(PASS_KEY);
   if (pass) headers['X-Atlas-Passcode'] = pass;
   const waiting = el('p', 'note', 'Reading the library…');
+  const box = el('div', 'answer');
   webSources = new Map();
-  target.append(waiting);
+  target.append(waiting, box);
+  const view = answerView(box);
+  try { await streamAnswer(target, question, headers, waiting, view); } catch (e) { view.close(); throw e; }
+}
+
+async function streamAnswer(target, question, headers, waiting, view) {
   const res = await fetch(`${endpoint}/api/ask`, { method: 'POST', headers, body: JSON.stringify({ question, history: history.slice(-12), scope: SCOPE }) });
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));
@@ -139,7 +179,7 @@ async function askAI(target, question) {
     while ((i = buf.indexOf('\n\n')) >= 0) {
       const line = buf.slice(0, i).replace(/^data: /, ''); buf = buf.slice(i + 2);
       let ev; try { ev = JSON.parse(line); } catch { continue; }
-      if (ev.type === 'text') { answer += ev.text; renderAnswer(target, answer); }
+      if (ev.type === 'text') { answer += ev.text; waiting.remove(); view.update(answer, true); }
       else if (ev.type === 'web_source') webSources.set(`web-${ev.n}`, { url: ev.url, title: ev.title });
       else if (ev.type === 'searching') waiting.textContent = 'Checking the live web…';
       else if (ev.type === 'notice') notice = ev.text;
@@ -147,7 +187,8 @@ async function askAI(target, question) {
     }
   }
   if (!answer) throw new Error('No answer came back. Please try again.');
-  renderAnswer(target, answer); // once more, now that every web source is known
+  waiting.remove();
+  view.update(answer, false); // once more, now that every web source is known
   const cited = [...new Set([...splitCites(answer).matchAll(/\[([a-z0-9][a-z0-9-]*)\]/g)].map(m => m[1]))].filter(id => byId.has(id));
   if (cited.length) {
     const s = el('div', 'sources', 'Sources: ');
@@ -209,6 +250,7 @@ async function load() {
   }
   records = normalizePapers(data); byId = new Map(records.map(p => [p.id, p])); index = buildIndex(records); aiMode = ai; needsPass = priv;
   if (aiMode) {
+    await loadStreamdown();
     setStatus(`AI answers on · ${records.length} public records in the library${web ? ' · can check the live web for recent news' : ''}${needsPass ? ' · private (passcode required)' : ''}.`);
     if (needsPass && !localStorage.getItem(PASS_KEY)) $('passbox').classList.remove('hide');
   } else {

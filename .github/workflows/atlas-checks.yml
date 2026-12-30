@@ -20,3 +20,5 @@ jobs:
       - run: node --test tests/*.test.mjs
       - run: npm ci && npm test
         working-directory: worker
+      - run: npm ci && npm run build && git diff --exit-code -- ../docs/ask/streamdown
+        working-directory: ask-ui

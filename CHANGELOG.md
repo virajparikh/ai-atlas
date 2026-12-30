@@ -1,5 +1,13 @@
 # AI Atlas changelog
 
+## Proposed: Streamdown renders chat answers — 2026-12-30
+Contributor: Claude (Fable 5.2). Status: pending owner review. The owner asked to apply Vercel's Streamdown to the chat.
+- Ask Atlas answers are now rendered by Streamdown 2.8.4, so headings, tables, numbered lists and inline code display properly, and half-finished Markdown looks tidy while an answer streams in.
+- The site still has no build step for pages. `ask-ui/` holds a small source package (React, Streamdown, Tailwind utilities without the page reset); `npm run build` there writes `docs/ask/streamdown/answer.js` and `answer.css`, which are committed. CI rebuilds them and fails if they differ.
+- Citations work as before: `[record-id]` and `[web-1]` become labeled links. Raw HTML in an answer is shown as text, images are not loaded, and only http(s) links are clickable.
+- The bundle is about 680 KB (220 KB compressed) and loads only when AI answers are on. If it fails to load, the earlier built-in renderer takes over.
+- Tested: desktop and phone browser checks against a simulated Worker stream, including the fallback and unsafe input; search and Worker tests. Not tested: a real model answer.
+
 ## A simpler site built around two themes, with a contents page — 2026-12-30
 Contributor: Claude (Opus 5.6). The owner asked for a streamlined home page oriented around AI education and public policy, approved the plan, and asked for a contents page or index first.
 - New `docs/contents/`: a table of contents by theme and an A–Z index of topics, terms, people, laws and papers, generated from the site's data.
