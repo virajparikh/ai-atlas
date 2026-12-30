@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## Resources page introduction — 2026-12-30
+Contributor: Claude (Opus 5.6). With the owner's approval, the introduction now says "research" instead of "papers", to match the papers library heading.
+
 ## Resources page and papers library banner — 2026-12-30
 Contributor: Claude (Opus 5.6). The owner asked for "Research" in the menu to become "Resources", for its material to be better organized and explained, for the papers heading to read "The research that built modern AI.", and for the chapters to line up with the story stages and show their years.
 - The Resources page opens with four kinds of material, each defined in a line: the papers library and policy library (original documents), and Briefings and Outside reading (recent developments). "Research desk / Signals worth following" is now Outside reading. Addresses are unchanged.
