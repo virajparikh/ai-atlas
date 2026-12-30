@@ -21,10 +21,11 @@
       {"title": "Policy library", "href": "policy/#library", "note": "Laws, proposals, court cases and agreements, each with its status", "children": "regions"},
       {"title": "Where the rules meet the future", "href": "policy/#next", "note": "The closing chapter"}
     ]},
-    {"title": "Research", "href": "research/", "note": "The original work behind the explanations.", "items": [
-      {"title": "Papers library", "href": "library.html", "note": "The landmark papers, told as a story in chapters", "children": "chapters"},
-      {"title": "Briefings", "href": "research/#articles", "note": "Short reads on new research, policy and company decisions"},
-      {"title": "Research desk", "href": "research/#desk", "note": "Recent developments and engineering references"}
+    {"title": "Resources", "href": "research/", "note": "Original documents and recent developments.", "items": [
+      {"title": "Papers library", "href": "library.html", "note": "The scientific research that built modern AI", "children": "chapters"},
+      {"title": "Policy library", "href": "policy/#library", "note": "Laws, proposals, court cases and agreements"},
+      {"title": "Briefings", "href": "research/#articles", "note": "Short articles by AI Atlas, each on one development"},
+      {"title": "Outside reading", "href": "research/#desk", "note": "Articles, interviews and guides published elsewhere"}
     ]}
   ],
   "same_person": {"Geoffrey E. Hinton": "Geoffrey Hinton", "Jeffrey Dean": "Jeff Dean", "Jeffrey Wu": "Jeff Wu", "Quoc Le": "Quoc V. Le"},
