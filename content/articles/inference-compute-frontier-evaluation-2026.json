@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "atlas_id": "inference-compute-frontier-evaluation-2026",
+  "base_revision": 1,
+  "title": "Why an AI test score depends on the computing behind it",
+  "category": "Research & Perspectives",
+  "content_type": "Paper",
+  "level": "Intermediate",
+  "academy_module": "301",
+  "event_date": "2026-06-16",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2606.17930",
+      "title": "How Inference Compute Shapes Frontier LLM Evaluation (preprint)",
+      "published_date": "2026-06-16"
+    }
+  ],
+  "contributor": {
+    "agent": "Claude",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6"
+  },
+  "body_markdown": "The same AI model can score much higher on a test if it is allowed to use more computing power. A 2026 study suggests that a score without that detail tells only part of the story.\n\n## Where the idea came from\n\nFor years, the main way to improve AI was to spend more on training, before a model was released. Newer models can also spend more effort while answering: thinking longer, or trying several times. That effort is measured in tokens, the small chunks of text a model reads and writes. More tokens usually mean a higher bill.\n\n## What the researchers found\n\nResearchers from the AI Security Institute, Oxford and Harvard tested up to 12 models on seven benchmarks, or standard tests.\n\n| Test | What changed | Gain in score |\n|---|---|---|\n| FrontierMath (advanced math) | Token limit raised from 1 million to 10 million | 11.7 points |\n| Humanity's Last Exam (expert questions) | Token limit raised from 64,000 to 5 million | 11.9 points |\n| SWE-Bench Pro (software) | More tokens | 0.3 points |\n| HealthBench (health questions) | More tokens | 0.3 points |\n\nExtra tokens helped a lot on some tests and hardly at all on others. Letting a model submit several answers helped more widely. It raised scores by about 6 to 17 points on five of the tests, including software and health.\n\n## What to be careful about\n\nThis is a preprint, so it had not been through formal peer review when we checked it. The study ran the models in only one software setup, and its advanced math test had just 12 tasks. Several attempts also help only if you can tell which answer is right. In real work, that can be the hard part.\n\n## Where it could go\n\nThe authors recommend reporting scores alongside the computing used, and comparing models on equal budgets. If that catches on, a test result would look less like a single grade and more like a price list: this much ability, at this much cost.\n\n## Why it matters\n\nWhen a vendor quotes a test score, ask what it cost to reach and how many attempts were allowed. The version you can afford to run every day may not be the version that set the record. Regulators face a similar problem, because a safety test run on a small budget could understate what a model can do on a large one.",
+  "related_atlas_ids": [
+    "metr-task-completion-time-horizons-2025",
+    "swe-bench-2023",
+    "scaling-laws-2020"
+  ],
+  "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+}

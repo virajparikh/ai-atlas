@@ -23,7 +23,7 @@ export const build = function(files) {
  }
  const glossary=files["academy/academy.js"].match(/const glossary=\{([^]*?)\};/);
  if(glossary)for(const m of glossary[1].matchAll(/'([^']+)':'([^']+)'/g)){const id="glossary-"+slug(m[1]),url=base+"academy/#"+id;add({id,title:m[1],summary:m[2],kind:"Glossary",tags:["glossary"],url,site_url:url})}
- for(const p of JSON.parse(files["data/articles.json"]).articles){const url=base+"academy/#article-"+p.atlas_id;add({id:"article-"+p.atlas_id,title:p.title,summary:p.body_markdown,kind:"Article",date:p.event_date,tags:[p.category,p.content_type,p.level],url,site_url:url,key_contributions:p.sources.map(s=>s.title+" — "+s.url)})}
+ for(const p of JSON.parse(files["data/articles.json"]).articles){const url=base+"articles/"+p.atlas_id+"/";add({id:"article-"+p.atlas_id,title:p.title,summary:p.body_markdown,kind:"Article",date:p.event_date,tags:[p.category,p.content_type,p.level],url,site_url:url,key_contributions:p.sources.map(s=>s.title+" — "+s.url)})}
  const changelog=base+"changelog.html";add({id:"atlas-changelog",title:"AI Atlas release history",summary:clean(files["changelog.html"]),kind:"Topic",tags:["changelog","updates"],url:changelog,site_url:changelog});
  return {schema_version:"1.0",papers:docs};
 };

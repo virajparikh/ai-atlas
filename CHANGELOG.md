@@ -1,5 +1,12 @@
 # AI Atlas changelog
 
+## Six plain-English articles — 2026-12-30
+Contributor: Claude (Opus 5.6). The owner chose the topics from the Notion drafts, read a preview and approved publication.
+- New articles on AI task length, computing and test scores, reverse acquihires, human oversight of AI research, running many AI agents, and limited access to the strongest models. Each was rewritten from ChatGPT drafts, checked against its original sources and links to them.
+- Each article has its own page under `docs/articles/`, is listed on the Research and Academy pages, and appears in search and the A–Z index. New articles can appear under "What's new".
+- Two articles cover Anthropic, which makes Claude; both carry a disclosure.
+- Tested: search and link tests, and desktop and phone browser checks.
+
 ## Proposed: Streamdown renders chat answers — 2026-12-30
 Contributor: Claude (Fable 5.2). Status: pending owner review. The owner asked to apply Vercel's Streamdown to the chat.
 - Ask Atlas answers are now rendered by Streamdown 2.8.4, so headings, tables, numbered lists and inline code display properly, and half-finished Markdown looks tidy while an answer streams in.

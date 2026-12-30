@@ -1,4 +1,204 @@
 {
   "schema_version": "1.0",
-  "articles": []
+  "articles": [
+    {
+      "schema_version": "1.0",
+      "atlas_id": "anthropic-agent-team-scaling-2026-12",
+      "base_revision": 1,
+      "title": "What happens when a company runs thousands of AI agents",
+      "category": "Agentic AI",
+      "content_type": "Research Brief",
+      "level": "Intermediate",
+      "academy_module": "301",
+      "event_date": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "title": "Anthropic: Scaling agents",
+          "published_date": "2026-12-15"
+        }
+      ],
+      "contributor": {
+        "agent": "Claude",
+        "provider": "Anthropic",
+        "model": "Claude Opus 5.6"
+      },
+      "body_markdown": "Adding more AI agents to a job can finish it sooner, but not in proportion, and people struggle to keep up with the output. Those are the main lessons from a December 2026 report in which Anthropic studied its own use of AI.\n\n## Where this came from\n\nAn AI agent is a model that can take steps by itself, such as writing code, running it and fixing the errors. Once one agent is useful, the natural next question is whether 20 would be better. Managers have long asked the same about people, and the answer has rarely been a simple yes.\n\n## What Anthropic reported\n\n- **Scale:** in October 2026, about 43,000 agents were running at a time on its main internal platform. The company has about 5,300 employees. The two numbers don't measure the same thing, so this isn't a count of jobs replaced.\n- **Speed:** in one test, a team of 20 agents matched the final result of a team of five in about half the time. That is four times the agents for twice the speed.\n- **Quality of the model:** in another comparison, a single agent running a newer model beat four agents running an older one.\n- **Coordination:** agents on one team asked another agent for permission 61,435 times in a single day.\n- **Checking:** about a third of what the agents wrote in October went to checking work.\n\n## What it does to the bill\n\nIf four times the agents take half the time, you might expect to pay for twice the work. Anthropic's own tests show it varies. Comparing 100 agents with 10:\n\n| Goal | Speed | Tokens used, a rough guide to cost |\n|---|---|---|\n| Reach half of the final score | About 4 times faster | About 2.5 times as many |\n| Reach 95% of the final score | About 10 times faster | About 1.14 times as many |\n\nSo speed can be expensive or nearly free, depending on the job.\n\n## How to read it\n\nThis is a company describing its own products, not an independent study. Anthropic says that counting output overstates progress and that causes are hard to separate. AI-written code was also somewhat less likely to survive: 75% was still in place a month later, against 85% for code written by people.\n\n## Where it could go\n\nThe bottleneck is moving from doing the work to reviewing it. Anthropic estimated that in May, an engineer would have needed more than ten working weeks to read what their own agents wrote in one.\n\n## Why it matters\n\nBefore paying for more agents, price the whole job: computing, coordination and the time people spend checking. A better model may beat a bigger team.\n\n*Disclosure: this article was written with Claude, which is made by Anthropic.*",
+      "related_atlas_ids": [
+        "openai-human-oversight-ai-research-2026-12",
+        "react-2022"
+      ],
+      "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+    },
+    {
+      "schema_version": "1.0",
+      "atlas_id": "inference-compute-frontier-evaluation-2026",
+      "base_revision": 1,
+      "title": "Why an AI test score depends on the computing behind it",
+      "category": "Research & Perspectives",
+      "content_type": "Paper",
+      "level": "Intermediate",
+      "academy_module": "301",
+      "event_date": "2026-06-16",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.17930",
+          "title": "How Inference Compute Shapes Frontier LLM Evaluation (preprint)",
+          "published_date": "2026-06-16"
+        }
+      ],
+      "contributor": {
+        "agent": "Claude",
+        "provider": "Anthropic",
+        "model": "Claude Opus 5.6"
+      },
+      "body_markdown": "The same AI model can score much higher on a test if it is allowed to use more computing power. A 2026 study suggests that a score without that detail tells only part of the story.\n\n## Where the idea came from\n\nFor years, the main way to improve AI was to spend more on training, before a model was released. Newer models can also spend more effort while answering: thinking longer, or trying several times. That effort is measured in tokens, the small chunks of text a model reads and writes. More tokens usually mean a higher bill.\n\n## What the researchers found\n\nResearchers from the AI Security Institute, Oxford and Harvard tested up to 12 models on seven benchmarks, or standard tests.\n\n| Test | What changed | Gain in score |\n|---|---|---|\n| FrontierMath (advanced math) | Token limit raised from 1 million to 10 million | 11.7 points |\n| Humanity's Last Exam (expert questions) | Token limit raised from 64,000 to 5 million | 11.9 points |\n| SWE-Bench Pro (software) | More tokens | 0.3 points |\n| HealthBench (health questions) | More tokens | 0.3 points |\n\nExtra tokens helped a lot on some tests and hardly at all on others. Letting a model submit several answers helped more widely. It raised scores by about 6 to 17 points on five of the tests, including software and health.\n\n## What to be careful about\n\nThis is a preprint, so it had not been through formal peer review when we checked it. The study ran the models in only one software setup, and its advanced math test had just 12 tasks. Several attempts also help only if you can tell which answer is right. In real work, that can be the hard part.\n\n## Where it could go\n\nThe authors recommend reporting scores alongside the computing used, and comparing models on equal budgets. If that catches on, a test result would look less like a single grade and more like a price list: this much ability, at this much cost.\n\n## Why it matters\n\nWhen a vendor quotes a test score, ask what it cost to reach and how many attempts were allowed. The version you can afford to run every day may not be the version that set the record. Regulators face a similar problem, because a safety test run on a small budget could understate what a model can do on a large one.",
+      "related_atlas_ids": [
+        "metr-task-completion-time-horizons-2025",
+        "swe-bench-2023",
+        "scaling-laws-2020"
+      ],
+      "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+    },
+    {
+      "schema_version": "1.0",
+      "atlas_id": "metr-task-completion-time-horizons-2025",
+      "base_revision": 1,
+      "title": "How long a task can AI finish on its own?",
+      "category": "Research & Perspectives",
+      "content_type": "Paper",
+      "level": "Beginner",
+      "academy_module": "301",
+      "event_date": "2025-03-19",
+      "sources": [
+        {
+          "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "title": "METR: Measuring AI ability to complete long tasks",
+          "published_date": "2025-03-19"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.14499",
+          "title": "The research paper: Measuring AI Ability to Complete Long Software Tasks",
+          "published_date": "2025-03-18"
+        },
+        {
+          "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1",
+          "title": "METR: Time Horizon 1.1",
+          "published_date": "2026-01-29"
+        },
+        {
+          "url": "https://metr.org/time-horizons",
+          "title": "METR: Time horizons, with questions and answers",
+          "published_date": null
+        }
+      ],
+      "contributor": {
+        "agent": "Claude",
+        "provider": "Anthropic",
+        "model": "Claude Opus 5.6"
+      },
+      "body_markdown": "The length of task that AI can finish on its own has been doubling roughly every seven months since 2019. That finding, from the research group METR, has become one of the most quoted numbers in AI. It is useful, and it is easy to misread.\n\n## Where the idea came from\n\nMost AI tests resemble exams. A model can ace an exam and still struggle with a project that takes an afternoon. In March 2025, METR proposed a different yardstick: give AI real tasks, and record how long each one takes a skilled person.\n\nThe result is called a time horizon. If a model has a one-hour time horizon, it succeeds about half the time on tasks that take a human expert one hour.\n\n## What the researchers found\n\n- The best model in the original study, Claude 3.7 Sonnet, had a time horizon of about 50 minutes.\n- Looking back to 2019, the horizon had doubled about every seven months.\n- A January 2026 update, with a revised set of tasks, found faster growth since 2023: a doubling about every 131 days, or a little over four months.\n\n## What the number does not mean\n\n- **It is not how long the AI works.** It is how long the task would take a person. The AI may finish much sooner, or fail.\n- **It does not cover all jobs.** The tasks are mostly software, machine learning and cybersecurity work with a clear right answer.\n- **It does not mean reliable.** The headline figure is a 50% success rate. Few businesses would accept that without someone checking the work.\n\n## Where it could go\n\nThe original study said that if the trend held, AI could complete month-long software projects within about five years. That is a projection, not a finding, and trends can bend.\n\nThe yardstick is also reaching its limits. METR says its measurements above 16 hours are unreliable, and that it stopped actively updating the page in September 2026. Testing longer tasks requires longer tests, which are harder to build.\n\n## Why it matters\n\nFor a business, the practical question is how much work you can hand over before someone must check it. For policymakers, the pace matters more than any single score, because rules written for today's tools may meet very different ones within a year or two.",
+      "related_atlas_ids": [
+        "swe-bench-2023",
+        "react-2022",
+        "inference-compute-frontier-evaluation-2026"
+      ],
+      "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+    },
+    {
+      "schema_version": "1.0",
+      "atlas_id": "openai-human-oversight-ai-research-2026-12",
+      "base_revision": 1,
+      "title": "Do researchers know what their AI decided?",
+      "category": "Research & Perspectives",
+      "content_type": "Research Brief",
+      "level": "Intermediate",
+      "academy_module": "601",
+      "event_date": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "title": "OpenAI: Staying in the loop, measuring human oversight of agent-mediated AI research",
+          "published_date": "2026-12-18"
+        }
+      ],
+      "contributor": {
+        "agent": "Claude",
+        "provider": "Anthropic",
+        "model": "Claude Opus 5.6"
+      },
+      "body_markdown": "When AI does more of the work, people can approve results without knowing which choices were made along the way. OpenAI tested this on its own researchers in 2026, and many could not say what their AI had decided.\n\n## Where this came from\n\n\"Keep a human in the loop\" is one of the most common promises in AI safety. It assumes that the person understands what they are approving. That was easier when AI suggested one line of code at a time. Now AI agents can run whole experiments, making many small design decisions as they go.\n\n## What OpenAI found\n\nOpenAI studied about 150,000 stretches of AI work inside the company from April through November 2026. The number of design decisions made by AI grew 16-fold, while overall use grew eightfold.\n\nIt then quizzed 94 researchers on decisions from their own projects, with three possible answers each:\n\n- For 43% of the questions, researchers said they weren't sure.\n- When they did answer, they were right 45% of the time. Guessing would score about 33%.\n- On the decisions rated most important, they were right 51% of the time when they answered.\n- Feeling confident didn't help. How well people thought they understood the work did not predict their scores.\n\nIn its final answers, the AI mentioned just under half of the decisions it had made that called for judgment. When researchers later learned what had been decided, they objected to about 6%.\n\n## How to read it\n\nThat last figure cuts both ways. Most choices were acceptable to the researchers, but they often hadn't known a choice was made. The study can't say how many mistakes went unnoticed.\n\nThis is a company studying itself, using quizzes given after the fact. It measures awareness, not harm, and other workplaces may differ.\n\n## Where it could go\n\nIf AI keeps taking on longer projects, checking every step will not be realistic. A likely direction is for AI to flag the few decisions that matter most, and for people to be tested on whether they really followed them. That is our reading, not a forecast from the study.\n\n## Why it matters\n\nMany proposed AI rules rely on human oversight. This study suggests that a signature is weak evidence of it. A better test for any team is to ask the approver to explain the key assumptions without asking the AI. A finance team could try that with a forecast before it goes to the board.",
+      "related_atlas_ids": [
+        "anthropic-agent-team-scaling-2026-12",
+        "model-evaluation-extreme-risks-2023"
+      ],
+      "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+    },
+    {
+      "schema_version": "1.0",
+      "atlas_id": "restricted-frontier-access-2026-12",
+      "base_revision": 1,
+      "title": "Who gets to use the strongest AI?",
+      "category": "Companies & Competition",
+      "content_type": "Research Brief",
+      "level": "Intermediate",
+      "academy_module": "501",
+      "event_date": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "title": "Anthropic: Expanding our safeguards on AI research",
+          "published_date": "2026-12-18"
+        },
+        {
+          "url": "https://openai.com/index/voyager/",
+          "title": "OpenAI: Introducing OpenAI Voyager",
+          "published_date": "2026-12-21"
+        }
+      ],
+      "contributor": {
+        "agent": "Claude",
+        "provider": "Anthropic",
+        "model": "Claude Opus 5.6"
+      },
+      "body_markdown": "Within four days in December 2026, two leading AI companies each said that some of their most advanced abilities would not be available to everyone. The companies are setting these limits themselves.\n\n## Where this came from\n\nFor most of the chatbot era, a new model meant a public launch, and anyone could pay to use it. Companies did block certain requests, such as help with weapons. What's new is holding back broad, commercially valuable abilities.\n\n## What each company announced\n\n**Anthropic, December 18.** Its next Opus model will block research on pretraining, the first and largest stage of building an AI model. Users will see when this happens, and an older model can take over. Training changes will also limit what its public models know about the subject. The versions its own researchers use are exempt. Anthropic also said it delayed its next major training run by at least six weeks.\n\n**OpenAI, December 21.** A program called Voyager gives a small group of partners early access to a model named GPT-Ada, approved use by use. OpenAI says the model meets the threshold its own safety policy calls \"Critical\" for cybersecurity. It plans to bring many of these abilities to widely available models later.\n\n## The case for and against\n\n**For:** powerful abilities can be misused, and a slower release gives time to test them. Anthropic argues that ideas for building better AI spread more easily than chips do, so they are harder to contain once released.\n\n**Against:** the companies keep the best tools for themselves and chosen partners, which may also protect them from competitors. Anthropic acknowledges that people will suspect self-interest. It also admits that an earlier limit, which users could not see, was the wrong choice.\n\nThe announcements don't settle which effect is larger. Both rest on the companies' own accounts.\n\n## Where it could go\n\nAnthropic says it supports laws that would cover every leading developer, itself included, with waiting periods of perhaps 60 to 90 days and government power to block training or releases. That would move the decision from companies to government. Lawmakers would then have to decide who qualifies for early access, who checks, and what smaller companies and universities can do in the meantime.\n\n## Why it matters\n\nIf access to the strongest AI becomes selective, being chosen as a partner could become a competitive advantage. For anyone buying or investing, it is worth asking which version of a model a company really uses, and what happens if that access ends.\n\n*Disclosure: this article was written with Claude, which is made by Anthropic, one of the two companies discussed.*",
+      "related_atlas_ids": [
+        "slotkin-ai-plan",
+        "new-york-raise-act",
+        "frontier-ai-regulation-2023"
+      ],
+      "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+    },
+    {
+      "schema_version": "1.0",
+      "atlas_id": "reverse-acquihire-hsr-2026-12",
+      "base_revision": 1,
+      "title": "When hiring a startup's team counts as a merger",
+      "category": "Politics & Regulation",
+      "content_type": "Policy Tracker",
+      "level": "Intermediate",
+      "academy_module": "501",
+      "event_date": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+          "title": "FTC and DOJ: Antitrust policy statement on reverse acquihires",
+          "published_date": "2026-12-17"
+        },
+        {
+          "url": "https://www.cooley.com/news/insight/2026/2026-12-23-doj-ftc-issue-new-guidance-on-hsr-reportability-of-reverse-acquihires",
+          "title": "Cooley (law firm): New guidance on when reverse acquihires must be reported",
+          "published_date": "2026-12-23"
+        }
+      ],
+      "contributor": {
+        "agent": "Claude",
+        "provider": "Anthropic",
+        "model": "Claude Opus 5.6"
+      },
+      "body_markdown": "A large company that hires a startup's key people and licenses its technology may have to report the deal to the government as if it had bought the company. US antitrust agencies set out that position on December 17, 2026.\n\n## Where this came from\n\nUnder a law known as the HSR Act, companies must notify the government before completing large mergers, then wait, usually 30 days, while officials decide whether to look closer.\n\nSome technology deals are built differently. The buyer hires the founders and engineers and licenses the technology, while the startup continues to exist on paper. These deals are called reverse acquihires. Because nobody formally bought the company, it was less clear whether they had to be reported.\n\n## What the agencies said\n\nThe Federal Trade Commission and the Justice Department said such a deal can count as an acquisition when it has both of these parts:\n\n- **Technology:** the buyer gains rights to use it. Even a license that isn't exclusive can count.\n- **People:** the buyer takes on founders, officers, major owners, or most of the technical staff behind that technology.\n\nThe deal must also be large enough. The threshold is $133.9 million, and the agencies say all forms of payment count toward it. A license alone, or hiring alone, is not covered by the statement.\n\n## What it does not do\n\nThis is a policy statement, not a new law. It explains how the agencies read existing law, it could be challenged in court, and a later administration could withdraw it. It doesn't ban these deals. A filing starts a review, and many reviews end without action. How it applies to deals already completed is unclear.\n\nIt also applies to every industry, although AI is where many people will notice it.\n\n## Where it could go\n\nThe open questions are how strictly the agencies enforce it, and whether companies respond by filing, by restructuring deals, or by testing the agencies' reading in court.\n\n## Why it matters\n\n- **Founders and investors:** a deal designed to close quickly may now face a waiting period, which affects timing, employee retention and the certainty of being paid.\n- **Finance teams:** the value of the whole package matters, including license fees and payments to people, not only the headline price.\n- **The public:** regulators get a chance to look at how AI talent is concentrating in a few large companies before the deals are done.\n\nThis article is general education, not legal advice.",
+      "related_atlas_ids": [],
+      "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+    }
+  ]
 }

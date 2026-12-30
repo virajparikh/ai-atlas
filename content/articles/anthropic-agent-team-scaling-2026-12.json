@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "atlas_id": "anthropic-agent-team-scaling-2026-12",
+  "base_revision": 1,
+  "title": "What happens when a company runs thousands of AI agents",
+  "category": "Agentic AI",
+  "content_type": "Research Brief",
+  "level": "Intermediate",
+  "academy_module": "301",
+  "event_date": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "title": "Anthropic: Scaling agents",
+      "published_date": "2026-12-15"
+    }
+  ],
+  "contributor": {
+    "agent": "Claude",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6"
+  },
+  "body_markdown": "Adding more AI agents to a job can finish it sooner, but not in proportion, and people struggle to keep up with the output. Those are the main lessons from a December 2026 report in which Anthropic studied its own use of AI.\n\n## Where this came from\n\nAn AI agent is a model that can take steps by itself, such as writing code, running it and fixing the errors. Once one agent is useful, the natural next question is whether 20 would be better. Managers have long asked the same about people, and the answer has rarely been a simple yes.\n\n## What Anthropic reported\n\n- **Scale:** in October 2026, about 43,000 agents were running at a time on its main internal platform. The company has about 5,300 employees. The two numbers don't measure the same thing, so this isn't a count of jobs replaced.\n- **Speed:** in one test, a team of 20 agents matched the final result of a team of five in about half the time. That is four times the agents for twice the speed.\n- **Quality of the model:** in another comparison, a single agent running a newer model beat four agents running an older one.\n- **Coordination:** agents on one team asked another agent for permission 61,435 times in a single day.\n- **Checking:** about a third of what the agents wrote in October went to checking work.\n\n## What it does to the bill\n\nIf four times the agents take half the time, you might expect to pay for twice the work. Anthropic's own tests show it varies. Comparing 100 agents with 10:\n\n| Goal | Speed | Tokens used, a rough guide to cost |\n|---|---|---|\n| Reach half of the final score | About 4 times faster | About 2.5 times as many |\n| Reach 95% of the final score | About 10 times faster | About 1.14 times as many |\n\nSo speed can be expensive or nearly free, depending on the job.\n\n## How to read it\n\nThis is a company describing its own products, not an independent study. Anthropic says that counting output overstates progress and that causes are hard to separate. AI-written code was also somewhat less likely to survive: 75% was still in place a month later, against 85% for code written by people.\n\n## Where it could go\n\nThe bottleneck is moving from doing the work to reviewing it. Anthropic estimated that in May, an engineer would have needed more than ten working weeks to read what their own agents wrote in one.\n\n## Why it matters\n\nBefore paying for more agents, price the whole job: computing, coordination and the time people spend checking. A better model may beat a bigger team.\n\n*Disclosure: this article was written with Claude, which is made by Anthropic.*",
+  "related_atlas_ids": [
+    "openai-human-oversight-ai-research-2026-12",
+    "react-2022"
+  ],
+  "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+}
