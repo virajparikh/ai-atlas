@@ -11,6 +11,8 @@ import re
 import sys
 from pathlib import Path
 
+from site_parts import footer, nav
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content" / "policy" / "library.json"
 OUT = ROOT / "docs" / "data" / "policy.json"
@@ -139,10 +141,11 @@ def main() -> int:
     for key, label in REGIONS:
         cards = [card(r, titles) for r in records if r["region"] == key]
         if cards:
-            sections.append(f'<section data-section="{key}"><h2>{html.escape(label)}</h2><div class="grid">\n' + "\n".join(cards) + "\n</div></section>")
+            sections.append(f'<section class="region" data-section="{key}"><a class="region-anchor" id="region-{key}"></a><h2>{html.escape(label)}</h2><div class="grid">\n' + "\n".join(cards) + "\n</div></section>")
     page = (ROOT / "scripts" / "policy_template.html").read_text()
     used = {r["status"] for r in records}
     for token, value in {
+        "{{NAV}}": nav("../", "policy"), "{{FOOTER}}": footer("../"),
         "{{SECTIONS}}": "\n".join(sections), "{{COUNT}}": str(len(records)), "{{UPDATED}}": nice(updated),
         "{{OFFICIAL}}": str(sum(r["checked"] == "official" for r in records)),
         "{{REGION_OPTIONS}}": "".join(f'<option value="{k}">{html.escape(v)}</option>' for k, v in REGIONS),

@@ -1,10 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {build} from '../scripts/build_search.mjs';
+import {build,paths} from '../scripts/build_search.mjs';
 import {normalizePapers,buildIndex,search} from '../docs/ask/retrieval.js';
 const root=new URL('../docs/',import.meta.url);
-const paths=["data/papers.json","data/policy.json","data/articles.json","index.html","academy/index.html","academy/academy.js","changelog.html"];
 const corpus=build(Object.fromEntries(paths.map(p=>[p,readFileSync(new URL(p,root),'utf8')])));
 const index=buildIndex(normalizePapers(corpus));
 test('public index deterministically rebuilds and all IDs are unique',()=>{
@@ -21,7 +20,7 @@ test('global search includes multiple educational formats',()=>{
 });
 test('research IDs match generated card anchors and original sources are HTTPS',()=>{
  for(const p of corpus.papers.filter(p=>p.id.startsWith('research-'))){
-  assert.ok(p.site_url.endsWith('#'+p.id));assert.ok(p.url.startsWith('https://'));
+  assert.ok(p.site_url.endsWith('research/#'+p.id));assert.ok(p.url.startsWith('https://'));
  }
 });
 

@@ -27,6 +27,6 @@ Draft additions and status changes in Notion first. The owner approves them ther
    - `debate`: the main competing positions, in terms each side would accept, or null.
    - `related_ids`: ids of related records, linked both ways where useful.
 3. Write for a curious reader who is not a lawyer. Allegations are allegations.
-4. Run `python3 scripts/build_policy.py`, `node scripts/build_search.mjs`, then the tests.
+4. Run `scripts/build_all.sh`, then `node --test tests/*.test.mjs`.
 
 Ids are permanent and may not start with `web-`, which is reserved for live search citations. The library is general education, not legal advice.

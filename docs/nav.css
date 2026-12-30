@@ -1,0 +1,13 @@
+/* Menu and footer shared by every page. Markup comes from scripts/site_parts.py. */
+.site-nav{position:sticky;top:0;z-index:10;background:#102333f5;color:#fff;display:flex;align-items:center;gap:26px;padding:8px max(4vw,16px);font:16px/1.4 system-ui,-apple-system,sans-serif}
+.site-nav a{color:#d5e7e6;text-decoration:none;white-space:nowrap}
+.site-nav .brand,.site-foot .brand{font-weight:800;letter-spacing:.06em;color:#fff;text-decoration:none}.site-nav .brand i,.site-foot .brand i{font-style:normal;color:#6ad8c4}
+.site-nav .brand{display:inline-flex;gap:.35em;align-items:center;min-height:44px}
+.site-nav .links{display:flex;gap:26px;margin-left:auto}
+.site-nav .links a{display:inline-flex;align-items:center;min-height:44px;border-bottom:2px solid transparent;border-top:2px solid transparent}
+.site-nav .links a:hover{color:#fff}.site-nav .links a[aria-current]{color:#87e1c9;border-bottom-color:#87e1c9}
+.site-nav .ask-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #628f94;border-radius:7px;color:#b3f2e5}.site-nav .ask-icon:hover,.site-nav .ask-icon[aria-current]{background:#1f4d52}
+.site-foot{background:#102333;color:#a9c1c9;padding:32px 0;font:14px/1.6 system-ui,-apple-system,sans-serif}.site-foot>div{max-width:1150px;margin:auto;padding:0 4vw}.site-foot>div,.site-foot *{box-sizing:border-box}.site-foot a{color:#9fe5d5}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:10px 0}.foot-links a{padding:6px 0}.site-foot p{margin:0;max-width:760px}
+@media(max-width:480px){.site-nav{gap:12px;padding:6px 14px}.site-nav .links{gap:13px;font-size:.85rem}.site-nav .brand{font-size:.85rem;letter-spacing:.03em}}
+@media(max-width:345px){.site-nav{flex-wrap:wrap}.site-nav .links{order:3;width:100%;margin:0;justify-content:space-between}.site-nav .ask-icon{margin-left:auto}}

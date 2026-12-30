@@ -6433,7 +6433,7 @@
       ],
       "kind": "Research",
       "url": "https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-scheduling-accelerators-with-kubernetes"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-scheduling-accelerators-with-kubernetes"
     },
     {
       "id": "research-github-actions-and-reproducible-deployments",
@@ -6446,7 +6446,7 @@
       ],
       "kind": "Research",
       "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-github-actions-and-reproducible-deployments"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-github-actions-and-reproducible-deployments"
     },
     {
       "id": "research-agent-evaluations-and-tracing",
@@ -6459,7 +6459,7 @@
       ],
       "kind": "Research",
       "url": "https://developers.openai.com/api/docs/guides/agent-evals",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-agent-evaluations-and-tracing"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-agent-evaluations-and-tracing"
     },
     {
       "id": "research-dario-amodei-on-60-minutes-original-interview",
@@ -6472,7 +6472,7 @@
       ],
       "kind": "Policy",
       "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-dario-amodei-on-60-minutes-original-interview"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-dario-amodei-on-60-minutes-original-interview"
     },
     {
       "id": "research-anthropic-updates-its-alignment-and-ai-r-d-risk-assessments",
@@ -6485,7 +6485,7 @@
       ],
       "kind": "Policy",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-anthropic-updates-its-alignment-and-ai-r-d-risk-assessments"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-anthropic-updates-its-alignment-and-ai-r-d-risk-assessments"
     },
     {
       "id": "research-dario-amodei-and-the-frontier-debate",
@@ -6498,7 +6498,7 @@
       ],
       "kind": "Policy",
       "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-dario-amodei-and-the-frontier-debate"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-dario-amodei-and-the-frontier-debate"
     },
     {
       "id": "research-a-pause-only-with-international-participation",
@@ -6511,7 +6511,7 @@
       ],
       "kind": "Policy",
       "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-a-pause-only-with-international-participation"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-a-pause-only-with-international-participation"
     },
     {
       "id": "research-how-engineers-turn-prototypes-into-agents",
@@ -6524,7 +6524,7 @@
       ],
       "kind": "Research",
       "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-how-engineers-turn-prototypes-into-agents"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-how-engineers-turn-prototypes-into-agents"
     },
     {
       "id": "research-david-sacks-challenges-stricter-ai-rules",
@@ -6537,7 +6537,7 @@
       ],
       "kind": "Policy",
       "url": "https://finance.yahoo.com/video/sacks-questions-anthropics-approach-ai-190733759.html",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-david-sacks-challenges-stricter-ai-rules"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-david-sacks-challenges-stricter-ai-rules"
     },
     {
       "id": "research-congress-and-self-improving-ai",
@@ -6550,7 +6550,7 @@
       ],
       "kind": "Policy",
       "url": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-congress-and-self-improving-ai"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-congress-and-self-improving-ai"
     },
     {
       "id": "research-dario-amodei-we-must-pace-the-frontier-part-2",
@@ -6563,7 +6563,7 @@
       ],
       "kind": "Policy",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-dario-amodei-we-must-pace-the-frontier-part-2"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-dario-amodei-we-must-pace-the-frontier-part-2"
     },
     {
       "id": "research-dario-amodei-we-must-pace-the-frontier-part-1",
@@ -6576,7 +6576,7 @@
       ],
       "kind": "Policy",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-dario-amodei-we-must-pace-the-frontier-part-1"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-dario-amodei-we-must-pace-the-frontier-part-1"
     },
     {
       "id": "research-mcp-continues-to-evolve",
@@ -6589,7 +6589,7 @@
       ],
       "kind": "Research",
       "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-mcp-continues-to-evolve"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-mcp-continues-to-evolve"
     },
     {
       "id": "research-america-s-ai-action-plan",
@@ -6602,7 +6602,7 @@
       ],
       "kind": "Policy",
       "url": "https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-america-s-ai-action-plan"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-america-s-ai-action-plan"
     },
     {
       "id": "research-workflows-or-agents",
@@ -6615,7 +6615,7 @@
       ],
       "kind": "Research",
       "url": "https://www.anthropic.com/research/building-effective-agents",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-workflows-or-agents"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-workflows-or-agents"
     },
     {
       "id": "research-the-transformer-paper",
@@ -6628,103 +6628,103 @@
       ],
       "kind": "Research",
       "url": "https://arxiv.org/abs/1706.03762",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#research-the-transformer-paper"
+      "site_url": "https://virajparikh.github.io/ai-atlas/research/#research-the-transformer-paper"
     },
     {
       "id": "site-intro",
       "title": "Welcome to AI Atlas",
-      "summary": "00 / Introduction Welcome to AI Atlas Understanding the Technology, Economics, and Future of Artificial Intelligence Artificial intelligence is fundamentally reshaping how we work, build companies, allocate capital, and interact with technology. Yet understanding AI requires more than following headlines, product announcements, or the latest model releases. AI Atlas is a living research and educational platform designed to explain the AI revolution from the ground up — its history, underlying technology, infrastructure, economics, competitive dynamics, regulatory landscape, and future possibilities. Part encyclopedia, part technical textbook, and part strategic intelligence platform, AI Atlas bridges the gap between technical understanding and real-world business implications. Our exploration spans 01 / Foundations AI Fundamentals The evolution of artificial intelligence, large language models, transformers, reasoning, training, and inference. 02 / Infrastructure Infrastructure & Compute GPUs, semiconductors, data centers, networking, cloud computing, and Kubernetes. 03 / Agents Agentic AI Autonomous agents, harnesses, orchestration, memory, tools, MCP, and evaluations. 04 / Industry Companies & Competition The organizations, entrepreneurs, researchers, and investors shaping the AI ecosystem. 05 / Governance Politics & Regulation Government policy, legislation, AI safety, national security, and geopolitical competition. 06 / Business Economics & Commercialization Business models, unit economics, enterprise adoption, productivity, investment opportunities, and value creation. 07 / Intelligence Research & Perspectives Academic papers (see the Papers Library ), industry publications, influential podcasts, and competing viewpoints. 08 / Frontier The Future of AI Emerging architectures, artificial general intelligence, and the potential transformation of industries and society. AI Atlas is designed to be accessible without sacrificing technical depth. Written explanations are complemented by illustrations, interactive diagrams, animations, historical timelines, and economic models. Unlike a traditional publication, AI Atlas is a continuously evolving body of knowledge. New developments are incorporated regularly, while historical context is preserved and connections between technologies, companies, and ideas are strengthened over time. Our mission Understand not simply what is happening in AI, but… How it works. How it evolved. Why it matters. Who captures the economic value. Where it is heading. How businesses, operators, and investors can prepare for and participate in its transformation. AI Atlas is a journey through the intelligence revolution — from first principles to the frontier.",
+      "summary": "About this project Welcome to AI Atlas Understanding the Technology, Economics, and Future of Artificial Intelligence Artificial intelligence is fundamentally reshaping how we work, build companies, allocate capital, and interact with technology. Yet understanding AI requires more than following headlines, product announcements, or the latest model releases. AI Atlas is a living research and educational platform designed to explain the AI revolution from the ground up — its history, underlying technology, infrastructure, economics, competitive dynamics, regulatory landscape, and future possibilities. Part encyclopedia, part technical textbook, and part strategic intelligence platform, AI Atlas bridges the gap between technical understanding and real-world business implications. Our exploration spans 01 / Foundations AI Fundamentals The evolution of artificial intelligence, large language models, transformers, reasoning, training, and inference. 02 / Infrastructure Infrastructure & Compute GPUs, semiconductors, data centers, networking, cloud computing, and Kubernetes. 03 / Agents Agentic AI Autonomous agents, harnesses, orchestration, memory, tools, MCP, and evaluations. 04 / Industry Companies & Competition The organizations, entrepreneurs, researchers, and investors shaping the AI ecosystem. 05 / Governance Politics & Regulation Government policy, legislation, AI safety, national security, and geopolitical competition. 06 / Business Economics & Commercialization Business models, unit economics, enterprise adoption, productivity, investment opportunities, and value creation. 07 / Intelligence Research & Perspectives Academic papers (see the Papers Library ), industry publications, influential podcasts, and competing viewpoints. 08 / Frontier The Future of AI Emerging architectures, artificial general intelligence, and the potential transformation of industries and society. AI Atlas is designed to be accessible without sacrificing technical depth. Written explanations are complemented by illustrations, interactive diagrams, animations, historical timelines, and economic models. Unlike a traditional publication, AI Atlas is a continuously evolving body of knowledge. New developments are incorporated regularly, while historical context is preserved and connections between technologies, companies, and ideas are strengthened over time. Our mission Understand not simply what is happening in AI, but… How it works. How it evolved. Why it matters. Who captures the economic value. Where it is heading. How businesses, operators, and investors can prepare for and participate in its transformation. AI Atlas is a journey through the intelligence revolution — from first principles to the frontier.",
       "tags": [
         "intro",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#intro",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#intro"
+      "url": "https://virajparikh.github.io/ai-atlas/about/#intro",
+      "site_url": "https://virajparikh.github.io/ai-atlas/about/#intro"
+    },
+    {
+      "id": "site-roadmap",
+      "title": "Editorial roadmap",
+      "summary": "What comes next Editorial roadmap Next editions can add a model comparison tracker, GPU and data center economics, agent case studies, legislation status, curated podcast episode notes and deeper explanations of attention, reinforcement learning, inference and distributed systems. Edition 01.1 was published on December 12, 2026, and the site has grown since. See what changed .",
+      "tags": [
+        "roadmap",
+        "Topic"
+      ],
+      "kind": "Topic",
+      "url": "https://virajparikh.github.io/ai-atlas/about/#roadmap",
+      "site_url": "https://virajparikh.github.io/ai-atlas/about/#roadmap"
     },
     {
       "id": "site-history",
       "title": "From prediction to action",
-      "summary": "02 / Origins From prediction to action AI agents did not emerge overnight. They sit on decades of progress in optimization, neural networks, hardware and software interfaces. 1956 AI as a field The Dartmouth workshop helps establish artificial intelligence as a research discipline. 2012 Deep learning AlexNet demonstrates the power of GPUs and neural networks for image recognition. 2017 Transformer Attention-based architecture enables highly parallel training. Paper 2020–23 Generative era Large language models become useful across broad tasks; chat interfaces expand adoption. GPT-4 report 2024–26 Agentic systems Reasoning, tool calls, computer environments and evals extend models into workflows. Agent guide Read the full story in the Papers Library →",
+      "summary": "Chapter 1 / Origins From prediction to action AI agents did not emerge overnight. They sit on decades of progress in optimization, neural networks, hardware and software interfaces. 1956 AI as a field The Dartmouth workshop helps establish artificial intelligence as a research discipline. 2012 Deep learning AlexNet demonstrates the power of GPUs and neural networks for image recognition. 2017 Transformer Attention-based architecture enables highly parallel training. Paper 2020–23 Generative era Large language models become useful across broad tasks; chat interfaces expand adoption. GPT-4 report 2024–26 Agentic systems Reasoning, tool calls, computer environments and evals extend models into workflows. Agent guide Read the full story in the Papers Library →",
       "tags": [
         "history",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#history",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#history"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#history",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#history"
     },
     {
       "id": "site-models",
       "title": "What happens inside an LLM?",
-      "summary": "03 / Model mechanics What happens inside an LLM? A typical decoder-only transformer learns a probability distribution over possible next tokens. It repeatedly applies that distribution to produce a response. The model does not look up every answer in a database. Interactive illustration · from text to prediction Select a stage to explore the mechanics, or run the sequence. ▶ Run sequence Pretraining Learn the patterns Predict tokens over large corpora, compare predictions with targets and update billions of weights through backpropagation. This builds broad capabilities. loss = −log P(next token) Post-training Shape behavior Supervised examples, preference learning and reinforcement learning can improve instruction following, tool use, reasoning and safety. Fine-tuning changes weights; retrieval does not. Inference Use the trained model Prefill processes the prompt; decoding generates output token by token. A KV cache avoids recomputing much prior attention work. Longer reasoning may consume more time and compute. Technical deep dive: attention, embeddings and context Each token is mapped to a vector. Attention computes how strongly a query relates to keys and combines the corresponding values. A simplified expression is softmax(QKᵀ/√dₖ)V. Multiple attention heads and feed-forward layers transform the representation. Causal masking prevents a decoder from seeing future tokens. A context window is temporary input capacity, not persistent memory. Read the original transformer paper. RAG vs fine-tuning vs prompting Prompting changes instructions for a run. Retrieval-augmented generation (RAG) selects relevant external information and places it in context; it is useful for fresh or private facts. Fine-tuning modifies weights to improve recurring patterns or behavior. Start with prompting and retrieval, and use measured failures to decide whether post-training is justified. Open weights vs proprietary models Open-weight models can offer deployment control and customization, subject to license terms. Proprietary APIs may simplify infrastructure and expose capabilities not available locally. Open weights do not automatically imply open training data or unrestricted commercial use. Compare cost per successful task, latency, privacy and operational burden rather than benchmark scores alone.",
+      "summary": "Chapter 2 / Language models What happens inside an LLM? A typical decoder-only transformer learns a probability distribution over possible next tokens. It repeatedly applies that distribution to produce a response. The model does not look up every answer in a database. Interactive illustration · from text to prediction Select a stage to explore the mechanics, or run the sequence. ▶ Run sequence Pretraining Learn the patterns Predict tokens over large corpora, compare predictions with targets and update billions of weights through backpropagation. This builds broad capabilities. loss = −log P(next token) Post-training Shape behavior Supervised examples, preference learning and reinforcement learning can improve instruction following, tool use, reasoning and safety. Fine-tuning changes weights; retrieval does not. Inference Use the trained model Prefill processes the prompt; decoding generates output token by token. A KV cache avoids recomputing much prior attention work. Longer reasoning may consume more time and compute. Technical deep dive: attention, embeddings and context Each token is mapped to a vector. Attention computes how strongly a query relates to keys and combines the corresponding values. A simplified expression is softmax(QKᵀ/√dₖ)V. Multiple attention heads and feed-forward layers transform the representation. Causal masking prevents a decoder from seeing future tokens. A context window is temporary input capacity, not persistent memory. Read the original transformer paper. RAG vs fine-tuning vs prompting Prompting changes instructions for a run. Retrieval-augmented generation (RAG) selects relevant external information and places it in context; it is useful for fresh or private facts. Fine-tuning modifies weights to improve recurring patterns or behavior. Start with prompting and retrieval, and use measured failures to decide whether post-training is justified. Open weights vs proprietary models Open-weight models can offer deployment control and customization, subject to license terms. Proprietary APIs may simplify infrastructure and expose capabilities not available locally. Open weights do not automatically imply open training data or unrestricted commercial use. Compare cost per successful task, latency, privacy and operational burden rather than benchmark scores alone.",
       "tags": [
         "models",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#models",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#models"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#models",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#models"
     },
     {
       "id": "site-compute",
       "title": "Where intelligence runs",
-      "summary": "04 / Infrastructure Where intelligence runs Compute is not a single commodity. Training demands large coordinated clusters; inference has a different mix of latency, bandwidth, throughput, memory and utilization constraints. Application & orchestration Agent service, APIs, permissions, task queue, observability and evaluation. GitHub & CI/CD Repositories version code; Actions can run tests and deploy builds. GitHub is not itself a GPU scheduler. Docs Kubernetes Schedules containers across machines, maintains desired state and can allocate accelerator resources using device plugins. GPU scheduling Inference runtime Model server, batching, quantization, KV cache, tensor parallelism and request scheduling. Accelerators & networks GPUs/TPUs, high-bandwidth memory, interconnects and distributed communication. Physical data center Power generation, transformers, cooling, land, fiber and construction lead times. Training economics Key inputs: accelerator-hours, hardware utilization, networking, data and experimentation. More parameters or tokens can raise compute needs; architecture and efficiency change the relationship. Inference economics Key inputs: tokens per request, requests per second, cache hit rate, hardware occupancy and service-level targets. A low token price is not necessarily a low cost per completed task.",
+      "summary": "Chapter 3 / Infrastructure Where intelligence runs Compute is not a single commodity. Training demands large coordinated clusters; inference has a different mix of latency, bandwidth, throughput, memory and utilization constraints. Application & orchestration Agent service, APIs, permissions, task queue, observability and evaluation. GitHub & CI/CD Repositories version code; Actions can run tests and deploy builds. GitHub is not itself a GPU scheduler. Docs Kubernetes Schedules containers across machines, maintains desired state and can allocate accelerator resources using device plugins. GPU scheduling Inference runtime Model server, batching, quantization, KV cache, tensor parallelism and request scheduling. Accelerators & networks GPUs/TPUs, high-bandwidth memory, interconnects and distributed communication. Physical data center Power generation, transformers, cooling, land, fiber and construction lead times. Training economics Key inputs: accelerator-hours, hardware utilization, networking, data and experimentation. More parameters or tokens can raise compute needs; architecture and efficiency change the relationship. Inference economics Key inputs: tokens per request, requests per second, cache hit rate, hardware occupancy and service-level targets. A low token price is not necessarily a low cost per completed task.",
       "tags": [
         "compute",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#compute",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#compute"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#compute",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#compute"
     },
     {
       "id": "site-agents",
       "title": "When an LLM becomes an agent",
-      "summary": "05 / Agent engineering When an LLM becomes an agent An agent is a system that uses a model to choose actions, interact with an environment and iterate toward an objective. A workflow instead uses a predetermined path; many products combine both. Interactive illustration · a finance research agent Example: prepare a variance analysis. The agent reads data, checks evidence and proposes a narrative; a person approves external publication. ▶ Run agent loop Model & harness Decision engine The harness supplies instructions, tools, state, limits and error handling. OpenAI Agents SDK and Anthropic agent tooling are examples; choose the smallest architecture that works. OpenAI SDK · Anthropic patterns Integration Tools & MCP APIs expose functions and data. Model Context Protocol standardizes how compatible apps connect to tools and context. Authentication, authorization and approvals still need enforcement. MCP documentation Reliability Evals & guardrails Evaluate outcomes, tool choices, groundedness, permissions, latency and cost. Record traces and replay representative tasks. Block irreversible actions until approved. Agent evals How to build a commercially viable agent Pick a narrow high-frequency task with clear success criteria. Map the human process, connect read-only systems first, assemble an evaluation set, measure the baseline and agent outcomes, then introduce human-reviewed writes. Charge for a defined service or outcome; monitor gross margin, errors and customer retention. Avoid promising autonomy before reliability is measured. GitHub starter architecture Use a repository with an agent service, typed tool definitions, tests/evals, deployment config and docs. GitHub Actions runs tests on pull requests; secrets belong in a secret manager, never in commits. Begin with a simple hosted API and worker; adopt Kubernetes when scale, isolation or scheduling justify it.",
+      "summary": "Chapter 4 / Agents When an LLM becomes an agent An agent is a system that uses a model to choose actions, interact with an environment and iterate toward an objective. A workflow instead uses a predetermined path; many products combine both. Interactive illustration · a finance research agent Example: prepare a variance analysis. The agent reads data, checks evidence and proposes a narrative; a person approves external publication. ▶ Run agent loop Model & harness Decision engine The harness supplies instructions, tools, state, limits and error handling. OpenAI Agents SDK and Anthropic agent tooling are examples; choose the smallest architecture that works. OpenAI SDK · Anthropic patterns Integration Tools & MCP APIs expose functions and data. Model Context Protocol standardizes how compatible apps connect to tools and context. Authentication, authorization and approvals still need enforcement. MCP documentation Reliability Evals & guardrails Evaluate outcomes, tool choices, groundedness, permissions, latency and cost. Record traces and replay representative tasks. Block irreversible actions until approved. Agent evals How to build a commercially viable agent Pick a narrow high-frequency task with clear success criteria. Map the human process, connect read-only systems first, assemble an evaluation set, measure the baseline and agent outcomes, then introduce human-reviewed writes. Charge for a defined service or outcome; monitor gross margin, errors and customer retention. Avoid promising autonomy before reliability is measured. GitHub starter architecture Use a repository with an agent service, typed tool definitions, tests/evals, deployment config and docs. GitHub Actions runs tests on pull requests; secrets belong in a secret manager, never in commits. Begin with a simple hosted API and worker; adopt Kubernetes when scale, isolation or scheduling justify it.",
       "tags": [
         "agents",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#agents",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#agents"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#agents",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#agents"
     },
     {
       "id": "site-economics",
       "title": "The unit economics of agents",
-      "summary": "06 / Operator's lens The unit economics of agents Sell reliable business outcomes, not tokens. Explore a hypothetical service where revenue is earned only on successful tasks. All prices are illustrative assumptions, not provider quotes. Adjust the assumptions Monthly attempted tasks Success rate (%) Price / successful task ($) Model cost / attempt ($) Other variable cost / attempt ($) Monthly direct fixed cost ($) Manual minutes saved / success Loaded labor / hour ($) Monthly results Revenue Gross profit Gross margin Cost / success Customer time value* Break-even attempts Revenue Direct costs *Theoretical labor capacity value, not necessarily realized cash savings. Excludes sales, R&D, taxes and other overhead. Cost includes all attempts, even failures. Where to start selling Finance reporting, reconciliation exception triage, contract extraction and support resolution are candidates when inputs are accessible and correctness is testable. Keep payments, journal posting and external commitments gated by approval. Measure value, not activity Track completion rate, review time, rework, cost per successful task, realized labor capacity, cycle time, customer adoption and security incidents. Run a pilot against the manual baseline.",
+      "summary": "Chapter 5 / Economics The unit economics of agents Sell reliable business outcomes, not tokens. Explore a hypothetical service where revenue is earned only on successful tasks. All prices are illustrative assumptions, not provider quotes. Adjust the assumptions Monthly attempted tasks Success rate (%) Price / successful task ($) Model cost / attempt ($) Other variable cost / attempt ($) Monthly direct fixed cost ($) Manual minutes saved / success Loaded labor / hour ($) Monthly results Revenue Gross profit Gross margin Cost / success Customer time value* Break-even attempts Revenue Direct costs *Theoretical labor capacity value, not necessarily realized cash savings. Excludes sales, R&D, taxes and other overhead. Cost includes all attempts, even failures. Where to start selling Finance reporting, reconciliation exception triage, contract extraction and support resolution are candidates when inputs are accessible and correctness is testable. Keep payments, journal posting and external commitments gated by approval. Measure value, not activity Track completion rate, review time, rework, cost per successful task, realized labor capacity, cycle time, customer adoption and security incidents. Run a pilot against the manual baseline.",
       "tags": [
         "economics",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#economics",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#economics"
-    },
-    {
-      "id": "site-policy",
-      "title": "Who gets to set the rules?",
-      "summary": "07 / Governance Who gets to set the rules? The AI debate is not a simple choice between innovation and safety. It involves national security, market competition, liability, energy, labor and the risks of advanced capabilities. Browse the AI policy library : laws, proposals and court cases, each with its status and source. Or ask a policy question . Dario Amodei · Anthropic Frontier safety & oversight Amodei testified before the Senate Judiciary subcommittee on July 25, 2023. In late 2026 he renewed calls for legislation addressing self-improving AI and catastrophic risks. On December 6, he argued against a unilateral US pause without China participating. 2023 Senate hearing · December 2026 reporting · Part 1: September framework · Part 2: November legislative proposals David Sacks · Policy adviser Competition & deployment Sacks helped present the July 2025 AI Action Plan as the administration's AI and crypto adviser. In December 2026, he criticized stricter frontier safety proposals on the grounds that regulation could disadvantage startups and favor incumbents. White House plan · December 2026 remarks The central policy question: how do we reduce material risks without entrenching the largest firms or sacrificing competition? Congress Hearings gather evidence; bills propose legislation; enacted statutes create legal duties. Do not confuse testimony or an introduced bill with law. May 2025 competition hearing Executive branch The 2025 action plan prioritized innovation, infrastructure and international leadership. An action plan is a policy roadmap, not itself a statute. What to monitor Frontier model thresholds, evaluations, whistleblower protections, liability, chip export controls, state versus federal authority and implementation dates. Verify enacted text separately from proposals.",
-      "tags": [
-        "policy",
-        "Topic"
-      ],
-      "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#policy",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#policy"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#economics",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#economics"
     },
     {
       "id": "site-listen",
       "title": "Build your research diet",
-      "summary": "08 / Listening room Build your research diet A curated listening list organized around what each show helps explain, rather than a ranking. DP Dwarkesh Podcast Frontier research, scaling, long-run implications and technical interviews. LS Latent Space AI engineering, open models, inference, tooling and agent development. BG BG2Pod Bill Gurley and Brad Gerstner on markets, business models and infrastructure. AI All-In David Sacks and cohosts on technology, markets and politics. Distinguish commentary from primary evidence. NP No Priors AI founders, research and startup strategy. 20 20VC / a16z Venture economics, competitive dynamics and enterprise adoption.",
+      "summary": "Chapter 6 / Podcasts Build your research diet A curated listening list organized around what each show helps explain, rather than a ranking. DP Dwarkesh Podcast Frontier research, scaling, long-run implications and technical interviews. LS Latent Space AI engineering, open models, inference, tooling and agent development. BG BG2Pod Bill Gurley and Brad Gerstner on markets, business models and infrastructure. AI All-In David Sacks and cohosts on technology, markets and politics. Distinguish commentary from primary evidence. NP No Priors AI founders, research and startup strategy. 20 20VC / a16z Venture economics, competitive dynamics and enterprise adoption.",
       "tags": [
         "listen",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#listen",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#listen",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "podcast-dwarkesh-podcast",
@@ -6735,7 +6735,7 @@
         "podcast"
       ],
       "url": "https://www.dwarkesh.com/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "podcast-latent-space",
@@ -6746,7 +6746,7 @@
         "podcast"
       ],
       "url": "https://www.latent.space/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "podcast-bg2pod",
@@ -6757,7 +6757,7 @@
         "podcast"
       ],
       "url": "https://www.bg2pod.com/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "podcast-all-in",
@@ -6768,7 +6768,7 @@
         "podcast"
       ],
       "url": "https://www.allin.com/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "podcast-no-priors",
@@ -6779,7 +6779,7 @@
         "podcast"
       ],
       "url": "https://www.no-priors.com/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "podcast-20vc-a16z",
@@ -6790,24 +6790,48 @@
         "podcast"
       ],
       "url": "https://www.thetwentyminutevc.com/",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#listen"
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#listen"
     },
     {
       "id": "site-future",
       "title": "Where this could go",
-      "summary": "09 / Scenarios, not forecasts Where this could go Scenario A Agents become a utility Model performance and tool interoperability improve while execution cost falls. Differentiation moves toward workflow ownership, proprietary context and distribution. Watch: cost per success, retention, integration standards. Scenario B Compute remains scarce Rapid demand growth offsets hardware and algorithmic efficiency. Energy, memory bandwidth and capital access shape industry structure. Watch: utilization, power delivery, pricing and capex productivity. Scenario C Autonomy hits constraints Reliability, security, regulatory requirements or organizational friction slow fully autonomous deployments. Human-agent teams dominate critical work. Watch: independent evals, incident rates, review time. Editorial roadmap Next editions can add a model comparison tracker, GPU and data center economics, agent case studies, legislation status, curated podcast episode notes and deeper explanations of attention, reinforcement learning, inference and distributed systems. Glossary: terms to master Token: unit of text encoding. Embedding: numeric vector representation. Parameter: learned model weight. FLOP: floating-point operation. HBM: high-bandwidth memory. Quantization: reducing numeric precision to save resources. MoE: mixture of experts, selectively activating subsets of a model. Runtime: software environment that executes code. Container: packaged application environment. Eval: defined test of system performance. Trace: record of a system's execution steps. Harness: surrounding software that manages an agent's execution.",
+      "summary": "Closing chapter / Scenarios, not forecasts Where this could go Scenario A Agents become a utility Model performance and tool interoperability improve while execution cost falls. Differentiation moves toward workflow ownership, proprietary context and distribution. Watch: cost per success, retention, integration standards. Scenario B Compute remains scarce Rapid demand growth offsets hardware and algorithmic efficiency. Energy, memory bandwidth and capital access shape industry structure. Watch: utilization, power delivery, pricing and capex productivity. Scenario C Autonomy hits constraints Reliability, security, regulatory requirements or organizational friction slow fully autonomous deployments. Human-agent teams dominate critical work. Watch: independent evals, incident rates, review time. Which of these happens depends partly on the rules. See what is law and what is proposed , or look up a term in the glossary .",
       "tags": [
         "future",
         "Topic"
       ],
       "kind": "Topic",
-      "url": "https://virajparikh.github.io/ai-atlas/#future",
-      "site_url": "https://virajparikh.github.io/ai-atlas/#future"
+      "url": "https://virajparikh.github.io/ai-atlas/learn/#future",
+      "site_url": "https://virajparikh.github.io/ai-atlas/learn/#future"
+    },
+    {
+      "id": "site-policy",
+      "title": "Who gets to set the rules?",
+      "summary": "Start here Who gets to set the rules? The AI debate is not a simple choice between innovation and safety. It involves national security, market competition, liability, energy, labor and the risks of advanced capabilities. Dario Amodei · Anthropic Frontier safety & oversight Amodei testified before the Senate Judiciary subcommittee on July 25, 2023. In late 2026 he renewed calls for legislation addressing self-improving AI and catastrophic risks. On December 6, he argued against a unilateral US pause without China participating. 2023 Senate hearing · December 2026 reporting · Part 1: September framework · Part 2: November legislative proposals David Sacks · Policy adviser Competition & deployment Sacks helped present the July 2025 AI Action Plan as the administration's AI and crypto adviser. In December 2026, he criticized stricter frontier safety proposals on the grounds that regulation could disadvantage startups and favor incumbents. White House plan · December 2026 remarks The central policy question: how do we reduce material risks without entrenching the largest firms or sacrificing competition? Congress Hearings gather evidence; bills propose legislation; enacted statutes create legal duties. Do not confuse testimony or an introduced bill with law. May 2025 competition hearing Executive branch The 2025 action plan prioritized innovation, infrastructure and international leadership. An action plan is a policy roadmap, not itself a statute. What to monitor Frontier model thresholds, evaluations, whistleblower protections, liability, chip export controls, state versus federal authority and implementation dates. Verify enacted text separately from proposals.",
+      "tags": [
+        "policy",
+        "Topic"
+      ],
+      "kind": "Topic",
+      "url": "https://virajparikh.github.io/ai-atlas/policy/#policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#policy"
+    },
+    {
+      "id": "site-studio",
+      "title": "Policy design studio",
+      "summary": "Try it Policy design studio Choose a hypothetical oversight instrument and inspect its mechanisms and open questions. No policy is automatically scored or ranked. Instrument Disclosure and audit Risk-tiered licensing Post-deployment liability Public procurement standards Seminar assignment: Write a 250-word policy memo identifying the problem, legal authority, measurable outcome, implementation cost, distributional effects, alternative mechanism and strongest objection.",
+      "tags": [
+        "studio",
+        "Topic"
+      ],
+      "kind": "Topic",
+      "url": "https://virajparikh.github.io/ai-atlas/policy/#studio",
+      "site_url": "https://virajparikh.github.io/ai-atlas/policy/#studio"
     },
     {
       "id": "academy-tracks",
       "title": "Ten interconnected fields",
-      "summary": "01 · Choose your path Ten interconnected fields These are learning pathways and exercises, not ten completed graduate courses. Start with a primer, then tackle a case and use the paper library to investigate evidence. Find a subject Track 01 Engineering & technology How does a model turn data into useful predictions? Explore learning outcomes Explain training versus inference, attention, context and evaluation; trace failure through a model and harness. Practice: Compare two evaluation designs: test accuracy versus successful task completion. Read existing Atlas primer → Mark track explored Track 02 Economics & finance Who captures the value of intelligence? Explore learning outcomes Calculate marginal cost, productivity, adoption and distributional effects; distinguish private returns from social welfare. Practice: Use the deployment lab below to stress-test an AI business case. Read existing Atlas primer → Mark track explored Track 03 Government & public policy What should institutions regulate, and how? Explore learning outcomes Distinguish legal authority, implementation capacity, rights, auditability and enforcement. Practice: Use the policy lab below to construct a memo with competing arguments. Read existing Atlas primer → Mark track explored Track 04 Geopolitics & security How do supply chains and strategic competition shape AI? Explore learning outcomes Map chip supply, infrastructure dependencies, export rules and national security risks. Practice: Trace a disruption through firms, citizens and governments. Read existing Atlas primer → Mark track explored Track 05 Society & ethics Who gains agency, and who bears the risks? Explore learning outcomes Analyze privacy, fairness, consent, accountability and unequal access. Practice: Design an appeal process for a consequential automated decision. Read existing Atlas primer → Mark track explored Track 06 Healthcare & life sciences How can AI improve care without shifting harm? Explore learning outcomes Distinguish research evidence, deployment validation, consent and oversight. Practice: Design a trial for an AI decision support tool with patient safety endpoints. Read existing Atlas primer → Mark track explored Track 07 Education & human development What is learning when answers are abundant? Explore learning outcomes Compare tutoring, assessment validity, access and skill development. Practice: Design an assessment that measures reasoning rather than answer retrieval. Read existing Atlas primer → Mark track explored Track 08 Energy & environment What physical resources make AI possible? Explore learning outcomes Connect capacity, cooling, utilization, electricity and local externalities. Practice: Compare a data center's benefits and costs across stakeholder groups. Read existing Atlas primer → Mark track explored Track 09 Business & organization How do firms redesign work around agents? Explore learning outcomes Map workflows, controls, human review, total cost and accountability. Practice: Design an eval suite and escalation path for an invoice-processing agent. Read existing Atlas primer → Mark track explored Track 10 Frontier intelligence Which futures are plausible, and how would we know? Explore learning outcomes Separate capabilities, deployment, adoption and impact; construct falsifiable scenarios. Practice: Name a leading indicator and a disconfirming observation for each scenario. Read existing Atlas primer → Mark track explored",
+      "summary": "01 · Choose your path Ten interconnected fields These are learning pathways and exercises, not ten completed graduate courses. Start with a primer, then tackle a case and use the paper library to investigate evidence. Find a subject Track 01 Engineering & technology How does a model turn data into useful predictions? Explore learning outcomes Explain training versus inference, attention, context and evaluation; trace failure through a model and harness. Practice: Compare two evaluation designs: test accuracy versus successful task completion. Read existing Atlas primer → Mark track explored Track 02 Economics & finance Who captures the value of intelligence? Explore learning outcomes Calculate marginal cost, productivity, adoption and distributional effects; distinguish private returns from social welfare. Practice: Use the deployment lab below to stress-test an AI business case. Read existing Atlas primer → Mark track explored Track 03 Government & public policy What should institutions regulate, and how? Explore learning outcomes Distinguish legal authority, implementation capacity, rights, auditability and enforcement. Practice: Use the policy design studio to construct a memo with competing arguments. Read existing Atlas primer → Mark track explored Track 04 Geopolitics & security How do supply chains and strategic competition shape AI? Explore learning outcomes Map chip supply, infrastructure dependencies, export rules and national security risks. Practice: Trace a disruption through firms, citizens and governments. Read existing Atlas primer → Mark track explored Track 05 Society & ethics Who gains agency, and who bears the risks? Explore learning outcomes Analyze privacy, fairness, consent, accountability and unequal access. Practice: Design an appeal process for a consequential automated decision. Read existing Atlas primer → Mark track explored Track 06 Healthcare & life sciences How can AI improve care without shifting harm? Explore learning outcomes Distinguish research evidence, deployment validation, consent and oversight. Practice: Design a trial for an AI decision support tool with patient safety endpoints. Read existing Atlas primer → Mark track explored Track 07 Education & human development What is learning when answers are abundant? Explore learning outcomes Compare tutoring, assessment validity, access and skill development. Practice: Design an assessment that measures reasoning rather than answer retrieval. Read existing Atlas primer → Mark track explored Track 08 Energy & environment What physical resources make AI possible? Explore learning outcomes Connect capacity, cooling, utilization, electricity and local externalities. Practice: Compare a data center's benefits and costs across stakeholder groups. Read existing Atlas primer → Mark track explored Track 09 Business & organization How do firms redesign work around agents? Explore learning outcomes Map workflows, controls, human review, total cost and accountability. Practice: Design an eval suite and escalation path for an invoice-processing agent. Read existing Atlas primer → Mark track explored Track 10 Frontier intelligence Which futures are plausible, and how would we know? Explore learning outcomes Separate capabilities, deployment, adoption and impact; construct falsifiable scenarios. Practice: Name a leading indicator and a disconfirming observation for each scenario. Read existing Atlas primer → Mark track explored",
       "tags": [
         "tracks",
         "Lesson"
@@ -6825,8 +6849,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-engineering-technology",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-engineering-technology"
     },
     {
       "id": "track-economics-finance",
@@ -6837,20 +6861,20 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-economics-finance",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-economics-finance"
     },
     {
       "id": "track-government-public-policy",
       "title": "Government & public policy",
-      "summary": "Track 03 Government & public policy What should institutions regulate, and how? Explore learning outcomes Distinguish legal authority, implementation capacity, rights, auditability and enforcement. Practice: Use the policy lab below to construct a memo with competing arguments. Read existing Atlas primer → Mark track explored",
+      "summary": "Track 03 Government & public policy What should institutions regulate, and how? Explore learning outcomes Distinguish legal authority, implementation capacity, rights, auditability and enforcement. Practice: Use the policy design studio to construct a memo with competing arguments. Read existing Atlas primer → Mark track explored",
       "kind": "Lesson",
       "tags": [
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-government-public-policy",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-government-public-policy"
     },
     {
       "id": "track-geopolitics-security",
@@ -6861,8 +6885,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-geopolitics-security",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-geopolitics-security"
     },
     {
       "id": "track-society-ethics",
@@ -6873,8 +6897,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-society-ethics",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-society-ethics"
     },
     {
       "id": "track-healthcare-life-sciences",
@@ -6885,8 +6909,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-healthcare-life-sciences",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-healthcare-life-sciences"
     },
     {
       "id": "track-education-human-development",
@@ -6897,8 +6921,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-education-human-development",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-education-human-development"
     },
     {
       "id": "track-energy-environment",
@@ -6909,8 +6933,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-energy-environment",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-energy-environment"
     },
     {
       "id": "track-business-organization",
@@ -6921,8 +6945,8 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-business-organization",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-business-organization"
     },
     {
       "id": "track-frontier-intelligence",
@@ -6933,13 +6957,13 @@
         "academy",
         "curriculum"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#tracks",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#tracks"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#track-frontier-intelligence",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#track-frontier-intelligence"
     },
     {
       "id": "academy-lab",
       "title": "Deployment laboratory",
-      "summary": "02 · Learn by doing Deployment laboratory Hypothetical inputs only; this is a teaching model, not a forecast. Consider a public benefits office or a finance team evaluating an AI assistant. Every attempted task costs money; unsuccessful tasks need human fallback. Successful tasks still need review. Monthly tasks Human-only cost per task ($) AI attempt cost ($) Success rate (%) 80% Review cost on success ($) Monthly fixed cost ($) What changes? Human-only cost AI + review + fallback Monthly net savings Cost per completed task Graduate-level extension Expected cost = N × [a + p × r + (1−p) × h] + F. Assumes fallback succeeds and all tasks incur an AI attempt. Add false-positive harms, correlated outages, escalation delays, risk-adjusted capital and displaced labor effects before using it for decisions. Policy design studio Choose a hypothetical oversight instrument and inspect its mechanisms and open questions. No policy is automatically scored or ranked. Instrument Disclosure and audit Risk-tiered licensing Post-deployment liability Public procurement standards Seminar assignment: Write a 250-word policy memo identifying the problem, legal authority, measurable outcome, implementation cost, distributional effects, alternative mechanism and strongest objection.",
+      "summary": "02 · Learn by doing Deployment laboratory Hypothetical inputs only; this is a teaching model, not a forecast. Consider a public benefits office or a finance team evaluating an AI assistant. Every attempted task costs money; unsuccessful tasks need human fallback. Successful tasks still need review. Monthly tasks Human-only cost per task ($) AI attempt cost ($) Success rate (%) 80% Review cost on success ($) Monthly fixed cost ($) What changes? Human-only cost AI + review + fallback Monthly net savings Cost per completed task Graduate-level extension Expected cost = N × [a + p × r + (1−p) × h] + F. Assumes fallback succeeds and all tasks incur an AI attempt. Add false-positive harms, correlated outages, escalation delays, risk-adjusted capital and displaced labor effects before using it for decisions. Prefer rules to costs? Try the policy design studio .",
       "tags": [
         "lab",
         "Lesson"
@@ -7004,8 +7028,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-attention",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-attention"
     },
     {
       "id": "glossary-inference",
@@ -7015,8 +7039,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-inference",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-inference"
     },
     {
       "id": "glossary-post-training",
@@ -7026,8 +7050,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-post-training",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-post-training"
     },
     {
       "id": "glossary-agent-harness",
@@ -7037,8 +7061,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-agent-harness",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-agent-harness"
     },
     {
       "id": "glossary-eval",
@@ -7048,8 +7072,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-eval",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-eval"
     },
     {
       "id": "glossary-mcp",
@@ -7059,8 +7083,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-mcp",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-mcp"
     },
     {
       "id": "glossary-externality",
@@ -7070,8 +7094,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-externality",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-externality"
     },
     {
       "id": "glossary-marginal-cost",
@@ -7081,8 +7105,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-marginal-cost",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-marginal-cost"
     },
     {
       "id": "glossary-human-oversight",
@@ -7092,8 +7116,8 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-human-oversight",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-human-oversight"
     },
     {
       "id": "glossary-rag",
@@ -7103,13 +7127,123 @@
       "tags": [
         "glossary"
       ],
-      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary",
-      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary"
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-rag",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-rag"
+    },
+    {
+      "id": "glossary-token",
+      "title": "Token",
+      "summary": "A unit of text encoding. Related: embedding.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-token",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-token"
+    },
+    {
+      "id": "glossary-embedding",
+      "title": "Embedding",
+      "summary": "A numeric vector representation. Related: token.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-embedding",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-embedding"
+    },
+    {
+      "id": "glossary-parameter",
+      "title": "Parameter",
+      "summary": "A learned model weight. Related: post-training.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-parameter",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-parameter"
+    },
+    {
+      "id": "glossary-flop",
+      "title": "FLOP",
+      "summary": "A floating-point operation. Related: compute.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-flop",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-flop"
+    },
+    {
+      "id": "glossary-hbm",
+      "title": "HBM",
+      "summary": "High-bandwidth memory. Related: compute, inference.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-hbm",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-hbm"
+    },
+    {
+      "id": "glossary-quantization",
+      "title": "Quantization",
+      "summary": "Reducing numeric precision to save resources. Related: inference.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-quantization",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-quantization"
+    },
+    {
+      "id": "glossary-moe",
+      "title": "MoE",
+      "summary": "Mixture of experts: selectively activating subsets of a model. Related: parameter.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-moe",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-moe"
+    },
+    {
+      "id": "glossary-runtime",
+      "title": "Runtime",
+      "summary": "The software environment that executes code. Related: container.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-runtime",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-runtime"
+    },
+    {
+      "id": "glossary-container",
+      "title": "Container",
+      "summary": "A packaged application environment. Related: runtime.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-container",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-container"
+    },
+    {
+      "id": "glossary-trace",
+      "title": "Trace",
+      "summary": "A record of the execution steps of a system. Related: eval, agent harness.",
+      "kind": "Glossary",
+      "tags": [
+        "glossary"
+      ],
+      "url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-trace",
+      "site_url": "https://virajparikh.github.io/ai-atlas/academy/#glossary-trace"
     },
     {
       "id": "atlas-changelog",
       "title": "AI Atlas release history",
-      "summary": "AI Atlas — Release history AI ATLAS Academy Papers Ask Project history A living body of knowledge. Track how the course develops, what changed, and what remains to be validated. Academy and contributor governance Proposed December 14, 2026 · Publication occurs when this release is merged and deployed. New interdisciplinary course pathways, deployment and policy exercises, knowledge map, connected glossary, local learning progress, public-content export structure, and configurable assistant adapters. The existing 75-paper library and search experience are preserved. The conversational assistant remains optional and is not activated by this release. Initial website and research library December 12–14, 2026 · v1.1 and subsequent research-library changes. Initial educational website, foundational papers library, search/filter interface, and an optional research assistant backend. Detailed version history Every substantive change should be recorded in the repository changelog and reviewed through pull requests . AI Atlas · Independent research and education",
+      "summary": "AI Atlas — Release history AI ATLAS Learn AI AI Policy Research Project history A living body of knowledge. Track how the course develops, what changed, and what remains to be validated. A simpler site December 30, 2026 The site is now organized around two themes, learning AI and AI policy. The menu went from 14 links to three, the home page from ten sections to four, and a new contents page and A–Z index lists everything in one place. Nothing was removed, and old links lead to the new pages. Academy and contributor governance Proposed December 14, 2026 · Publication occurs when this release is merged and deployed. New interdisciplinary course pathways, deployment and policy exercises, knowledge map, connected glossary, local learning progress, public-content export structure, and configurable assistant adapters. The existing 75-paper library and search experience are preserved. The conversational assistant remains optional and is not activated by this release. Initial website and research library December 12–14, 2026 · v1.1 and subsequent research-library changes. Initial educational website, foundational papers library, search/filter interface, and an optional research assistant backend. Detailed version history Every substantive change should be recorded in the repository changelog and reviewed through pull requests . AI ATLAS Contents and A–Z index About Ask Atlas What changed Independent educational research, not legal or investment advice. Dated stories are snapshots, not live feeds. Links lead to original documents or attributed reporting.",
       "kind": "Topic",
       "tags": [
         "changelog",

@@ -218,9 +218,21 @@ async function load() {
   for (const k of [...new Set(records.map(kindOf))].sort()) { const o = el('option', null, k); o.value = k; $('kind').append(o); }
   // Old links: /search/?q=words opened keyword results, and ?mode=search asks for the keyword tab.
   const params = new URLSearchParams(location.search);
+  if (params.get('ask')) return openQuestion(params.get('ask').slice(0, 2000));
   if (params.get('q')) $('kw').value = params.get('q');
   renderSearch();
   if (params.get('q') || params.get('mode') === 'search') showTab('search');
+}
+
+// A question typed on the home page. Answer it with AI only if this visitor asked it there and has a saved passcode
+// (when one is needed). A bare link can fill in the question but cannot trigger a paid answer.
+function openQuestion(question) {
+  let asked = null;
+  try { asked = sessionStorage.getItem('atlas-asked'); sessionStorage.removeItem('atlas-asked'); } catch { /* storage is off */ }
+  $('q').value = question; $('kw').value = question;
+  renderSearch();
+  if (!aiMode || (needsPass && !localStorage.getItem(PASS_KEY))) return showTab('search');
+  if (asked === question) onAsk(question); else $('q').focus();
 }
 
 document.querySelectorAll('[data-tab]').forEach(b => { b.onclick = () => showTab(b.dataset.tab); });
