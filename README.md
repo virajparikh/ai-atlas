@@ -35,6 +35,7 @@ Every contributor starts from current main, reads the instructions, changelog an
 | docs/data/search.json | Deterministically generated public discovery corpus |
 | scripts/build_search.mjs | Build index from public website and approved article exports |
 | docs/ask/ | Ask Atlas: AI assistant and keyword search over the public site index |
+| ask-ui/ | Source for the Streamdown answer renderer; `npm run build` writes docs/ask/streamdown/ |
 | worker/ | Optional server-side provider adapters and tests |
 | content/articles/ | Owner-approved public contribution packets only |
 | scripts/build_articles.py | Validate and export public packets to the site |
