@@ -7,6 +7,8 @@ Contributor: Claude (Fable 5.2). Status: pending owner review. The owner asked t
 - Citations work as before: `[record-id]` and `[web-1]` become labeled links. Raw HTML in an answer is shown as text, images are not loaded, and only http(s) links are clickable.
 - The bundle is about 680 KB (220 KB compressed) and loads only when AI answers are on. If it fails to load, the earlier built-in renderer takes over.
 - Tested: desktop and phone browser checks against a simulated Worker stream, including the fallback and unsafe input; search and Worker tests. Not tested: a real model answer.
+## Headline and Ask Atlas wording — 2026-12-30
+Contributor: Claude (Opus 5.6). The owner supplied the new wording for the home page headline and the Ask Atlas introduction. The home page's browser title matches the new headline.
 
 ## A simpler site built around two themes, with a contents page — 2026-12-30
 Contributor: Claude (Opus 5.6). The owner asked for a streamlined home page oriented around AI education and public policy, approved the plan, and asked for a contents page or index first.
