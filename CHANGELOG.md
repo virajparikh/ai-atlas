@@ -1,5 +1,13 @@
 # AI Atlas changelog
 
+## Proposed: one Ask Atlas page — 2026-12-30
+Contributor: Claude (Fable 5.2). Status: pending owner review. The owner asked for the two chat pages to become one and for the Search button to become an AI icon.
+- `docs/ask/` is now Ask Atlas: one assistant over all 207 public records, with live web search for recent news, plus a Keyword search tab with a type filter. `docs/search/` redirects to it and carries a `?q=` search across. Its separate script and stylesheet are removed.
+- The Worker's `atlas` scope gains the policy rules (law versus proposal, neutrality, dates), live web search and today's date. To keep the cost per question down it sends a cached one-line catalogue of every record plus the full text of the 30 best matches and the five newest records; `ATLAS_CORPUS_CHAR_LIMIT` switches back to sending everything. The `policy` and papers scopes are unchanged.
+- The top-right Search button on every page is replaced by an AI sparkle icon that opens Ask Atlas. "Ask the papers" links now read "Ask Atlas".
+- Ask page display fixes: each entry links when a model cites several in one bracket, such as `[id-one, id-two]`, and `*italics*` show as italics.
+- Tested: Worker tests (47, including nine new ones for the combined assistant against the real index); search tests; the page in a browser at desktop and phone widths against a simulated Worker. Not tested: real model answers from the combined assistant, which need the Worker redeployed.
+
 ## Shorter, answer-first policy answers — 2026-12-29
 Contributor: Claude (Fable 5.2). The owner asked for shorter answers that lead with the conclusion after choosing Gemini Helium, whose test answers ran long and repeated citations.
 - Policy instructions now ask for about 250 words (350 for contested or multi-part questions), one citation per paragraph or bullet, and no verdict or invented middle ground on contested questions.

@@ -12,15 +12,19 @@ ACCESS_MODE = "private"                 # "private" (passcode) or "public"
 MODEL = "google/gemini-helium"   # any model id from openrouter.ai/models, e.g. "anthropic/claude-sonnet-5.6"
 EFFORT = "low"                          # low | medium | high
 MAX_TOKENS = "4000"
-POLICY_MAX_TOKENS = "8000"              # policy answers may include live search
-POLICY_WEB_SEARCH = "on"                # "on" or "off"; billed per search
+POLICY_MAX_TOKENS = "8000"              # Ask Atlas and policy answers may include live search
+POLICY_WEB_SEARCH = "on"                # live web search for Ask Atlas and policy answers: "on" or "off"; billed per search
 WEB_SEARCH_ENGINE = "exa"               # OpenRouter search engine; exa works with every model and honors the cap below
-WEB_SEARCH_MAX_USES = "3"               # most searches allowed for one policy question
+WEB_SEARCH_MAX_USES = "3"               # most searches allowed for one question
 LIBRARY_URL = "https://virajparikh.github.io/ai-atlas/data/papers.json"
 # policy.json and search.json are read from the same folder.
 ALLOWED_ORIGINS = "https://virajparikh.github.io"
 CORPUS_CHAR_LIMIT = "350000"            # whole library is sent (and cached) below this size
 TOP_K = "15"
+# The combined "Ask Atlas" assistant reads every public record. Above this size it gets a one-line catalogue of
+# all records plus the full text of the best matches, which costs much less per question than sending everything.
+ATLAS_CORPUS_CHAR_LIMIT = "120000"      # raise to 350000 to send the whole library with every question
+ATLAS_TOP_K = "30"                      # full records sent per question when the catalogue is used
 DAILY_QUESTION_CAP = "200"              # only enforced when the USAGE KV namespace is bound
 
 # Per-visitor throttle: 10 questions per minute per IP.
