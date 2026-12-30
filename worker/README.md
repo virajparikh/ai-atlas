@@ -1,4 +1,4 @@
-# Ask the papers · backend
+# Ask Atlas · backend
 
 The page at `docs/ask/` works on its own in **search mode** (free, no AI): it finds the most relevant papers in `docs/data/papers.json` and shows their summaries.
 
@@ -14,7 +14,11 @@ Model, effort, access mode and limits are settings in `wrangler.toml`, not code.
 
 ## Policy mode
 
-`ask/?mode=policy` sends `scope: "policy"`. The Worker then reads `policy.json` (next to `papers.json`), uses policy-specific instructions and adds today's date. It has the same passcode, rate limit and daily cap as paper mode.
+The Ask Atlas page (`docs/ask/`) sends `scope: "atlas"`. The Worker then reads `search.json`, the index of every public record (papers, policy records, lessons, glossary terms, research briefs and podcasts). It uses one set of instructions that covers both research and policy, including the rule that a proposal is never described as law, and it adds today's date. It has the same passcode, rate limit and daily cap as every other request.
+
+That index is too large to send cheaply with every question. Above `ATLAS_CORPUS_CHAR_LIMIT` the model gets a one-line catalogue of every record, which is cached, plus the full text of the `ATLAS_TOP_K` best matches and the five newest records. Raise the limit to send the whole library every time, at roughly three to four times the cost per question.
+
+`scope: "policy"` (policy records only, sent whole) and no scope (papers only) still work for older pages and tests.
 
 It can also search the live web, up to `WEB_SEARCH_MAX_USES` times per question (default 3). OpenRouter's Exa search cost $0.007 per search when checked on 2026-12-29, plus the tokens the results use. Set `POLICY_WEB_SEARCH = "off"` to disable it. Web sources are shown separately from library citations. If an answer links a page the search did not report, the page shows a warning when OpenRouter's response makes that detectable.
 

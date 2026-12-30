@@ -53,6 +53,9 @@ export function normalizePapers(data) {
       policy_angle: p.policy_angle || '',
       related_ids: [...new Set([...asList(p.related_ids), ...asList(p.also_see)])],
       ...(p.policy && typeof p.policy === 'object' ? { policy: p.policy } : {}),
+      // Only the site-wide index has these: what kind of record it is, and its page on AI Atlas.
+      ...(p.kind ? { kind: String(p.kind) } : {}),
+      ...(p.site_url ? { site_url: String(p.site_url) } : {}),
     });
   }
   return out;
@@ -67,6 +70,7 @@ export function shortAuthors(p) {
 export function paperToText(p) {
   if (p.policy) return policyToText(p);
   const lines = [`<paper id="${p.id}">`, `Title: ${p.title}`];
+  if (p.kind) lines.push(`Type: ${p.kind}`);
   if (p.authors.length) lines.push(`Authors: ${p.authors.join(', ')}`);
   if (p.year || p.venue) lines.push(`Published: ${[p.date || p.year, p.venue].filter(Boolean).join(' · ')}`);
   if (p.url) lines.push(`Link: ${p.url}`);
@@ -80,6 +84,12 @@ export function paperToText(p) {
   if (p.related_ids.length) lines.push(`Related papers: ${p.related_ids.join(', ')}`);
   lines.push('</paper>');
   return lines.join('\n');
+}
+
+// One line per record, so the model knows everything the library holds even when it reads only some records in full.
+export function catalogueLine(p) {
+  const facts = [p.kind || (p.policy ? 'Policy' : 'Paper'), p.policy ? policyStatus(p) : '', p.date || p.year || ''].filter(Boolean);
+  return `- [${p.id}] ${p.title} (${facts.join('; ')})`;
 }
 
 // A policy record leads with its legal status, so proposals are never mistaken for law.

@@ -1,6 +1,6 @@
 # AI policy library
 
-`library.json` holds the records behind `docs/policy/` and the policy mode of the Ask page.
+`library.json` holds the records behind `docs/policy/` and the policy answers on the Ask Atlas page.
 
 ## What earns an entry
 
