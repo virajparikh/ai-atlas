@@ -40,7 +40,7 @@ def latest(policy, research, articles, count=3):
     items += [{"date": r["date"], "theme": "Policy" if r["category"] == "Policy" else "Education", "title": r["title"],
                "text": r["body"], "status": "", "href": f"research/#{research_id(r['title'])}"}
               for r in research if re.match(r"\d{4}", r["date"])]
-    items += [{"date": a["event_date"], "theme": theme(a), "title": a["title"], "text": lead(a), "status": "Article",
+    items += [{"date": a["event_date"], "theme": theme(a), "title": a["title"], "text": lead(a), "status": "Briefing",
                "href": f"articles/{a['atlas_id']}/"} for a in articles if a["event_date"]]
     items.sort(key=lambda i: (i["date"], i["title"]), reverse=True)
     top = items[:count]
