@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## Research page heading — 2026-12-29
+Contributor: Claude (Opus 5.6). The owner supplied the new heading, "Research & Recent Developments", and a shorter, larger introduction.
+
 ## Articles section renamed Briefings — 2026-12-29
 Contributor: Claude (Opus 5.6). The owner asked for the Research page heading to read "Briefings". Labels on article pages, "What's new" and the A–Z index match, and the Contents page now lists the section. Addresses are unchanged.
 
