@@ -1,5 +1,15 @@
 # AI Atlas changelog
 
+## A simpler site built around two themes, with a contents page — 2026-12-30
+Contributor: Claude (Opus 5.6). The owner asked for a streamlined home page oriented around AI education and public policy, approved the plan, and asked for a contents page or index first.
+- New `docs/contents/`: a table of contents by theme and an A–Z index of topics, terms, people, laws and papers, generated from the site's data.
+- Menu cut from 14 links to Learn AI, AI Policy and Research, plus the Ask Atlas icon, the same on every page. Home page cut from ten sections to four.
+- Existing text moved, not rewritten: six chapters and the scenarios to `docs/learn/`, the policy explainer and the policy design studio to `docs/policy/`, the research desk to `docs/research/`, the introduction and editorial roadmap to `docs/about/`. The second glossary merged into the Academy glossary. Old home page links lead to the new places.
+- Research desk entries moved from `docs/index.html` to `docs/data/research.json`. The menu, footer and "What's new" are filled in by `scripts/build_site.py`; `scripts/build_all.sh` runs every build step.
+- A question asked on the home page opens Ask Atlas. It gets an AI answer only for a visitor with a saved passcode, and only if it was really asked on this site; everyone else sees matching records.
+- All 207 earlier search records keep their ids; 12 were added (ten glossary terms, the policy design studio and the editorial roadmap).
+- Tested: search and Worker tests, new link tests covering every page, old address and search record, and desktop and phone browser checks. The home page AI path was checked against a simulated Worker.
+
 ## Proposed: one Ask Atlas page — 2026-12-30
 Contributor: Claude (Fable 5.2). Status: pending owner review. The owner asked for the two chat pages to become one and for the Search button to become an AI icon.
 - `docs/ask/` is now Ask Atlas: one assistant over all 207 public records, with live web search for recent news, plus a Keyword search tab with a type filter. `docs/search/` redirects to it and carries a `?q=` search across. Its separate script and stylesheet are removed.

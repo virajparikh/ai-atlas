@@ -20,8 +20,16 @@ Require source verification for new factual content; independent editorial/techn
 ## Existing site
 GitHub Pages serves docs/ from main. Preserve homepage, library, papers build and Ask search fallback. Read content/papers/README.md and worker/README.md for component details. The chatbot provider is independent of canonical content. A model without write access may submit a JSON/Markdown packet privately for authorized import.
 
+## Site structure
+The site's objective is AI education and public policy. The menu has three items, Learn AI, AI Policy and Research, plus the Ask Atlas icon. Keep the home page to four parts: the headline, the two themes, the Ask Atlas box and what's new. Put new material on the page for its theme, not on the home page or in the menu.
+- The menu and footer live in `scripts/site_parts.py`. Never edit the text between `<!-- name:start -->` and `<!-- name:end -->` in a page; the build overwrites it.
+- Research desk entries live in `docs/data/research.json` (they used to sit inside `docs/index.html`). "What's new" picks the newest dated items from there and from the policy library, always covering both themes.
+- The contents page and A–Z index rebuild themselves from the data. See `content/contents/README.md` for headings.
+- Run `scripts/build_all.sh` after any content change, then `node --test tests/*.test.mjs`, which checks every internal link.
+- When a section moves, keep its id and send the old address to the new one, as `docs/index.html` does.
+
 ## Public discovery index
-When changing public lessons, papers, homepage research, glossary, podcasts or approved article exports, run `node scripts/build_search.mjs` and `node --test tests/search.test.mjs`. Commit the regenerated `docs/data/search.json` in the same PR. Preserve stable source IDs and deep links; test representative natural-language questions. All input must come from published/sanitized public files. Do not index private Notion or raw drafts. Search is free lexical retrieval, not semantic inference. True AI answers are optional and provider-neutral; keep the Worker endpoint blank until deployed, configured and authorized. Never embed API keys in the frontend. Ensure every top navigation retains the accessible Search icon.
+When changing public lessons, papers, homepage research, glossary, podcasts or approved article exports, run `scripts/build_all.sh` and `node --test tests/*.test.mjs`. Commit the regenerated `docs/data/search.json` in the same PR. Preserve stable source IDs and deep links; test representative natural-language questions. All input must come from published/sanitized public files. Do not index private Notion or raw drafts. Search is free lexical retrieval, not semantic inference. True AI answers are optional and provider-neutral; keep the Worker endpoint blank until deployed, configured and authorized. Never embed API keys in the frontend. Ensure every top navigation retains the accessible Ask Atlas icon.
 
 ## Policy library
 Edit `content/policy/library.json`, never the generated `docs/policy/index.html` or `docs/data/policy.json`. Follow `content/policy/README.md`: check status and dates against an official source, set `checked` and `verified_on` truthfully, and never describe a proposal, lawsuit allegation or voluntary pledge as law. Run `python scripts/build_policy.py` before the search index build.

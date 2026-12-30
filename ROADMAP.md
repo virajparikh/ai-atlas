@@ -24,3 +24,7 @@ Daily research and curriculum gap review; Saturday technical masterclass and pod
 - Ask Atlas (the former Search & Ask Atlas and Ask the Papers pages, combined in December 2026): public content index, top-nav AI icon, filters, free source retrieval, optional generative chat. Review PR and CI; verify browser deployment. Add future approved content automatically via deterministic index rebuild in each PR.
 - Genuine semantic/vector retrieval, live provider activation and independent end-to-end browser tests remain future gates. Keep Notion private; no private search or spend without explicit authorization.
 - AI policy library and private policy mode: review PR; recheck records with near-term dates (January 2027 state laws, the export controls bill, the new Congress). Later gates: owner activates the Worker, tests live answers, then decides on public access. Set a regular recheck cadence for `verified_on`.
+
+## Site structure (December 2026)
+- Done: menu of three themes, four-part home page, contents page and A–Z index.
+- Next: more dated Education items on the research desk, so that "What's new" is as current on learning as it is on policy.

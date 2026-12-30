@@ -3,7 +3,8 @@
 A living, independent graduate-level course on AI technology, political economy, governance and society for an educated, curious public. No affiliation with Harvard or any university. Models are interchangeable contributors; knowledge and the website belong to the project.
 
 ## Start here
-- [Website](https://virajparikh.github.io/ai-atlas/)
+- [Website](https://virajparikh.github.io/ai-atlas/): organized around two themes, [Learn AI](https://virajparikh.github.io/ai-atlas/learn/) and [AI Policy](https://virajparikh.github.io/ai-atlas/policy/), with the evidence under [Research](https://virajparikh.github.io/ai-atlas/research/)
+- [Contents and A–Z index](https://virajparikh.github.io/ai-atlas/contents/): everything on the site in one place
 - [Academy](https://virajparikh.github.io/ai-atlas/academy/) (merged into main; verify deployment at the public URL)
 - [Papers Library](https://virajparikh.github.io/ai-atlas/library.html)
 - [Ask Atlas](https://virajparikh.github.io/ai-atlas/ask/): one AI assistant and one keyword search over every public record. Keyword search is free for everyone; AI answers, which can also check the live web, are private (passcode) while they are tested
@@ -18,7 +19,13 @@ Every contributor starts from current main, reads the instructions, changelog an
 ## Repository map
 | Path | Purpose |
 | --- | --- |
-| docs/index.html | Existing educational site |
+| docs/index.html | Home page: two themes, Ask Atlas box, what's new |
+| docs/learn/ | Learn AI: history, language models, compute, agents, economics, podcasts, scenarios |
+| docs/research/, docs/data/research.json | Research desk page and its entries |
+| docs/about/ | What the project is and its editorial roadmap |
+| docs/contents/, content/contents/ | Generated contents page and A–Z index, and its curated headings |
+| docs/site.css, docs/nav.css, scripts/site_parts.py | Shared look, and the one menu and footer used by every page |
+| scripts/build_all.sh | Rebuild every generated page and data file in order |
 | docs/academy/ | Interdisciplinary learning paths, labs, map, glossary, progress and approved readings |
 | docs/library.html, docs/data/papers.json | Generated research library |
 | content/papers/ | Curated paper metadata and summaries |
@@ -40,13 +47,9 @@ Install Python 3.12 and Node.js 22 or compatible versions. From repo root:
 
 ```sh
 pip install -r requirements-atlas.txt
-python scripts/build_papers.py
-python scripts/build_policy.py
-python scripts/build_articles.py
-git diff --exit-code -- docs/library.html docs/data/papers.json docs/data/articles.json
-node scripts/build_search.mjs
-node --test tests/search.test.mjs
-git diff --exit-code -- docs/data/search.json
+scripts/build_all.sh
+git diff --exit-code -- docs
+node --test tests/*.test.mjs
 cd worker
 npm ci
 npm test

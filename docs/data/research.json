@@ -1,0 +1,130 @@
+[
+  {
+    "date": "Reference",
+    "category": "Compute",
+    "title": "Scheduling accelerators with Kubernetes",
+    "body": "Learn how GPU device plugins and node placement let containers request accelerator resources; the cluster scheduler is separate from the inference engine.",
+    "source": "Kubernetes documentation",
+    "url": "https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/"
+  },
+  {
+    "date": "Reference",
+    "category": "Engineering",
+    "title": "GitHub Actions and reproducible deployments",
+    "body": "Understand event-driven workflows, jobs and runners. Use them to evaluate and deploy agent code consistently.",
+    "source": "GitHub documentation",
+    "url": "https://docs.github.com/en/actions/get-started/understand-github-actions"
+  },
+  {
+    "date": "Reference",
+    "category": "Engineering",
+    "title": "Agent evaluations and tracing",
+    "body": "OpenAI's engineering documentation describes using traces to inspect agent behavior and testing workflows against defined criteria.",
+    "source": "OpenAI developer documentation",
+    "url": "https://developers.openai.com/api/docs/guides/agent-evals"
+  },
+  {
+    "date": "2026-12-13",
+    "category": "Policy",
+    "title": "Dario Amodei on 60 Minutes: original interview",
+    "body": "Original interview with Anthropic CEO Dario Amodei on the benefits, risks and governance of artificial intelligence. Read the transcript for his views in context.",
+    "source": "CBS News · December 13, 2026",
+    "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Policy",
+    "title": "Anthropic updates its alignment and AI R&D risk assessments",
+    "body": "Anthropic reports higher uncertainty about automated AI research and development risks, and a higher assessed alignment risk than in August. These are company assessments, not independent estimates. Related: recursive self-improvement, Dario Amodei, frontier safety.",
+    "source": "Anthropic · December 10, 2026",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Policy",
+    "title": "Dario Amodei and the frontier debate",
+    "body": "TIME named Amodei its 2026 Person of the Year, putting the dispute over frontier development and safety oversight in the spotlight. The designation is an editorial choice, not evidence that his policy proposals are correct.",
+    "source": "TIME · Dec 10, 2026",
+    "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Policy",
+    "title": "A pause only with international participation?",
+    "body": "Reuters reported Amodei's position that US AI development should not be paused unilaterally without China. This illustrates the coordination problem between safety and competitive incentives.",
+    "source": "Reuters · Dec 7, 2026",
+    "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Agents",
+    "title": "How engineers turn prototypes into agents",
+    "body": "Anthropic describes assembling instructions, tools, skills and knowledge, then testing against simulated production systems and reviewing failures. The lesson: reliability requires an engineering feedback loop.",
+    "source": "Anthropic · Dec 2026",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Policy",
+    "title": "David Sacks challenges stricter AI rules",
+    "body": "Sacks argued that tighter regulation could impose disproportionate burdens on smaller companies. Track the actual thresholds and obligations in legislative proposals before judging competitive effects.",
+    "source": "Bloomberg video via Yahoo Finance · Dec 1, 2026",
+    "url": "https://finance.yahoo.com/video/sacks-questions-anthropics-approach-ai-190733759.html"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Policy",
+    "title": "Congress and self-improving AI",
+    "body": "The Washington Post reported Amodei's call for Congress to address risks from AI systems that improve future AI. The proposals are advocacy, not enacted legislation.",
+    "source": "Washington Post · Nov 30, 2026",
+    "url": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/"
+  },
+  {
+    "date": "2026-11",
+    "category": "Policy",
+    "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
+    "body": "Amodei's original November 2026 essay proposes mandatory risk assessments, testing and audits, embedded evaluators, limits on recursive self-improvement, and pacing frontier capabilities against safety requirements. These are proposals, not enacted law. Read the September Part 1 essay for the underlying three-step coordination framework.",
+    "source": "Dario Amodei · November 2026 (day not specified on essay)",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+    "date": "2026-09",
+    "category": "Policy",
+    "title": "Dario Amodei: We Must Pace the Frontier, Part 1",
+    "body": "In his September 2026 essay, Amodei argues for moderating capability advances rather than stopping AI research. He proposes independent evaluators inside frontier labs, coordination among democratic governments and developers, and international cooperation with safeguards for verifying compliance. He argues that extra time could improve alignment, interpretability, operational reliability and testing. Part 2 develops this framework into legislative proposals. These are his arguments, not enacted law or established forecasts.",
+    "source": "Dario Amodei · September 2026 (day not specified on essay)",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
+  },
+  {
+    "date": "2026-07-28",
+    "category": "Agents",
+    "title": "MCP continues to evolve",
+    "body": "The July 2026 specification introduces protocol changes including a stateless core and authorization improvements. Monitor compatibility and security when integrating MCP servers.",
+    "source": "Model Context Protocol · July 28, 2026",
+    "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+  },
+  {
+    "date": "2025-07-23",
+    "category": "Policy",
+    "title": "America's AI Action Plan",
+    "body": "The administration released a policy roadmap covering innovation, infrastructure and international leadership. Track actual implementation separately.",
+    "source": "White House · July 23, 2025",
+    "url": "https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/"
+  },
+  {
+    "date": "2024-12-19",
+    "category": "Agents",
+    "title": "Workflows or agents?",
+    "body": "Anthropic's foundational engineering guide explains fixed workflows and adaptive agents, advocating simple architectures with measurable performance.",
+    "source": "Anthropic · Dec 2024",
+    "url": "https://www.anthropic.com/research/building-effective-agents"
+  },
+  {
+    "date": "2017-06-12",
+    "category": "Models",
+    "title": "The transformer paper",
+    "body": "Attention-based architecture became a foundation for modern language modeling. Start here to understand the relationship between tokens, representations and attention.",
+    "source": "Vaswani et al. · June 2017",
+    "url": "https://arxiv.org/abs/1706.03762"
+  }
+]

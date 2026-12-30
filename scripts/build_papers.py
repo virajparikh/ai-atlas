@@ -18,6 +18,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from site_parts import footer, nav
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content" / "papers"
 OUT = ROOT / "docs" / "data" / "papers.json"
@@ -104,9 +106,9 @@ def main() -> int:
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
-    # Library page: template + the home page's base stylesheet, so both pages share one look.
-    base_css = (ROOT / "docs" / "index.html").read_text().split("\n")[1]
-    page = (ROOT / "scripts" / "library_template.html").read_text().replace("/*BASE_CSS*/", base_css)
+    # Library page: template plus the menu and footer every page shares.
+    page = (ROOT / "scripts" / "library_template.html").read_text()
+    page = page.replace("{{NAV}}", nav("", "research")).replace("{{FOOTER}}", footer(""))
     (ROOT / "docs" / "library.html").write_text(page)
     print(f"wrote {OUT.relative_to(ROOT)}: {len(papers)} papers, "
           f"{sum(1 for p in papers if p['abstract'])} with abstracts")
