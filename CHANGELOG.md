@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## Headline and Ask Atlas wording — 2026-12-30
+Contributor: Claude (Opus 5.6). The owner supplied the new wording for the home page headline and the Ask Atlas introduction. The home page's browser title matches the new headline.
+
 ## A simpler site built around two themes, with a contents page — 2026-12-30
 Contributor: Claude (Opus 5.6). The owner asked for a streamlined home page oriented around AI education and public policy, approved the plan, and asked for a contents page or index first.
 - New `docs/contents/`: a table of contents by theme and an A–Z index of topics, terms, people, laws and papers, generated from the site's data.
