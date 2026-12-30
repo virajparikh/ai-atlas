@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## AI Policy page heading — 2026-12-29
+Contributor: Claude (Opus 5.6). The owner supplied the new heading, "Governments, courts and companies impacting AI".
+
 ## Research page heading — 2026-12-29
 Contributor: Claude (Opus 5.6). The owner supplied the new heading, "Research & Recent Developments", and a shorter, larger introduction.
 
