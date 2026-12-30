@@ -1,5 +1,8 @@
 # AI Atlas changelog
 
+## Home page buttons — 2026-12-30
+Contributor: Claude (Opus 5.6). At the owner's request, the two home page buttons now read "Learn" and "Explore".
+
 ## AI Policy page heading — 2026-12-29
 Contributor: Claude (Opus 5.6). The owner supplied the new heading, "Governments, courts and companies impacting AI". The paragraph under it was removed at the owner's request. The Research page's search description now matches its introduction.
 
