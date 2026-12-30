@@ -23,7 +23,8 @@ GitHub Pages serves docs/ from main. Preserve homepage, library, papers build an
 ## Site structure
 The site's objective is AI education and public policy. The menu has three items, Learn AI, AI Policy and Research, plus the Ask Atlas icon. Keep the home page to four parts: the headline, the two themes, the Ask Atlas box and what's new. Put new material on the page for its theme, not on the home page or in the menu.
 - The menu and footer live in `scripts/site_parts.py`. Never edit the text between `<!-- name:start -->` and `<!-- name:end -->` in a page; the build overwrites it.
-- Research desk entries live in `docs/data/research.json` (they used to sit inside `docs/index.html`). "What's new" picks the newest dated items from there and from the policy library, always covering both themes.
+- Research desk entries live in `docs/data/research.json` (they used to sit inside `docs/index.html`). "What's new" picks the newest dated items from there, the policy library and the articles, always covering both themes.
+- Articles live in `content/articles/`, one JSON packet each. The build writes a page for each at `docs/articles/<atlas_id>/` and lists it on the Research page. Add only text the owner has approved. The body may use `##` headings, paragraphs, bullet lists, tables, bold, italics and https links; raw HTML is shown as text.
 - The contents page and A–Z index rebuild themselves from the data. See `content/contents/README.md` for headings.
 - Run `scripts/build_all.sh` after any content change, then `node --test tests/*.test.mjs`, which checks every internal link.
 - When a section moves, keep its id and send the old address to the new one, as `docs/index.html` does.

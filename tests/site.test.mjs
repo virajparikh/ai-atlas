@@ -6,6 +6,7 @@ const root = new URL('../docs/', import.meta.url);
 const read = p => readFileSync(new URL(p, root), 'utf8');
 const json = p => JSON.parse(read(p));
 const PAGES = ['index.html', 'learn/index.html', 'policy/index.html', 'research/index.html', 'contents/index.html', 'about/index.html', 'academy/index.html', 'ask/index.html', 'library.html', 'changelog.html'];
+for (const a of json('data/articles.json').articles) PAGES.push(`articles/${a.atlas_id}/index.html`);
 const slug = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const index = json('data/search.json').papers;
 

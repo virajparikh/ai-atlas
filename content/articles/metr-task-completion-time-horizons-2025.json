@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "atlas_id": "metr-task-completion-time-horizons-2025",
+  "base_revision": 1,
+  "title": "How long a task can AI finish on its own?",
+  "category": "Research & Perspectives",
+  "content_type": "Paper",
+  "level": "Beginner",
+  "academy_module": "301",
+  "event_date": "2025-03-19",
+  "sources": [
+    {
+      "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "title": "METR: Measuring AI ability to complete long tasks",
+      "published_date": "2025-03-19"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14499",
+      "title": "The research paper: Measuring AI Ability to Complete Long Software Tasks",
+      "published_date": "2025-03-18"
+    },
+    {
+      "url": "https://metr.org/blog/2026-1-29-time-horizon-1-1",
+      "title": "METR: Time Horizon 1.1",
+      "published_date": "2026-01-29"
+    },
+    {
+      "url": "https://metr.org/time-horizons",
+      "title": "METR: Time horizons, with questions and answers",
+      "published_date": null
+    }
+  ],
+  "contributor": {
+    "agent": "Claude",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6"
+  },
+  "body_markdown": "The length of task that AI can finish on its own has been doubling roughly every seven months since 2019. That finding, from the research group METR, has become one of the most quoted numbers in AI. It is useful, and it is easy to misread.\n\n## Where the idea came from\n\nMost AI tests resemble exams. A model can ace an exam and still struggle with a project that takes an afternoon. In March 2025, METR proposed a different yardstick: give AI real tasks, and record how long each one takes a skilled person.\n\nThe result is called a time horizon. If a model has a one-hour time horizon, it succeeds about half the time on tasks that take a human expert one hour.\n\n## What the researchers found\n\n- The best model in the original study, Claude 3.7 Sonnet, had a time horizon of about 50 minutes.\n- Looking back to 2019, the horizon had doubled about every seven months.\n- A January 2026 update, with a revised set of tasks, found faster growth since 2023: a doubling about every 131 days, or a little over four months.\n\n## What the number does not mean\n\n- **It is not how long the AI works.** It is how long the task would take a person. The AI may finish much sooner, or fail.\n- **It does not cover all jobs.** The tasks are mostly software, machine learning and cybersecurity work with a clear right answer.\n- **It does not mean reliable.** The headline figure is a 50% success rate. Few businesses would accept that without someone checking the work.\n\n## Where it could go\n\nThe original study said that if the trend held, AI could complete month-long software projects within about five years. That is a projection, not a finding, and trends can bend.\n\nThe yardstick is also reaching its limits. METR says its measurements above 16 hours are unreliable, and that it stopped actively updating the page in September 2026. Testing longer tasks requires longer tests, which are harder to build.\n\n## Why it matters\n\nFor a business, the practical question is how much work you can hand over before someone must check it. For policymakers, the pace matters more than any single score, because rules written for today's tools may meet very different ones within a year or two.",
+  "related_atlas_ids": [
+    "swe-bench-2023",
+    "react-2022",
+    "inference-compute-frontier-evaluation-2026"
+  ],
+  "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+}

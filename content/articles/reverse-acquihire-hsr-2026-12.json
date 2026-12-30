@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "atlas_id": "reverse-acquihire-hsr-2026-12",
+  "base_revision": 1,
+  "title": "When hiring a startup's team counts as a merger",
+  "category": "Politics & Regulation",
+  "content_type": "Policy Tracker",
+  "level": "Intermediate",
+  "academy_module": "501",
+  "event_date": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "title": "FTC and DOJ: Antitrust policy statement on reverse acquihires",
+      "published_date": "2026-12-17"
+    },
+    {
+      "url": "https://www.cooley.com/news/insight/2026/2026-12-23-doj-ftc-issue-new-guidance-on-hsr-reportability-of-reverse-acquihires",
+      "title": "Cooley (law firm): New guidance on when reverse acquihires must be reported",
+      "published_date": "2026-12-23"
+    }
+  ],
+  "contributor": {
+    "agent": "Claude",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6"
+  },
+  "body_markdown": "A large company that hires a startup's key people and licenses its technology may have to report the deal to the government as if it had bought the company. US antitrust agencies set out that position on December 17, 2026.\n\n## Where this came from\n\nUnder a law known as the HSR Act, companies must notify the government before completing large mergers, then wait, usually 30 days, while officials decide whether to look closer.\n\nSome technology deals are built differently. The buyer hires the founders and engineers and licenses the technology, while the startup continues to exist on paper. These deals are called reverse acquihires. Because nobody formally bought the company, it was less clear whether they had to be reported.\n\n## What the agencies said\n\nThe Federal Trade Commission and the Justice Department said such a deal can count as an acquisition when it has both of these parts:\n\n- **Technology:** the buyer gains rights to use it. Even a license that isn't exclusive can count.\n- **People:** the buyer takes on founders, officers, major owners, or most of the technical staff behind that technology.\n\nThe deal must also be large enough. The threshold is $133.9 million, and the agencies say all forms of payment count toward it. A license alone, or hiring alone, is not covered by the statement.\n\n## What it does not do\n\nThis is a policy statement, not a new law. It explains how the agencies read existing law, it could be challenged in court, and a later administration could withdraw it. It doesn't ban these deals. A filing starts a review, and many reviews end without action. How it applies to deals already completed is unclear.\n\nIt also applies to every industry, although AI is where many people will notice it.\n\n## Where it could go\n\nThe open questions are how strictly the agencies enforce it, and whether companies respond by filing, by restructuring deals, or by testing the agencies' reading in court.\n\n## Why it matters\n\n- **Founders and investors:** a deal designed to close quickly may now face a waiting period, which affects timing, employee retention and the certainty of being paid.\n- **Finance teams:** the value of the whole package matters, including license fees and payments to people, not only the headline price.\n- **The public:** regulators get a chance to look at how AI talent is concentrating in a few large companies before the deals are done.\n\nThis article is general education, not legal advice.",
+  "related_atlas_ids": [],
+  "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+}

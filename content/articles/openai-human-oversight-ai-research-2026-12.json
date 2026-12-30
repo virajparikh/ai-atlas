@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "atlas_id": "openai-human-oversight-ai-research-2026-12",
+  "base_revision": 1,
+  "title": "Do researchers know what their AI decided?",
+  "category": "Research & Perspectives",
+  "content_type": "Research Brief",
+  "level": "Intermediate",
+  "academy_module": "601",
+  "event_date": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "title": "OpenAI: Staying in the loop, measuring human oversight of agent-mediated AI research",
+      "published_date": "2026-12-18"
+    }
+  ],
+  "contributor": {
+    "agent": "Claude",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6"
+  },
+  "body_markdown": "When AI does more of the work, people can approve results without knowing which choices were made along the way. OpenAI tested this on its own researchers in 2026, and many could not say what their AI had decided.\n\n## Where this came from\n\n\"Keep a human in the loop\" is one of the most common promises in AI safety. It assumes that the person understands what they are approving. That was easier when AI suggested one line of code at a time. Now AI agents can run whole experiments, making many small design decisions as they go.\n\n## What OpenAI found\n\nOpenAI studied about 150,000 stretches of AI work inside the company from April through November 2026. The number of design decisions made by AI grew 16-fold, while overall use grew eightfold.\n\nIt then quizzed 94 researchers on decisions from their own projects, with three possible answers each:\n\n- For 43% of the questions, researchers said they weren't sure.\n- When they did answer, they were right 45% of the time. Guessing would score about 33%.\n- On the decisions rated most important, they were right 51% of the time when they answered.\n- Feeling confident didn't help. How well people thought they understood the work did not predict their scores.\n\nIn its final answers, the AI mentioned just under half of the decisions it had made that called for judgment. When researchers later learned what had been decided, they objected to about 6%.\n\n## How to read it\n\nThat last figure cuts both ways. Most choices were acceptable to the researchers, but they often hadn't known a choice was made. The study can't say how many mistakes went unnoticed.\n\nThis is a company studying itself, using quizzes given after the fact. It measures awareness, not harm, and other workplaces may differ.\n\n## Where it could go\n\nIf AI keeps taking on longer projects, checking every step will not be realistic. A likely direction is for AI to flag the few decisions that matter most, and for people to be tested on whether they really followed them. That is our reading, not a forecast from the study.\n\n## Why it matters\n\nMany proposed AI rules rely on human oversight. This study suggests that a signature is weak evidence of it. A better test for any team is to ask the approver to explain the key assumptions without asking the AI. A finance team could try that with a forecast before it goes to the board.",
+  "related_atlas_ids": [
+    "anthropic-agent-team-scaling-2026-12",
+    "model-evaluation-extreme-risks-2023"
+  ],
+  "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+}

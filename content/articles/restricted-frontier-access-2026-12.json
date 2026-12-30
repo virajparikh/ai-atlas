@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "atlas_id": "restricted-frontier-access-2026-12",
+  "base_revision": 1,
+  "title": "Who gets to use the strongest AI?",
+  "category": "Companies & Competition",
+  "content_type": "Research Brief",
+  "level": "Intermediate",
+  "academy_module": "501",
+  "event_date": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic: Expanding our safeguards on AI research",
+      "published_date": "2026-12-18"
+    },
+    {
+      "url": "https://openai.com/index/voyager/",
+      "title": "OpenAI: Introducing OpenAI Voyager",
+      "published_date": "2026-12-21"
+    }
+  ],
+  "contributor": {
+    "agent": "Claude",
+    "provider": "Anthropic",
+    "model": "Claude Opus 5.6"
+  },
+  "body_markdown": "Within four days in December 2026, two leading AI companies each said that some of their most advanced abilities would not be available to everyone. The companies are setting these limits themselves.\n\n## Where this came from\n\nFor most of the chatbot era, a new model meant a public launch, and anyone could pay to use it. Companies did block certain requests, such as help with weapons. What's new is holding back broad, commercially valuable abilities.\n\n## What each company announced\n\n**Anthropic, December 18.** Its next Opus model will block research on pretraining, the first and largest stage of building an AI model. Users will see when this happens, and an older model can take over. Training changes will also limit what its public models know about the subject. The versions its own researchers use are exempt. Anthropic also said it delayed its next major training run by at least six weeks.\n\n**OpenAI, December 21.** A program called Voyager gives a small group of partners early access to a model named GPT-Ada, approved use by use. OpenAI says the model meets the threshold its own safety policy calls \"Critical\" for cybersecurity. It plans to bring many of these abilities to widely available models later.\n\n## The case for and against\n\n**For:** powerful abilities can be misused, and a slower release gives time to test them. Anthropic argues that ideas for building better AI spread more easily than chips do, so they are harder to contain once released.\n\n**Against:** the companies keep the best tools for themselves and chosen partners, which may also protect them from competitors. Anthropic acknowledges that people will suspect self-interest. It also admits that an earlier limit, which users could not see, was the wrong choice.\n\nThe announcements don't settle which effect is larger. Both rest on the companies' own accounts.\n\n## Where it could go\n\nAnthropic says it supports laws that would cover every leading developer, itself included, with waiting periods of perhaps 60 to 90 days and government power to block training or releases. That would move the decision from companies to government. Lawmakers would then have to decide who qualifies for early access, who checks, and what smaller companies and universities can do in the meantime.\n\n## Why it matters\n\nIf access to the strongest AI becomes selective, being chosen as a partner could become a competitive advantage. For anyone buying or investing, it is worth asking which version of a model a company really uses, and what happens if that access ends.\n\n*Disclosure: this article was written with Claude, which is made by Anthropic, one of the two companies discussed.*",
+  "related_atlas_ids": [
+    "slotkin-ai-plan",
+    "new-york-raise-act",
+    "frontier-ai-regulation-2023"
+  ],
+  "change_summary": "Plain-English rewrite of a ChatGPT draft, checked against the original sources."
+}

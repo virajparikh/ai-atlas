@@ -2,15 +2,17 @@
 """Fill the shared and generated parts of the hand-written pages, between <!-- name:start --> and <!-- name:end -->.
 
 - the menu and footer on every page (from site_parts.py)
-- "What's new" on the home page: the newest dated items from the research desk and the policy library
+- "What's new" on the home page: the newest dated items from the articles, the research desk and the policy library
+- the list of articles on the Research page
 - the library counts on the home and Research pages
-Run after build_papers.py and build_policy.py.
+Run after build_papers.py, build_policy.py and build_articles.py.
 """
 import html
 import json
 import re
 from pathlib import Path
 
+from build_articles import lead, theme
 from build_policy import STATUS, nice
 from site_parts import footer, nav
 
@@ -31,13 +33,15 @@ def fill(text, name, value):
     return text[:a] + value + text[b:]
 
 
-def latest(policy, research, count=3):
+def latest(policy, research, articles, count=3):
     """The newest items across both themes. If they all share one theme, the last gives way to the newest of the other."""
     items = [{"date": p["date"], "theme": "Policy", "title": p["title"], "text": p["summary"],
               "status": STATUS[p["policy"]["status"]], "href": f"policy/#{p['id']}"} for p in policy]
     items += [{"date": r["date"], "theme": "Policy" if r["category"] == "Policy" else "Education", "title": r["title"],
                "text": r["body"], "status": "", "href": f"research/#{research_id(r['title'])}"}
               for r in research if re.match(r"\d{4}", r["date"])]
+    items += [{"date": a["event_date"], "theme": theme(a), "title": a["title"], "text": lead(a), "status": "Article",
+               "href": f"articles/{a['atlas_id']}/"} for a in articles if a["event_date"]]
     items.sort(key=lambda i: (i["date"], i["title"]), reverse=True)
     top = items[:count]
     missing = {"Policy", "Education"} - {i["theme"] for i in top}
@@ -53,21 +57,29 @@ def news_card(i):
             f'<p>{html.escape(i["text"])}</p></article>')
 
 
+def article_card(a):
+    when = nice(a["event_date"]) if a["event_date"] else ""
+    return (f'<article class="card"><span class="tag">{html.escape(" · ".join(filter(None, [theme(a), when])))}</span>'
+            f'<h3><a href="../articles/{a["atlas_id"]}/">{html.escape(a["title"])}</a></h3><p>{html.escape(lead(a))}</p></article>')
+
+
 def main():
     policy = json.loads((DOCS / "data/policy.json").read_text())["papers"]
     papers = json.loads((DOCS / "data/papers.json").read_text())
     research = json.loads((DOCS / "data/research.json").read_text())
+    articles = sorted(json.loads((DOCS / "data/articles.json").read_text())["articles"], key=lambda a: a["event_date"] or "", reverse=True)
     for name, section in PAGES.items():
         path = DOCS / name
         prefix = "../" * name.count("/")
         text = path.read_text()
         text = fill(fill(text, "nav", nav(prefix, section)), "footer", footer(prefix))
         if name == "index.html":
-            text = fill(text, "news", "\n" + "\n".join(map(news_card, latest(policy, research))) + "\n")
+            text = fill(text, "news", "\n" + "\n".join(map(news_card, latest(policy, research, articles))) + "\n")
             text = fill(text, "policycount", f"Look up {len(policy)} laws, proposals and cases")
         if name == "research/index.html":
             text = fill(text, "papers", f"{len(papers['papers'])} landmark papers in {len(papers['eras'])} chapters, "
                         "each explained in plain English with a note on why it matters.")
+            text = fill(text, "articles", "\n" + "\n".join(map(article_card, articles)) + "\n")
         path.write_text(text)
     print(f"filled {len(PAGES)} pages")
 

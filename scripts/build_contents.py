@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 BASE = "https://virajparikh.github.io/ai-atlas/"
 FILTERS = [("", "Everything"), ("topic", "Topics"), ("term", "Terms"), ("name", "People and organizations"), ("policy", "Laws and policy"), ("paper", "Papers")]
-LABEL = {"topic": "Topic", "term": "Term", "name": "Name", "policy": "Policy", "paper": "Paper", "podcast": "Podcast", "news": "Research desk"}
+LABEL = {"topic": "Topic", "term": "Term", "name": "Name", "policy": "Policy", "paper": "Paper", "podcast": "Podcast", "news": "Research desk", "article": "Article"}
 e = html.escape
 
 
@@ -96,6 +96,8 @@ def build_entries(records, config):
             add("term", r["title"], [r], r["summary"].split(" Related:")[0])
         elif r["kind"] == "Podcast":
             add("podcast", r["title"], [r])
+        elif r["kind"] == "Article":
+            add("article", r["title"], [r])
         elif r["id"].startswith("research-"):
             add("news", r["title"], [r], r["date"] if r["date"][0].isdigit() else "")
     entries.sort(key=lambda x: (sort_key(x["label"]), x["kind"]))
